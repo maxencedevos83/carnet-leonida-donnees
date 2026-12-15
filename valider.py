@@ -5,6 +5,7 @@ et aucune fiche existante ne doit disparaître (sinon les coches se perdraient).
 import json, re, subprocess, sys
 f = sys.argv[1] if len(sys.argv) > 1 else "fiches.json"
 ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")
+LIEUX = set(['vicecity', 'vicebeach', 'oceanbeach', 'rialto', 'starfish', 'vespucci', 'waxman', 'salton', 'southside', 'vcia', 'balsero', 'hamlet', 'turtlehead', 'keylento', 'abismo', 'shoeless', 'permit', 'goose', 'bobcat', 'bight', 'bigpine', 'watson', 'pelican', 'grassrivers', 'gullet', 'capri', 'belpoint', 'portgellhorn', 'gellhorn', 'manifest', 'emerald', 'ambrosia', 'lakeleonida', 'belville', 'waning', 'grayson', 'kalaga', 'moreau', 'tallaloko', 'millport', 'bonanza', 'hyde', 'frampton', 'eastlummox', 'draper'])
 err = []
 try:
     d = json.load(open(f, encoding="utf-8"))
@@ -30,7 +31,10 @@ for s in d.get("sections", []):
         for k in ("w", "d", "g"):
             need(o.get(k) is None or isinstance(o[k], str), f"fiche {i} : {k} doit être du texte")
         need(o.get("c") is None or (isinstance(o["c"], list) and all(isinstance(c, str) for c in o["c"])), f"fiche {i} : c doit être une liste de textes")
-        need(not set(o) - {"id", "t", "w", "d", "g", "c"}, f"fiche {i} : champ inconnu {set(o) - {'id','t','w','d','g','c'}}")
+        if o.get("p") is not None:
+            pl = o["p"]
+            need(isinstance(pl, str) and (pl == "-" or all(x.strip() in LIEUX for x in pl.split(","))), f"fiche {i} : lieu inconnu dans p « {pl} » (voir la liste dans LISEZMOI.md)")
+        need(not set(o) - {"id", "t", "w", "d", "g", "c", "p"}, f"fiche {i} : champ inconnu {set(o) - {'id','t','w','d','g','c','p'}}")
 need(n >= 100, f"seulement {n} fiches : refus par sécurité")
 for x in d.get("sources", []):
     need(isinstance(x.get("u"), str) and x["u"].startswith("https://") and isinstance(x.get("l"), str), f"source invalide {x}")

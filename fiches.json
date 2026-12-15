@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 1,
- "date": "2026-12-14",
- "label": "14 déc.",
+ "version": 2,
+ "date": "2026-12-15",
+ "label": "15 déc.",
  "news": {
-  "title": "Nouveautés du 13 décembre",
-  "text": "ce que change le patch du 8 décembre, le bunker de Freddie, le planeur au pistolet légendaire, la DeLorean, la 18e méditation cachée et des étapes plus précises pour le bunker du président, le bateau fantôme et l'Evergreen Cabin."
+  "title": "Nouvelle carte de repérage",
+  "text": "chaque fiche s'épingle désormais sur sa ville ou son repère, placé à la bonne case de la carte officielle, avec un lien vers une carte interactive ; et toujours les ajouts du 13 décembre (patch du 8 décembre, bunker de Freddie, planeur, DeLorean, 18e méditation)."
  },
  "sections": [
   {
@@ -143,7 +143,8 @@
       "2975",
       "085355",
       "090607"
-     ]
+     ],
+     "p": "vicecity,waning,bigpine"
     },
     {
      "id": "codes-1",
@@ -288,7 +289,8 @@
      "t": "Le streamer perché",
      "w": "Sommet d'une autre grande tour radio",
      "d": "Parle-lui une fois en haut, il évoque « Kelly Explores ».",
-     "g": "com"
+     "g": "com",
+     "p": "-"
     },
     {
      "id": "secrets-6",
@@ -666,13 +668,15 @@
      "id": "armes-7",
      "t": "SMG Type 9, Duke 556 et Kalinga 50",
      "w": "Entrepôt de South Vice-Dale",
-     "d": "À ramasser avec le reste du butin (fiche dans Planques)."
+     "d": "À ramasser avec le reste du butin (fiche dans Planques).",
+     "p": "hamlet"
     },
     {
      "id": "armes-8",
      "t": "Brainwasher 1922, pistolet du président, Cold War 556",
      "w": "Bunker du président",
-     "d": "Voir la fiche dans Énigmes."
+     "d": "Voir la fiche dans Énigmes.",
+     "p": "waning,bigpine"
     },
     {
      "id": "armes-9",
@@ -742,7 +746,8 @@
      "t": "Mister Mangrove Laird 350",
      "w": "Quêtes de Kirk",
      "d": "Récompense des missions du Skunk Ape (fiche dans Planques).",
-     "g": "new"
+     "g": "new",
+     "p": "gullet"
     },
     {
      "id": "armes-20",
@@ -891,7 +896,8 @@
      "t": "Voler des voitures pour Moses",
      "w": "Dès le chapitre 2",
      "d": "Il veut des voitures anciennes et discrètes et indique souvent où elles sont garées. Quelques milliers de dollars, avec un délai entre deux ventes. Au chapitre 3, Randy paie mieux les voitures haut de gamme.",
-     "g": "Chap. 2"
+     "g": "Chap. 2",
+     "p": "portgellhorn"
     },
     {
      "id": "argent-3",
@@ -956,7 +962,8 @@
      "t": "Livrer à Moses sans une rayure",
      "w": "Mo's Mod Shop, chapitre 2",
      "d": "Bonus si la voiture arrive intacte ; les gros pick-up paient plus. Répétable.",
-     "g": "Chap. 2"
+     "g": "Chap. 2",
+     "p": "portgellhorn"
     },
     {
      "id": "argent-13",
