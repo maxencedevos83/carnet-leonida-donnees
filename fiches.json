@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 2,
+ "version": 3,
  "date": "2026-12-15",
  "label": "15 déc.",
  "news": {
-  "title": "Nouvelle carte de repérage",
-  "text": "chaque fiche s'épingle désormais sur sa ville ou son repère, placé à la bonne case de la carte officielle, avec un lien vers une carte interactive ; et toujours les ajouts du 13 décembre (patch du 8 décembre, bunker de Freddie, planeur, DeLorean, 18e méditation)."
+  "title": "Nouveautés du 15 décembre",
+  "text": "un hangar d'armes secret à Bluegrass qui s'ouvre en changeant de perso, l'influenceuse avalée par un serpent, les cartes et le costume Ratface, le braquage à l'épandeur à fumier, 4 armes gratuites à Pelican Valley et au bunker Griffin, et le tueur de Lake Bonner et le labo BURG détaillés pas à pas."
  },
  "sections": [
   {
@@ -108,8 +108,7 @@
      "id": "prio-13",
      "t": "Sauvegarder à la main avant les grosses missions",
      "w": "Menu pause",
-     "d": "Pas de rejouabilité des missions ni de médailles : chaque mission se joue une seule fois. Sauvegarde aussi juste après une grosse vente : la sauvegarde automatique reste rare.",
-     "g": "maj"
+     "d": "Pas de rejouabilité des missions ni de médailles : chaque mission se joue une seule fois. Sauvegarde aussi juste après une grosse vente : la sauvegarde automatique reste rare."
     },
     {
      "id": "prio-14",
@@ -137,7 +136,6 @@
      "t": "Le bunker du président",
      "w": "Départ : Jose, au mémorial Russo (Downtown Vice City), en journée",
      "d": "Parle à Jose : son indice mène à un appartement de Little Cuba avec le premier code · nage jusqu'à Sharktooth Island (au nord de Waning Sands) : porte du bunker 010317 · coffre du président : 2975 (pistolet unique) · près de Big Pine, au sud de l'Ammu-Nation de North Mariana County, le pavé de la trappe est fixé sur un arbre : 085355 (fusil Cold War 556 et un tank à garder) · dans le site, pavé 090607, connexion « President Russo 0612 », choisis « Break the Cycle » et élimine Russo : bonus de Focus permanent et pistolet Brainwasher 1922.",
-     "g": "maj",
      "c": [
       "010317",
       "2975",
@@ -190,12 +188,12 @@
      "id": "codes-5",
      "t": "La cabane de Lake Tallaloko",
      "w": "Evergreen Cabin, rive ouest de Lake Tallaloko (Lummox County)",
-     "d": "Après le chapitre 2 · photographie l'e-mail de Marcus Fielding sur l'ordinateur au fond du Poppers Convenience de Watson Bay · et celui de Zanda Burg dans l'installation sous-marine BURG · les symboles des quatre sculptures (dont le Monument of Leonidan Supremacy) donnent le code · dans la pièce fermée de la cabane : une cassette de 67 200 $ et le Tallaloko Knife · le coffre de l'installation BURG s'ouvre avec 880585.",
-     "g": "maj",
+     "d": "Après le chapitre 2 · photographie l'e-mail de Marcus Fielding sur l'ordinateur au fond du Poppers Convenience de Watson Bay · et celui de Zanda Burg dans l'installation sous-marine BURG : à l'est de Little Hardin Island, repère les grosses bouées jaunes, plonge et entre par la trappe sous la station (il y a 5 labos de ce type, chacun avec ses e-mails et une météorite) · le poème de sa signature désigne les quatre sculptures : Blanco Memorial, Dalton Island, Tallaloko Amphitheater et Monument of Leonidan Supremacy · leurs symboles donnent le code · dans la pièce fermée de la cabane : une cassette de 67 200 $ et le Tallaloko Knife · le coffre de l'installation BURG s'ouvre avec 880585.",
      "c": [
       "7304",
       "880585"
-     ]
+     ],
+     "g": "maj"
     },
     {
      "id": "codes-6",
@@ -256,8 +254,7 @@
      "id": "secrets-0",
      "t": "Le garage du complotiste",
      "w": "Belville, Leonard County",
-     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers. Entre dans le garage : un homme y est persuadé de vivre dans un jeu vidéo et parle de « J » et « L ». Tu y trouves une carte à collectionner et un magazine complotiste. Le coffre de la voiture garée devant cache un serpent. L'effraction peut attirer la police.",
-     "g": "maj"
+     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers. Entre dans le garage : un homme y est persuadé de vivre dans un jeu vidéo et parle de « J » et « L ». Tu y trouves une carte à collectionner et un magazine complotiste. Le coffre de la voiture garée devant cache un serpent. L'effraction peut attirer la police."
     },
     {
      "id": "secrets-1",
@@ -296,29 +293,26 @@
      "id": "secrets-6",
      "t": "Tank et jet de la base militaire",
      "w": "Mile Zero Air Station, Goose Key, extrême sud-ouest (Mariana County)",
-     "d": "Accessible dès la fin de « Gone Fishing ». Trois entrées : la butte de terre du coin sud-est (saut de cascade), une grille d'égout côté sud, ou en bateau par le port ouest. Attends-toi à 4 ou 5 étoiles. Voler un tank donne le trophée caché Challenging Tank, mais il a un traceur militaire. Pour un tank à garder, vois le bunker du président (Énigmes).",
-     "g": "maj"
+     "d": "Accessible dès la fin de « Gone Fishing ». Trois entrées : la butte de terre du coin sud-est (saut de cascade), une grille d'égout côté sud, ou en bateau par le port ouest. Attends-toi à 4 ou 5 étoiles. Voler un tank donne le trophée caché Challenging Tank, mais il a un traceur militaire. Pour un tank à garder, vois le bunker du président (Énigmes)."
     },
     {
      "id": "secrets-7",
      "t": "Le monument et la 18e méditation",
      "w": "Manifest Canyon (Kelly County) et sommet du Mount Kalaga",
-     "d": "Le Monument of Leonidan Supremacy fait vibrer la manette avec des bips façon morse : c'est l'une des quatre sculptures dont les symboles donnent le code de l'Evergreen Cabin (fiche dans Énigmes). Au sommet du Mount Kalaga, le cercle de pierres cache la 18e méditation, « Ascent » : elle n'apparaît qu'une fois toutes les autres méditations faites, et compte pour le trophée Positive Mental Attitude.",
-     "g": "maj"
+     "d": "Le Monument of Leonidan Supremacy fait vibrer la manette avec des bips façon morse : c'est l'une des quatre sculptures dont les symboles donnent le code de l'Evergreen Cabin (fiche dans Énigmes). Au sommet du Mount Kalaga, le cercle de pierres cache la 18e méditation, « Ascent » : elle n'apparaît qu'une fois toutes les autres méditations faites, et compte pour le trophée Positive Mental Attitude."
     },
     {
      "id": "secrets-8",
      "t": "La météorite fumante",
      "w": "Table Rock, Mount Kalaga",
      "d": "Monte au sommet de Table Rock, redescends par le versant est et fouille les creux rocheux : une météorite violette. Revends-la au prêteur sur gages ou en ligne dans le jeu. Les guides ne sont pas d'accord sur l'emplacement exact du cratère.",
-     "g": "maj,com"
+     "g": "com"
     },
     {
      "id": "secrets-9",
      "t": "Le Skunk Ape (Bigfoot local)",
      "w": "Gullet Marsh, au sud de Gambit Bay (Grassrivers)",
-     "d": "Trouve un prospectus (dès le chapitre 1, il y en a un au Skeeter's Bar de Hamlet) et appelle Kirk pour lancer ses missions, la nuit uniquement. La bête mange une carcasse de cerf sur un chemin de gravier ; suis-la jusqu'à un sanctuaire-totem dont les vapeurs t'endorment. Récompense de la quête : le fusil Mister Mangrove Laird 350, et jusqu'à 10 000 $ selon certains guides.",
-     "g": "maj"
+     "d": "Trouve un prospectus (dès le chapitre 1, il y en a un au Skeeter's Bar de Hamlet) et appelle Kirk pour lancer ses missions, la nuit uniquement. La bête mange une carcasse de cerf sur un chemin de gravier ; suis-la jusqu'à un sanctuaire-totem dont les vapeurs t'endorment. Récompense de la quête : le fusil Mister Mangrove Laird 350, et jusqu'à 10 000 $ selon certains guides."
     },
     {
      "id": "secrets-10",
@@ -412,15 +406,13 @@
      "id": "secrets-24",
      "t": "L'usine à nounours (entrepôt Apollo Aggregates)",
      "w": "Au sud-est de Hamlet, après trois piscines",
-     "d": "Entrepôt rouge Apollo Aggregates, à forcer par la porte latérale grise. Dès le chapitre 1, environ 20 000 $ au total. Lunettes dans la caisse jaune dehors · SMG Type 9 (à droite de l'entrée) et fusil Duke 556 · sac de billets marqués · cocaïne dans les vans à nounours et sur les bureaux · pistolet Kalinga 50 · coffre avec une carte Leroy Rook (~6 000 $ chez le prêteur sur gages) · ouvre le rideau arrière : un 2e van · un guide dit que le sac de billets revient après un chargement de sauvegarde (~8 640 $ à chaque fois) ; ça a pu être corrigé par le patch du 8 décembre.",
-     "g": "maj"
+     "d": "Entrepôt rouge Apollo Aggregates, à forcer par la porte latérale grise. Dès le chapitre 1, environ 20 000 $ au total. Lunettes dans la caisse jaune dehors · SMG Type 9 (à droite de l'entrée) et fusil Duke 556 · sac de billets marqués · cocaïne dans les vans à nounours et sur les bureaux · pistolet Kalinga 50 · coffre avec une carte Leroy Rook (~6 000 $ chez le prêteur sur gages) · ouvre le rideau arrière : un 2e van · un guide dit que le sac de billets revient après un chargement de sauvegarde (~8 640 $ à chaque fois) ; ça a pu être corrigé par le patch du 8 décembre."
     },
     {
      "id": "secrets-25",
      "t": "Le Manatee Motel au tigre",
      "w": "Au sud-ouest de Hamlet",
-     "d": "Dès la fin de « Gone Fishing ». Suis les cris : un tigre du Bengale attaque à l'intérieur. Neutralise-le, puis fouille les chambres : entre 1 400 et 3 000 $ selon les sources (coffre compris), ~640 $ de cocaïne et le sniper Kingfisher's Laird 350.",
-     "g": "maj"
+     "d": "Dès la fin de « Gone Fishing ». Suis les cris : un tigre du Bengale attaque à l'intérieur. Neutralise-le, puis fouille les chambres : entre 1 400 et 3 000 $ selon les sources (coffre compris), ~640 $ de cocaïne et le sniper Kingfisher's Laird 350."
     },
     {
      "id": "secrets-26",
@@ -469,22 +461,21 @@
      "id": "secrets-33",
      "t": "Le rituel du pentagramme",
      "w": "Entrepôt abandonné près de la voie ferrée, nord de Capri (près de Tortoise Lake)",
-     "d": "La nuit, allonge sur le pentagramme une personne assommée ou morte, puis mets fin à la possession par le feu (cocktail Molotov ou jerrican). Courte séquence d'horreur. Sauvegarde avant.",
-     "g": "maj"
+     "d": "La nuit, allonge sur le pentagramme une personne assommée ou morte, puis mets fin à la possession par le feu (cocktail Molotov ou jerrican). Courte séquence d'horreur. Sauvegarde avant."
     },
     {
      "id": "secrets-34",
      "t": "Le tueur de Lake Bonner",
-     "w": "Lake Bonner",
-     "d": "Après minuit, examine les quatre victimes laissées avec une carte de visite, puis lis la note dans la maison au nord-ouest.",
-     "g": "com"
+     "w": "Quartier de Lake Bonner, près de Waning Sands",
+     "d": "Après minuit, sans marqueur : un carillon sonne près de chaque corps · prends un Cut-Off Tool · White Wash : sud du quartier, derrière une maison au mur tagué en rouge · Garden Waste : nord, garage d'où coule du sang · Filthy Fornicator : sud-ouest, maison avec piscine ; fouille le corps et prends le carnet · Noise Pollution : hors du quartier, sur un chantier, conteneur SCOOP près d'un engin, à ouvrir au Cut-Off Tool · maison de Karen : nord-ouest, au bout de la rue, entre par la porte latérale · arme en main, prends sur le panneau le carnet du règlement de la Lake Bonner Homeowners' Association : elle attaque au spray au poivre puis au couteau · ensuite, fouille la pièce et pars avec sa moto.",
+     "g": "maj",
+     "p": "waning"
     },
     {
      "id": "secrets-35",
      "t": "Le bateau fantôme et le Cursed Knife",
      "w": "Phare St. Lucia, nord de Little Hardin Island",
-     "d": "Vas-y la nuit, à partir de 22 h · lis le journal près de la cheminée, dans la maison en ruine de l'îlot au nord-ouest du phare · prends un bateau avec équipement de plongée et file plein est jusqu'à ce que le brouillard arrive et que le moteur coupe · plonge jusqu'à l'épave : le Cursed Knife · après 1 h du matin, aux jumelles depuis le phare, tu vois le bateau fantôme.",
-     "g": "maj"
+     "d": "Vas-y la nuit, à partir de 22 h · lis le journal près de la cheminée, dans la maison en ruine de l'îlot au nord-ouest du phare · prends un bateau avec équipement de plongée et file plein est jusqu'à ce que le brouillard arrive et que le moteur coupe · plonge jusqu'à l'épave : le Cursed Knife · après 1 h du matin, aux jumelles depuis le phare, tu vois le bateau fantôme."
     },
     {
      "id": "secrets-36",
@@ -590,28 +581,40 @@
      "t": "Le bunker de Freddie (ouragans)",
      "w": "Au nord du Lac Leonida (Ambrosia)",
      "d": "Force une première fois l'enceinte, reviens plus tard, passe par le château d'eau et ouvre la porte du bunker. Récompense : la météo « ouragan » se débloque dans le jeu. Les guides ne sont pas d'accord sur le cash à la clé.",
-     "g": "new,com"
+     "g": "com"
     },
     {
      "id": "secrets-53",
      "t": "Le planeur dans l'arbre",
      "w": "Îlots de Bobcat Bight, au nord-ouest de North Mariana County",
-     "d": "En bateau ou en jet-ski. Une fois à terre, regarde dans les arbres : un paramoteur écrasé pend à une branche. Tire dans la voile pour le faire tomber et ramasse le pistolet légendaire Turnt Nipper .38.",
-     "g": "new"
+     "d": "En bateau ou en jet-ski. Une fois à terre, regarde dans les arbres : un paramoteur écrasé pend à une branche. Tire dans la voile pour le faire tomber et ramasse le pistolet légendaire Turnt Nipper .38."
     },
     {
      "id": "secrets-54",
      "t": "Trophée Catch Me If You Can",
      "w": "Portes E3/E4 de l'aéroport VCIA, Vice City",
-     "d": "Un jet est garé aux portes d'embarquement E3/E4 : vole-le et parcours environ un kilomètre en l'air pour le trophée caché.",
-     "g": "new"
+     "d": "Un jet est garé aux portes d'embarquement E3/E4 : vole-le et parcours environ un kilomètre en l'air pour le trophée caché."
     },
     {
      "id": "secrets-55",
      "t": "Le flyer NoFlushers de l'Ajax Gym",
      "w": "Ajax Gym, Rialto Islands (Vice City)",
      "d": "Dans une cabine des toilettes hommes, scanne le flyer avec WAiNK : ça lance une quête secrète. Parle à Jose Bermudez, puis va au motel indiqué : escalier de droite, deuxième porte.",
-     "g": "new,com"
+     "g": "com"
+    },
+    {
+     "id": "secrets-x-hangar-bluegrass",
+     "t": "Le hangar aux armes de Bluegrass",
+     "w": "Chantier sous un pont ferroviaire, Bluegrass (South Vice-Dale County)",
+     "d": "Avec Jason et Lucia ensemble, colle-toi à la grande porte coulissante bleue du hangar · sans t'éloigner, change de personnage plusieurs fois de suite : la porte s'ouvre et reste ouverte · dedans, une dizaine d'armes modifiées : fusils KZ-59, Duke 556 et VF-G1, SMG VF5, PD-90 et Schlamm DW-9, fusil M306 TMR, fusil à pompe Girardi Super 400, pistolets Schlamm DRX, Duke 1922 et Kalinga .50, plus couteaux, grenades et gilet pare-balles noir · le stock revient chaque jour. Risque de ne pas marcher au chapitre 4 (duo séparé) et d'être corrigé par un patch.",
+     "g": "new"
+    },
+    {
+     "id": "secrets-x-python-influenceuse",
+     "t": "L'influenceuse avalée par un serpent",
+     "w": "Marais à l'est de l'Alligator Slaughterhouse, sud de la Pelican River (Mariana County)",
+     "d": "Le plus simple : en hélico ou en avion, sinon en barque par les canaux (attention aux alligators) · un serpent géant mort, des jambes qui dépassent de sa gueule · le téléphone de la victime est caché dans l'herbe tout près : ramasse-le et regarde la vidéo, qui se termine par la morsure. Rien à gagner, juste glauque.",
+     "g": "new"
     }
    ]
   },
@@ -706,8 +709,7 @@
      "id": "armes-13",
      "t": "Gutter Ball (fusil à pompe)",
      "w": "Kingpin Bowling, Port Gellhorn",
-     "d": "Ramasse les trois objets de valeur dans la salle tenue par un gang, puis sème la police : fusil Gutter Ball et trophée Let's Go Bowling.",
-     "g": "maj"
+     "d": "Ramasse les trois objets de valeur dans la salle tenue par un gang, puis sème la police : fusil Gutter Ball et trophée Let's Go Bowling."
     },
     {
      "id": "armes-14",
@@ -738,23 +740,28 @@
      "id": "armes-18",
      "t": "Turnt Nipper .38",
      "w": "Îlots de Bobcat Bight",
-     "d": "Pistolet légendaire du planeur dans l'arbre (fiche dans Planques).",
-     "g": "new"
+     "d": "Pistolet légendaire du planeur dans l'arbre (fiche dans Planques)."
     },
     {
      "id": "armes-19",
      "t": "Mister Mangrove Laird 350",
      "w": "Quêtes de Kirk",
      "d": "Récompense des missions du Skunk Ape (fiche dans Planques).",
-     "g": "new",
      "p": "gullet"
     },
     {
      "id": "armes-20",
      "t": "Cursed Knife",
      "w": "Épave à l'est de Little Hardin Island",
-     "d": "Fiche du bateau fantôme dans Planques.",
-     "g": "new"
+     "d": "Fiche du bateau fantôme dans Planques."
+    },
+    {
+     "id": "armes-x-pelican-griffin",
+     "t": "4 armes gratuites : Pelican Valley et bunker Griffin",
+     "w": "Cabane du marais au sud de Hamlet (Pelican Valley) et Griffin Shooting Range (Balsero)",
+     "d": "Pelican Valley : va dans la grande cabane ouverte au toit couvert de lianes (pas le petit abri) · revolver Swamp Bait Akulus au sol · sniper Cruel Huntsman's SM-69 et munitions sur la terrasse en bois, près des carcasses · Griffin : depuis le stand de tir, traverse vers l'allée goudronnée au panneau, escalade le grillage et suis les tuyaux rouges jusqu'à la caravane bleue aux paraboles · trappe au sol devant la cuisinière, descends l'échelle · pistolet-mitrailleur Conspiracist Type 9 dans la mallette sur l'établi, lance-roquettes Hauners H-AT près des coffres. Peut-être dispo dès le chapitre 1, pas confirmé.",
+     "g": "new",
+     "p": "pelican,balsero"
     }
    ]
   },
@@ -806,7 +813,7 @@
      "t": "La DeLorean de Retour vers le futur",
      "w": "Manoir tout en haut, près de Vice Beach",
      "d": "Sans gardes. Entre au slim jim, plaque « FLX PWRD » (le convecteur temporel), puis immatricule-la chez Vice Auto Customs. Look du film : peinture grise Satin Metallic, 4e option de splitter avant et de diffuseur arrière, 2e option de toit. Info d'un seul créateur de contenu.",
-     "g": "new,com"
+     "g": "com"
     }
    ]
   },
@@ -970,7 +977,14 @@
      "t": "Fin du chapitre 1 : ne garde pas ton cash",
      "w": "Chapitre 1",
      "d": "L'argent gagné au chapitre 1 ne passe pas au chapitre 2 : inutile de farmer avant, dépense-le en armes, tenues et améliorations.",
-     "g": "maj,rat,Chap. 1"
+     "g": "rat,Chap. 1"
+    },
+    {
+     "id": "argent-x-epandeur",
+     "t": "Braquer une boutique à l'épandeur à fumier",
+     "w": "Tracteur Jack Sheepe avec épandeur, puis la boutique de ton choix",
+     "d": "Trouve un tracteur avec épandeur : la rencontre Tractor Revenge, sur la route entre le Starlet Motel et Frogswater (dès le chapitre 2), en fournit un, sinon fouille les fermes · gare-toi buse tournée vers l'entrée du magasin · choisis Manure Spray dans la roue d'armes et arrose l'intérieur · attends que tout le monde s'enfuie, entre et vide caisses et vitrines · reste prudent : les vigiles reviennent parfois et l'alarme reste à gérer. Des joueurs vident ainsi des bijouteries sans attirer la police, mais ça ne marche pas à chaque fois.",
+     "g": "new,com"
     }
    ]
   },
@@ -1433,15 +1447,22 @@
      "id": "eggs-33",
      "t": "La carte de Liberty City du Platypus IV",
      "w": "Cargo Platypus IV, Millport",
-     "d": "Le bateau de GTA IV est amarré à Millport : à bord, une carte de Liberty City avec le nombre 290428. Les fans y lisent le 29 avril 2028, les 20 ans de GTA IV. Rien d'officiel.",
-     "g": "new"
+     "d": "Le bateau de GTA IV est amarré à Millport : à bord, une carte de Liberty City avec le nombre 290428. Les fans y lisent le 29 avril 2028, les 20 ans de GTA IV. Rien d'officiel."
     },
     {
      "id": "eggs-34",
      "t": "Liberty City dans Street Trash III",
      "w": "Mini-jeu Street Trash III",
      "d": "Une carte très détaillée de Liberty City y apparaît.",
-     "g": "new,com"
+     "g": "com"
+    },
+    {
+     "id": "eggs-x-ratface",
+     "t": "Ratface, la parodie de Batman",
+     "w": "Cartes dans tout Leonida ; costume au manoir de Dante Fresh, Starfish Island",
+     "d": "36 cartes The Legends of Ratface : 12 titres, chacun en bleu, bordeaux et violet (suivi : Progress > Collections > Collectible Cards) · Death of Swallow (violet) : bureau aux bougies près de l'escalier, dans la chambre façon Silent Hill du Marbelle Hotel · Illuminaughty (violet) : panneau de liège au-dessus du ventilateur, dans le garage du complotiste de Belville · d'autres sont dans des coffres · chapitre 4, mission Fresh Evidence : au sous-sol de Dante, une pièce à côté de la salle de surveillance expose le costume de Ratman sur un mannequin, impossible à prendre en jeu normal · tatouage Ratface Salute chez Dominion Ink (Downtown), 6 890 $.",
+     "g": "new,com",
+     "p": "starfish,vicecity,belville"
     }
    ]
   },
@@ -1551,8 +1572,7 @@
      "id": "astuces-16",
      "t": "Installer les mises à jour du jeu",
      "w": "Console (ferme le jeu pour installer)",
-     "d": "30 novembre : intérêts BuckMe de nouveau versés, sauts de cascade qui comptent, heure qui avance au chapitre 2 · 8 décembre (1.003.001) : débloque les missions Fully Catered, Power Play et The Cartel Heist · corrige le blocage au Joey's Mod Shop et les étoiles de recherche mal appliquées · sauvegarde auto améliorée · le glitch d'argent du sac de butin ne marche plus.",
-     "g": "maj"
+     "d": "30 novembre : intérêts BuckMe de nouveau versés, sauts de cascade qui comptent, heure qui avance au chapitre 2 · 8 décembre (1.003.001) : débloque les missions Fully Catered, Power Play et The Cartel Heist · corrige le blocage au Joey's Mod Shop et les étoiles de recherche mal appliquées · sauvegarde auto améliorée · le glitch d'argent du sac de butin ne marche plus."
     },
     {
      "id": "astuces-17",
@@ -1995,12 +2015,52 @@
      "t": "Wyman : '72 Deviant (1 000 $)",
      "w": "Casse de Wyman, en bordure de Capri",
      "d": "Aucune épave : attends son appel, paie et récupère-la. Pour toutes ses voitures, immatricule-les au Pay 'n' Spray (100 $) ou gare-les dans un garage, sinon elles repartent à la casse de Wyman.",
-     "g": "new,ue"
+     "g": "ue"
     }
    ]
   }
  ],
  "sources": [
+  {
+   "u": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
+   "l": "Game Rant — hangar d'armes de Bluegrass"
+  },
+  {
+   "u": "https://playday.one/2026/12/14/gta-6-manure-spreader-robbery-trick/",
+   "l": "PlayDay — braquage à l'épandeur"
+  },
+  {
+   "u": "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/the-swallowed-influencer/",
+   "l": "Dexerto — l'influenceuse avalée"
+  },
+  {
+   "u": "https://xboxplay.games/gta-6/gta-6-influencer-eaten-by-python-location-guide-77608",
+   "l": "Xbox & Play — accès au marais du serpent"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-is-hiding-a-36-card-batman-parody-called-the-legends-of-ratface-634d",
+   "l": "GTA BOOM — cartes Ratface"
+  },
+  {
+   "u": "https://cosmicbook.news/gta-6-ratman-suit",
+   "l": "Cosmic Book News — costume de Ratman"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-where-to-find-four-hidden-weapons-in-pelican-valley-and-the-griffin-bunker-in-chapter-1-13f1",
+   "l": "GTA BOOM — armes de Pelican Valley et Griffin"
+  },
+  {
+   "u": "https://www.videogameschronicle.com/guide/gta-6-killer-karen-mission-guide/",
+   "l": "VGC — Killer Karen de Lake Bonner"
+  },
+  {
+   "u": "https://www.vice.com/en/article/creepiest-gta-6-easter-eggs/",
+   "l": "VICE — easter eggs les plus glauques"
+  },
+  {
+   "u": "https://www.comingsoon.net/games/news/2244205-gta-6-underwater-easter-egg-burg-industries",
+   "l": "ComingSoon — labos sous-marins BURG"
+  },
   {
    "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-update-patch-notes/",
    "l": "GamesRadar+ — patch du 8 décembre"
