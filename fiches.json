@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 3,
- "date": "2026-12-15",
- "label": "15 déc.",
+ "version": 4,
+ "date": "2026-12-16",
+ "label": "16 déc.",
  "news": {
-  "title": "Nouveautés du 15 décembre",
-  "text": "un hangar d'armes secret à Bluegrass qui s'ouvre en changeant de perso, l'influenceuse avalée par un serpent, les cartes et le costume Ratface, le braquage à l'épandeur à fumier, 4 armes gratuites à Pelican Valley et au bunker Griffin, et le tueur de Lake Bonner et le labo BURG détaillés pas à pas."
+  "title": "Nouveautés du 16 décembre",
+  "text": "le bunker de Freddie détaillé pas à pas avec le pyjama lapin ratable de Lucia et la météo ouragan, la borne d'arcade secrète de l'Electric Fang Tattoo, et une voiture abandonnée à Cottonmouth Lake dont la cocaïne peut réapparaître."
  },
  "sections": [
   {
@@ -192,8 +192,7 @@
      "c": [
       "7304",
       "880585"
-     ],
-     "g": "maj"
+     ]
     },
     {
      "id": "codes-6",
@@ -468,7 +467,6 @@
      "t": "Le tueur de Lake Bonner",
      "w": "Quartier de Lake Bonner, près de Waning Sands",
      "d": "Après minuit, sans marqueur : un carillon sonne près de chaque corps · prends un Cut-Off Tool · White Wash : sud du quartier, derrière une maison au mur tagué en rouge · Garden Waste : nord, garage d'où coule du sang · Filthy Fornicator : sud-ouest, maison avec piscine ; fouille le corps et prends le carnet · Noise Pollution : hors du quartier, sur un chantier, conteneur SCOOP près d'un engin, à ouvrir au Cut-Off Tool · maison de Karen : nord-ouest, au bout de la rue, entre par la porte latérale · arme en main, prends sur le panneau le carnet du règlement de la Lake Bonner Homeowners' Association : elle attaque au spray au poivre puis au couteau · ensuite, fouille la pièce et pars avec sa moto.",
-     "g": "maj",
      "p": "waning"
     },
     {
@@ -579,9 +577,10 @@
     {
      "id": "secrets-52",
      "t": "Le bunker de Freddie (ouragans)",
-     "w": "Au nord du Lac Leonida (Ambrosia)",
-     "d": "Force une première fois l'enceinte, reviens plus tard, passe par le château d'eau et ouvre la porte du bunker. Récompense : la météo « ouragan » se débloque dans le jeu. Les guides ne sont pas d'accord sur le cash à la clé.",
-     "g": "com"
+     "w": "Au nord du Lac Leonida (North Leonard County) : SR-27 vers l'ouest depuis One-Eyed Willie's Auto Shop, panneau Ripe Pick'ns Grove",
+     "d": "1re visite : parle dans l'interphone de l'entrée, on te refuse l'accès · longe la clôture à droite jusqu'aux conteneurs : passe par le trou du grillage, scanne le HVY Bulldozer avec WAiNK, puis pousse le conteneur orange avec lui pour dégager une échelle souterraine · suis les tunnels, active le Focus pour repérer les mines et abats les 2 drones · essaie la porte : Freddie devient un contact et t'écrit 1 ou 2 jours plus tard (mission Retest Freddie's Defenses) · si tu veux le pyjama lapin de Lucia (ratable), fais la mission avec elle et sauvegarde avant · le tunnel est muré : grimpe au château d'eau au nord-est, saute dans l'enceinte, évite les mines, drones par 2 puis par 3 · à la porte, Freddie te fait visiter, puis un ouragan arrive · avec Lucia, appelle Jason avant de choisir pour ne pas froisser votre relation, puis choisis Stay : le pyjama (Cream Bunny Print Pajama T-Shirt et Shorts) arrive dans sa garde-robe · récompenses : 10 000 $, la météo ouragan dans Leonida quel que soit ton choix, et tu peux récupérer la Benefactor Dubsta de Freddie. Compte pour Strangers & Freaks.",
+     "g": "maj,rat",
+     "p": "lakeleonida"
     },
     {
      "id": "secrets-53",
@@ -606,15 +605,13 @@
      "id": "secrets-x-hangar-bluegrass",
      "t": "Le hangar aux armes de Bluegrass",
      "w": "Chantier sous un pont ferroviaire, Bluegrass (South Vice-Dale County)",
-     "d": "Avec Jason et Lucia ensemble, colle-toi à la grande porte coulissante bleue du hangar · sans t'éloigner, change de personnage plusieurs fois de suite : la porte s'ouvre et reste ouverte · dedans, une dizaine d'armes modifiées : fusils KZ-59, Duke 556 et VF-G1, SMG VF5, PD-90 et Schlamm DW-9, fusil M306 TMR, fusil à pompe Girardi Super 400, pistolets Schlamm DRX, Duke 1922 et Kalinga .50, plus couteaux, grenades et gilet pare-balles noir · le stock revient chaque jour. Risque de ne pas marcher au chapitre 4 (duo séparé) et d'être corrigé par un patch.",
-     "g": "new"
+     "d": "Avec Jason et Lucia ensemble, colle-toi à la grande porte coulissante bleue du hangar · sans t'éloigner, change de personnage plusieurs fois de suite : la porte s'ouvre et reste ouverte · dedans, une dizaine d'armes modifiées : fusils KZ-59, Duke 556 et VF-G1, SMG VF5, PD-90 et Schlamm DW-9, fusil M306 TMR, fusil à pompe Girardi Super 400, pistolets Schlamm DRX, Duke 1922 et Kalinga .50, plus couteaux, grenades et gilet pare-balles noir · le stock revient chaque jour. Risque de ne pas marcher au chapitre 4 (duo séparé) et d'être corrigé par un patch."
     },
     {
      "id": "secrets-x-python-influenceuse",
      "t": "L'influenceuse avalée par un serpent",
      "w": "Marais à l'est de l'Alligator Slaughterhouse, sud de la Pelican River (Mariana County)",
-     "d": "Le plus simple : en hélico ou en avion, sinon en barque par les canaux (attention aux alligators) · un serpent géant mort, des jambes qui dépassent de sa gueule · le téléphone de la victime est caché dans l'herbe tout près : ramasse-le et regarde la vidéo, qui se termine par la morsure. Rien à gagner, juste glauque.",
-     "g": "new"
+     "d": "Le plus simple : en hélico ou en avion, sinon en barque par les canaux (attention aux alligators) · un serpent géant mort, des jambes qui dépassent de sa gueule · le téléphone de la victime est caché dans l'herbe tout près : ramasse-le et regarde la vidéo, qui se termine par la morsure. Rien à gagner, juste glauque."
     }
    ]
   },
@@ -760,7 +757,6 @@
      "t": "4 armes gratuites : Pelican Valley et bunker Griffin",
      "w": "Cabane du marais au sud de Hamlet (Pelican Valley) et Griffin Shooting Range (Balsero)",
      "d": "Pelican Valley : va dans la grande cabane ouverte au toit couvert de lianes (pas le petit abri) · revolver Swamp Bait Akulus au sol · sniper Cruel Huntsman's SM-69 et munitions sur la terrasse en bois, près des carcasses · Griffin : depuis le stand de tir, traverse vers l'allée goudronnée au panneau, escalade le grillage et suis les tuyaux rouges jusqu'à la caravane bleue aux paraboles · trappe au sol devant la cuisinière, descends l'échelle · pistolet-mitrailleur Conspiracist Type 9 dans la mallette sur l'établi, lance-roquettes Hauners H-AT près des coffres. Peut-être dispo dès le chapitre 1, pas confirmé.",
-     "g": "new",
      "p": "pelican,balsero"
     }
    ]
@@ -984,7 +980,15 @@
      "t": "Braquer une boutique à l'épandeur à fumier",
      "w": "Tracteur Jack Sheepe avec épandeur, puis la boutique de ton choix",
      "d": "Trouve un tracteur avec épandeur : la rencontre Tractor Revenge, sur la route entre le Starlet Motel et Frogswater (dès le chapitre 2), en fournit un, sinon fouille les fermes · gare-toi buse tournée vers l'entrée du magasin · choisis Manure Spray dans la roue d'armes et arrose l'intérieur · attends que tout le monde s'enfuie, entre et vide caisses et vitrines · reste prudent : les vigiles reviennent parfois et l'alarme reste à gérer. Des joueurs vident ainsi des bijouteries sans attirer la police, mais ça ne marche pas à chaque fois.",
-     "g": "new,com"
+     "g": "com"
+    },
+    {
+     "id": "argent-x-voiture-cottonmouth",
+     "t": "La voiture à cocaïne de Cottonmouth Lake",
+     "w": "Voiture abandonnée dans les arbres, Cottonmouth Lake (au sud-est de Gullet Marsh, à l'ouest des Shoeless Keys)",
+     "d": "Viens en van et gare-le à courte distance (attention aux alligators) · laisse l'autre perso dans le van et sors en tapotant deux fois Triangle/Y pour laisser tourner le moteur · prends les 3 paquets de cocaïne du coffre (jusqu'à 3 600 $) et le fusil Mason & Keen Longshot Sporting Shotgun · recule d'une centaine de mètres, attends quelques secondes, reviens et vérifie le coffre : chez certains joueurs, la cocaïne réapparaît et tu peux recommencer · revends chez Tyrone (environ 1 200 $ le paquet) plutôt que chez Yasmani (800 $) · beaucoup n'arrivent pas à faire réapparaître le butin, et un patch peut corriger l'astuce.",
+     "g": "new,com",
+     "p": "gullet"
     }
    ]
   },
@@ -1461,7 +1465,7 @@
      "t": "Ratface, la parodie de Batman",
      "w": "Cartes dans tout Leonida ; costume au manoir de Dante Fresh, Starfish Island",
      "d": "36 cartes The Legends of Ratface : 12 titres, chacun en bleu, bordeaux et violet (suivi : Progress > Collections > Collectible Cards) · Death of Swallow (violet) : bureau aux bougies près de l'escalier, dans la chambre façon Silent Hill du Marbelle Hotel · Illuminaughty (violet) : panneau de liège au-dessus du ventilateur, dans le garage du complotiste de Belville · d'autres sont dans des coffres · chapitre 4, mission Fresh Evidence : au sous-sol de Dante, une pièce à côté de la salle de surveillance expose le costume de Ratman sur un mannequin, impossible à prendre en jeu normal · tatouage Ratface Salute chez Dominion Ink (Downtown), 6 890 $.",
-     "g": "new,com",
+     "g": "com",
      "p": "starfish,vicecity,belville"
     }
    ]
@@ -1901,9 +1905,9 @@
     {
      "id": "ultimate-1",
      "t": "Electric Fang Tattoo Parlor",
-     "w": "Coral Ave, Stockyard, Vice City",
-     "d": "Style > Tattoos, onglets bleus.",
-     "g": "ue"
+     "w": "Coral Ave, Stockyard, Vice City (bâtiment du Hub Gallery)",
+     "d": "Style > Tattoos, onglets bleus · entre par la porte latérale sous l'enseigne rouge, à côté de l'escalier rose (les portes de la Redford Gallery restent fermées) · secret : utilise la borne d'arcade du salon, la déco noir et blanc devient néon quelques secondes · un tatouage de dos « butterfly lady » se débloque ensuite · avec Jason et Lucia ensemble au niveau de relation 4 (Hot Together), un tatouage Twins assorti est aussi possible · après l'achat, relance la borne et attends l'animation du homard : un T-shirt se débloque à acheter chez Stock 305 · Lucia ne peut se faire tatouer qu'à partir du chapitre 2.",
+     "g": "ue,maj,com"
     },
     {
      "id": "ultimate-2",
@@ -2021,6 +2025,30 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.pushsquare.com/guides/gta-6-retest-freddies-defenses-walkthrough",
+   "l": "Push Square — bunker de Freddie pas à pas"
+  },
+  {
+   "u": "https://gameriv.com/gta-6-how-to-get-lucia-bunny-pajamas/",
+   "l": "GameRiv — pyjama lapin de Lucia"
+  },
+  {
+   "u": "https://www.powerpyx.com/gta-6-retest-freddies-defenses/",
+   "l": "PowerPyx — Retest Freddie's Defenses"
+  },
+  {
+   "u": "https://www.playstationlifestyle.net/2026/12/15/gta-6-bizarre-tattoo-shop-unexpected-surprise",
+   "l": "PlayStation LifeStyle — secret de l'Electric Fang Tattoo"
+  },
+  {
+   "u": "https://allthings.how/gta-6-electric-fang-tattoo-parlour/",
+   "l": "AllThings.How — accès à l'Electric Fang Tattoo"
+  },
+  {
+   "u": "https://www.gamingbible.com/news/gta-6-abandoned-car-money-stash-location-guide-315429-20261214",
+   "l": "GamingBible — voiture à cocaïne de Cottonmouth Lake"
+  },
   {
    "u": "https://gamerant.com/gta-6-hidden-warehouse-weapons-vice-dale-location/",
    "l": "Game Rant — hangar d'armes de Bluegrass"
