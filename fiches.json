@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 4,
- "date": "2026-12-16",
- "label": "16 déc.",
+ "version": 5,
+ "date": "2026-12-17",
+ "label": "17 déc.",
  "news": {
-  "title": "Nouveautés du 16 décembre",
-  "text": "le bunker de Freddie détaillé pas à pas avec le pyjama lapin ratable de Lucia et la météo ouragan, la borne d'arcade secrète de l'Electric Fang Tattoo, et une voiture abandonnée à Cottonmouth Lake dont la cocaïne peut réapparaître."
+  "title": "Nouveautés du 17 décembre",
+  "text": "le tunnel secret de la prison qui mène au pistolet Convict Kalinga .50 et à l'Emancipator Stallion pare-balles (code 120113), la traînée de sang de la MacAlister Gold Mine, l'astuce « Freshen Up » qui recharge le Focus, et le fusil-harpon de Jimmy le marin ivre."
  },
  "sections": [
   {
@@ -240,6 +240,17 @@
      "c": [
       "3612"
      ]
+    },
+    {
+     "id": "codes-x-tunnel-prison",
+     "t": "Le tunnel de la prison (Emancipator Stallion)",
+     "w": "Grange rouge au nord de Leonida State Prison, Gellhorn (South Kelly County), puis maison à l'ouest d'Ambrosia (North Kelly County)",
+     "d": "Viens seul : si ton partenaire est avec toi, choisis « Split Up », sinon la grange reste fermée · entre par la porte latérale et descends l'échelle de la trappe au sol · suis le tunnel inondé jusqu'au cul-de-sac où un détenu est mort sous des poutres · prends le pistolet unique Convict Kalinga .50 (avec lampe) et la carte de visite Anthony's Auto Repair : le code est au dos · si la trappe est condamnée en sortant, tire dans les planches · va à la maison à l'ouest d'Ambrosia, côté Frogswater : des hommes armés gardent les lieux · tape le code sur le clavier du garage derrière la maison · tu récupères la Classique Emancipator Stallion unique (nitro, vitres et pneus pare-balles) : fais-la enregistrer chez Pay 'N' Spray, elle n'est pas ajoutée d'office à ton garage.",
+     "g": "new",
+     "c": [
+      "120113"
+     ],
+     "p": "gellhorn,ambrosia"
     }
    ]
   },
@@ -579,7 +590,7 @@
      "t": "Le bunker de Freddie (ouragans)",
      "w": "Au nord du Lac Leonida (North Leonard County) : SR-27 vers l'ouest depuis One-Eyed Willie's Auto Shop, panneau Ripe Pick'ns Grove",
      "d": "1re visite : parle dans l'interphone de l'entrée, on te refuse l'accès · longe la clôture à droite jusqu'aux conteneurs : passe par le trou du grillage, scanne le HVY Bulldozer avec WAiNK, puis pousse le conteneur orange avec lui pour dégager une échelle souterraine · suis les tunnels, active le Focus pour repérer les mines et abats les 2 drones · essaie la porte : Freddie devient un contact et t'écrit 1 ou 2 jours plus tard (mission Retest Freddie's Defenses) · si tu veux le pyjama lapin de Lucia (ratable), fais la mission avec elle et sauvegarde avant · le tunnel est muré : grimpe au château d'eau au nord-est, saute dans l'enceinte, évite les mines, drones par 2 puis par 3 · à la porte, Freddie te fait visiter, puis un ouragan arrive · avec Lucia, appelle Jason avant de choisir pour ne pas froisser votre relation, puis choisis Stay : le pyjama (Cream Bunny Print Pajama T-Shirt et Shorts) arrive dans sa garde-robe · récompenses : 10 000 $, la météo ouragan dans Leonida quel que soit ton choix, et tu peux récupérer la Benefactor Dubsta de Freddie. Compte pour Strangers & Freaks.",
-     "g": "maj,rat",
+     "g": "rat",
      "p": "lakeleonida"
     },
     {
@@ -612,6 +623,14 @@
      "t": "L'influenceuse avalée par un serpent",
      "w": "Marais à l'est de l'Alligator Slaughterhouse, sud de la Pelican River (Mariana County)",
      "d": "Le plus simple : en hélico ou en avion, sinon en barque par les canaux (attention aux alligators) · un serpent géant mort, des jambes qui dépassent de sa gueule · le téléphone de la victime est caché dans l'herbe tout près : ramasse-le et regarde la vidéo, qui se termine par la morsure. Rien à gagner, juste glauque."
+    },
+    {
+     "id": "secrets-x-mine-macalister",
+     "t": "Le mystère de la MacAlister Gold Mine",
+     "w": "MacAlister Gold Mine, collines au sud de Bonanza et à l'ouest de Moreau (Lummox County), en bordure du Mount Kalaga National Park",
+     "d": "Ne saute pas dans le puits ouvert : la chute tue · cherche le tunnel bas creusé dans la colline sous les ruines et entre avec la lampe torche (roue des armes), il fait noir complet · un ours noir peut s'y trouver, règle-le d'abord · au coude du fond, éclaire le mur vers le haut : une traînée de sang monte vers une plateforme en planches, avec une échelle cassée et des os · personne n'a encore réussi à l'atteindre (escalade et empilement de véhicules ont échoué) et rien n'est à gagner pour l'instant.",
+     "g": "new,com",
+     "p": "moreau,bonanza"
     }
    ]
   },
@@ -758,6 +777,14 @@
      "w": "Cabane du marais au sud de Hamlet (Pelican Valley) et Griffin Shooting Range (Balsero)",
      "d": "Pelican Valley : va dans la grande cabane ouverte au toit couvert de lianes (pas le petit abri) · revolver Swamp Bait Akulus au sol · sniper Cruel Huntsman's SM-69 et munitions sur la terrasse en bois, près des carcasses · Griffin : depuis le stand de tir, traverse vers l'allée goudronnée au panneau, escalade le grillage et suis les tuyaux rouges jusqu'à la caravane bleue aux paraboles · trappe au sol devant la cuisinière, descends l'échelle · pistolet-mitrailleur Conspiracist Type 9 dans la mallette sur l'établi, lance-roquettes Hauners H-AT près des coffres. Peut-être dispo dès le chapitre 1, pas confirmé.",
      "p": "pelican,balsero"
+    },
+    {
+     "id": "armes-x-harpon-jimmy",
+     "t": "Le fusil-harpon de Jimmy, le marin ivre",
+     "w": "Bar The Rusty Anchor (Key Lento)",
+     "d": "Le capitaine Jimmy, ivre, te menace avec un fusil-harpon pour te soutirer de l'argent · refuse sa première demande : il descend à 5 $, accepte et paie · suis-le quand il titube vers l'eau, assomme-le · récupère le fusil-harpon, sa casquette et tes 5 $.",
+     "g": "new,com",
+     "p": "keylento"
     }
    ]
   },
@@ -987,7 +1014,7 @@
      "t": "La voiture à cocaïne de Cottonmouth Lake",
      "w": "Voiture abandonnée dans les arbres, Cottonmouth Lake (au sud-est de Gullet Marsh, à l'ouest des Shoeless Keys)",
      "d": "Viens en van et gare-le à courte distance (attention aux alligators) · laisse l'autre perso dans le van et sors en tapotant deux fois Triangle/Y pour laisser tourner le moteur · prends les 3 paquets de cocaïne du coffre (jusqu'à 3 600 $) et le fusil Mason & Keen Longshot Sporting Shotgun · recule d'une centaine de mètres, attends quelques secondes, reviens et vérifie le coffre : chez certains joueurs, la cocaïne réapparaît et tu peux recommencer · revends chez Tyrone (environ 1 200 $ le paquet) plutôt que chez Yasmani (800 $) · beaucoup n'arrivent pas à faire réapparaître le butin, et un patch peut corriger l'astuce.",
-     "g": "new,com",
+     "g": "com",
      "p": "gullet"
     }
    ]
@@ -1649,6 +1676,14 @@
      "t": "Ne pas aller trop loin en mer",
      "w": "Bord de la carte",
      "d": "Trop au large (surtout la nuit), le moteur lâche, le bateau brûle ou coule, et tu perds de la santé dans l'eau jusqu'à la mort. Rien n'a été trouvé au-delà."
+    },
+    {
+     "id": "astuces-x-freshen-up",
+     "t": "Se rafraîchir au lavabo (Focus en bonus)",
+     "w": "N'importe quel lavabo de toilettes : station-service, supérette, bijouterie…",
+     "d": "La pluie, la baignade ou la douche font couler le maquillage de Lucia · à un lavabo, choisis « Freshen Up » : ça nettoie le maquillage abîmé et ça remonte un peu ta barre de Focus pendant un moment · chez toi, le miroir de la salle de bain réapplique gratuitement les looks de base · les looks des magazines scannés avec WAiNK et les exclusifs se refont seulement au salon, en payant.",
+     "g": "new",
+     "p": "-"
     }
    ]
   },
@@ -1907,7 +1942,7 @@
      "t": "Electric Fang Tattoo Parlor",
      "w": "Coral Ave, Stockyard, Vice City (bâtiment du Hub Gallery)",
      "d": "Style > Tattoos, onglets bleus · entre par la porte latérale sous l'enseigne rouge, à côté de l'escalier rose (les portes de la Redford Gallery restent fermées) · secret : utilise la borne d'arcade du salon, la déco noir et blanc devient néon quelques secondes · un tatouage de dos « butterfly lady » se débloque ensuite · avec Jason et Lucia ensemble au niveau de relation 4 (Hot Together), un tatouage Twins assorti est aussi possible · après l'achat, relance la borne et attends l'animation du homard : un T-shirt se débloque à acheter chez Stock 305 · Lucia ne peut se faire tatouer qu'à partir du chapitre 2.",
-     "g": "ue,maj,com"
+     "g": "ue,com"
     },
     {
      "id": "ultimate-2",
@@ -2025,6 +2060,34 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
+   "l": "Game Rant — tunnel de la prison et Emancipator Stallion"
+  },
+  {
+   "u": "https://alcasthq.com/gta-6-emancipator-stallion/",
+   "l": "AlcastHQ — garage 120113 d'Ambrosia"
+  },
+  {
+   "u": "https://gtascoop.com/guides/gta-6-prison-tunnel-garage-code/",
+   "l": "GTA Scoop — tunnel de la prison"
+  },
+  {
+   "u": "https://everyeasteregg.com/egg/macalister-gold-mine-mystery",
+   "l": "Every Easter Egg — mystère de la MacAlister Gold Mine"
+  },
+  {
+   "u": "https://vgtimes.com/gaming-news/177986-lucias-makeup-breaks-down-over-time-in-grand-theft-auto-vi.html",
+   "l": "VGTimes — maquillage de Lucia et Freshen Up"
+  },
+  {
+   "u": "https://xboxplay.games/gta-6/gta-6-how-to-reapply-lucia-aposs-makeup-fix-smudging-77860",
+   "l": "XboxPlay — refaire le maquillage de Lucia"
+  },
+  {
+   "u": "https://thetab.com/2026/12/14/five-secret-quests-and-hidden-missions-in-gta-6-that-most-people-completely-miss",
+   "l": "The Tab — Jimmy le marin ivre et autres quêtes cachées"
+  },
   {
    "u": "https://www.pushsquare.com/guides/gta-6-retest-freddies-defenses-walkthrough",
    "l": "Push Square — bunker de Freddie pas à pas"
