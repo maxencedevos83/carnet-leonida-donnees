@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 5,
- "date": "2026-12-17",
- "label": "17 déc.",
+ "version": 6,
+ "date": "2026-12-18",
+ "label": "18 déc.",
  "news": {
-  "title": "Nouveautés du 17 décembre",
-  "text": "le tunnel secret de la prison qui mène au pistolet Convict Kalinga .50 et à l'Emancipator Stallion pare-balles (code 120113), la traînée de sang de la MacAlister Gold Mine, l'astuce « Freshen Up » qui recharge le Focus, et le fusil-harpon de Jimmy le marin ivre."
+  "title": "Nouveautés du 18 décembre",
+  "text": "la grotte rouge de Manifest Canyon façon Stranger Things et les trois cartes Chrissie, la Devil's Rope Gauntlet pare-balles à voler chez les bikers d'Ambrosia, et deux rencontres de fantôme : la fillette des champs de Belville et la voiture hantée du Mount Kalaga."
  },
  "sections": [
   {
@@ -246,7 +246,6 @@
      "t": "Le tunnel de la prison (Emancipator Stallion)",
      "w": "Grange rouge au nord de Leonida State Prison, Gellhorn (South Kelly County), puis maison à l'ouest d'Ambrosia (North Kelly County)",
      "d": "Viens seul : si ton partenaire est avec toi, choisis « Split Up », sinon la grange reste fermée · entre par la porte latérale et descends l'échelle de la trappe au sol · suis le tunnel inondé jusqu'au cul-de-sac où un détenu est mort sous des poutres · prends le pistolet unique Convict Kalinga .50 (avec lampe) et la carte de visite Anthony's Auto Repair : le code est au dos · si la trappe est condamnée en sortant, tire dans les planches · va à la maison à l'ouest d'Ambrosia, côté Frogswater : des hommes armés gardent les lieux · tape le code sur le clavier du garage derrière la maison · tu récupères la Classique Emancipator Stallion unique (nitro, vitres et pneus pare-balles) : fais-la enregistrer chez Pay 'N' Spray, elle n'est pas ajoutée d'office à ton garage.",
-     "g": "new",
      "c": [
       "120113"
      ],
@@ -628,9 +627,33 @@
      "id": "secrets-x-mine-macalister",
      "t": "Le mystère de la MacAlister Gold Mine",
      "w": "MacAlister Gold Mine, collines au sud de Bonanza et à l'ouest de Moreau (Lummox County), en bordure du Mount Kalaga National Park",
-     "d": "Ne saute pas dans le puits ouvert : la chute tue · cherche le tunnel bas creusé dans la colline sous les ruines et entre avec la lampe torche (roue des armes), il fait noir complet · un ours noir peut s'y trouver, règle-le d'abord · au coude du fond, éclaire le mur vers le haut : une traînée de sang monte vers une plateforme en planches, avec une échelle cassée et des os · personne n'a encore réussi à l'atteindre (escalade et empilement de véhicules ont échoué) et rien n'est à gagner pour l'instant.",
-     "g": "new,com",
+     "d": "Ne saute pas dans le puits ouvert : la chute tue · cherche le tunnel bas creusé dans la colline sous les ruines et entre avec la lampe torche (roue des armes), il fait noir complet · un ours noir peut s'y trouver, règle-le d'abord · au coude du fond, éclaire le mur vers le haut : une traînée de sang monte vers une plateforme en planches, avec une échelle cassée et des os · personne n'a encore réussi à l'atteindre (escalade et empilement de véhicules ont échoué) et rien n'est à gagner pour l'instant. · en revanche, sous les ruines en pierre, l'ouverture basse mène à un bassin souterrain : près d'une couverture rouge, ramasse la carte Chrissie – Deep Red (choisis « Collectible Card », pas la radio).",
+     "g": "maj,com",
      "p": "moreau,bonanza"
+    },
+    {
+     "id": "secrets-x-grotte-rouge",
+     "t": "La grotte rouge de Manifest Canyon (clin d'œil Stranger Things)",
+     "w": "Manifest Canyon, au nord-est de Port Gellhorn : pont ferroviaire au-dessus de la route, côté tunnel",
+     "d": "Prends la piste de terre entre les falaises orange près du pont et gare-toi au pied de la pente de roche claire, face au tunnel ferroviaire · grimpe la roche à droite des rails : une fente verticale étroite sert d'entrée, à pied · dans la première salle, monte sur la corniche grâce aux planches au sol, puis tourne à droite · accroupis-toi dans le tunnel rond éclairé en rose · à la sortie (corde enroulée, vélo contre le mur), la carte Chrissie – Purple de la série NINE1NINE Dancers est au sol entre la corde et une caisse grise, près d'un magazine rose · les traits au mur et la fissure de lumière bleue ne donnent ni code ni récompense · les deux autres cartes Chrissie : Pink sur le fauteuil marron d'une caravane rouge ouverte de Baywood Road (Port Gellhorn, au sud-est du Pay 'n' Spray), Deep Red près d'une couverture rouge au bassin souterrain de la MacAlister Gold Mine.",
+     "g": "new",
+     "p": "manifest,portgellhorn,moreau"
+    },
+    {
+     "id": "secrets-x-voix-champs",
+     "t": "La voix de la fillette dans les champs",
+     "w": "Champs au nord de Belville, à l'est d'Ambrosia et au sud de Lake Leonida",
+     "d": "Viens seul, entre minuit et 4 h du matin (en voiture ou en RydeMe, peu importe) · une petite fille appelle à l'aide dans les champs : suis sa voix, qui se déplace sans cesse · la scène finit toujours par « It's too late » et du brouillard, sans qu'on la voie · reviens 3 ou 4 jours plus tard : deuxième rencontre, elle te reproche de ne pas l'avoir écoutée, puis dit au revoir · aucune récompense connue pour l'instant, et aucune autre fin trouvée.",
+     "g": "new,com",
+     "p": "belville,ambrosia,lakeleonida"
+    },
+    {
+     "id": "secrets-x-voiture-hantee",
+     "t": "La fillette fantôme et la voiture hantée",
+     "w": "Route de montagne au nord de Bret's Killtelligence Provisions, sous un pont ferroviaire, à l'ouest de Lake Tallaloko (Mount Kalaga National Park, Lummox County)",
+     "d": "De nuit (idéalement 1 h-4 h), seul (« Split Up » si ton partenaire est là), sans étoile de recherche, dans une voiture à toi ou enregistrée, pas une voiture volée à l'instant · brouillard, lueur verte, le moteur cale et une fillette rampe sur le capot · sors, utilise Call Out et choisis « Hello? » : elle apparaît sur le siège passager et la voiture devient hantée · trophée The Truth Is Out There · ensuite, de nuit avec cette voiture : apparitions sur la banquette, dans le coffre, voiture en feu · pendant la scène de la voiture en feu, tire-lui dessus au pistolet par la vitre avant l'explosion pour un bonus de Focus · pour t'en débarrasser, détruis ou vends la voiture · si rien ne se passe, essaie les petites routes autour de Grayson : la rencontre est aléatoire.",
+     "g": "new,com",
+     "p": "kalaga,tallaloko,grayson"
     }
    ]
   },
@@ -783,7 +806,7 @@
      "t": "Le fusil-harpon de Jimmy, le marin ivre",
      "w": "Bar The Rusty Anchor (Key Lento)",
      "d": "Le capitaine Jimmy, ivre, te menace avec un fusil-harpon pour te soutirer de l'argent · refuse sa première demande : il descend à 5 $, accepte et paie · suis-le quand il titube vers l'eau, assomme-le · récupère le fusil-harpon, sa casquette et tes 5 $.",
-     "g": "new,com",
+     "g": "com",
      "p": "keylento"
     }
    ]
@@ -837,6 +860,14 @@
      "w": "Manoir tout en haut, près de Vice Beach",
      "d": "Sans gardes. Entre au slim jim, plaque « FLX PWRD » (le convecteur temporel), puis immatricule-la chez Vice Auto Customs. Look du film : peinture grise Satin Metallic, 4e option de splitter avant et de diffuseur arrière, 2e option de toit. Info d'un seul créateur de contenu.",
      "g": "com"
+    },
+    {
+     "id": "voitures-x-devils-rope",
+     "t": "La Devil's Rope Gauntlet pare-balles (Hog Stars Garage)",
+     "w": "Hog Stars Garage, Acacia St, Ambrosia (repaire des bikers Final Chapter, près du Pay 'n' Spray)",
+     "d": "Pas besoin de mission · évite l'entrée gardée : passe par l'arrière, monte sur le toit (échelle côté ouest ou benne à l'angle) et laisse-toi tomber par l'ouverture du toit · règle les bikers et le chien · la Bravado Devil's Rope Gauntlet est ouverte, sans traceur et avec nitro : pas besoin de Slim Jim ni de Key Cloner · sors par le portail · vitres et carrosserie arrêtent les balles, pas les pneus ni les explosions : ferme les vitres avant un combat · enregistre-la (8 500 $) chez Moses ou dans un Pay 'n' Spray s'il te reste une place au garage · ne la vends pas à Randy : elle ne revient pas · sur place aussi : fusil à pompe Final Chapter Shortstraw au mur près de la table du salon (avec des sachets de crystal), et coffre à forcer (« Break Open ») près du frigo Sprunk du bureau, environ 5 000 $.",
+     "g": "new",
+     "p": "ambrosia"
     }
    ]
   },
@@ -1682,7 +1713,6 @@
      "t": "Se rafraîchir au lavabo (Focus en bonus)",
      "w": "N'importe quel lavabo de toilettes : station-service, supérette, bijouterie…",
      "d": "La pluie, la baignade ou la douche font couler le maquillage de Lucia · à un lavabo, choisis « Freshen Up » : ça nettoie le maquillage abîmé et ça remonte un peu ta barre de Focus pendant un moment · chez toi, le miroir de la salle de bain réapplique gratuitement les looks de base · les looks des magazines scannés avec WAiNK et les exclusifs se refont seulement au salon, en payant.",
-     "g": "new",
      "p": "-"
     }
    ]
@@ -2060,6 +2090,34 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://gta6smash.com/news/gta-6-manifest-canyon-red-cave-chrissie-purple-card/",
+   "l": "GTA6Smash — grotte rouge et cartes Chrissie"
+  },
+  {
+   "u": "https://etalongame.com/en/gta-6-manifest-canyon-red-cave/",
+   "l": "EtalonGame — grotte rouge de Manifest Canyon"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-cornfield-ghost-girl-location",
+   "l": "Game Rant — la fillette des champs"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-ghost-girl-location-and-haunted-car-walkthrough/",
+   "l": "KeenGamer — fillette fantôme et voiture hantée"
+  },
+  {
+   "u": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet",
+   "l": "PC Gamer — Devil's Rope Gauntlet"
+  },
+  {
+   "u": "https://alcasthq.com/gta-6-devils-rope-gauntlet/",
+   "l": "AlcastHQ — Devil's Rope Gauntlet"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-hog-stars-garage-robbery-1f9d",
+   "l": "GTA Boom — braquage du Hog Stars Garage"
+  },
   {
    "u": "https://gamerant.com/gta-6-prison-break-tunnel-mystery-solution-code-bulletproof-car/",
    "l": "Game Rant — tunnel de la prison et Emancipator Stallion"
