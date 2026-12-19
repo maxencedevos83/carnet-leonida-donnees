@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 6,
- "date": "2026-12-18",
- "label": "18 déc.",
+ "version": 7,
+ "date": "2026-12-19",
+ "label": "19 déc.",
  "news": {
-  "title": "Nouveautés du 18 décembre",
-  "text": "la grotte rouge de Manifest Canyon façon Stranger Things et les trois cartes Chrissie, la Devil's Rope Gauntlet pare-balles à voler chez les bikers d'Ambrosia, et deux rencontres de fantôme : la fillette des champs de Belville et la voiture hantée du Mount Kalaga."
+  "title": "Nouveautés du 19 décembre",
+  "text": "les armes et la Vamos de Martha et Lyle (clin d'œil à Bonnie et Clyde) à Bonanza, le pistolet doré de Monty à ne pas rater au chapitre 3, le retour de la Ganado de Jason après l'histoire, et de nouveaux raccourcis pour Scooter Bros, le Pay 'N' Spray et le combat."
  },
  "sections": [
   {
@@ -39,8 +39,8 @@
      "id": "prio-3",
      "t": "Récupérer les véhicules Ultimate de la planque",
      "w": "Sous la maison de Jason",
-     "d": "Dinka Enduro sous la maison, kayak Crest en bas de la rampe vers l'eau. Pour la livrée Retro : emmène la Vapid Ganado de Jason dans un Mod Shop > Pro Builds > Full Kits. Seulement au chapitre 1.",
-     "g": "rat,ue,Chap. 1"
+     "d": "Dinka Enduro sous la maison, kayak Crest en bas de la rampe vers l'eau. Pour la livrée Retro : emmène la Vapid Ganado de Jason dans un Mod Shop > Pro Builds > Full Kits. Seulement au chapitre 1. Bonne nouvelle : la Ganado elle-même n'est pas perdue, elle revient avec toutes ses modifs après le chapitre 5 (voir Voitures).",
+     "g": "maj,rat,ue,Chap. 1"
     },
     {
      "id": "prio-4",
@@ -628,7 +628,7 @@
      "t": "Le mystère de la MacAlister Gold Mine",
      "w": "MacAlister Gold Mine, collines au sud de Bonanza et à l'ouest de Moreau (Lummox County), en bordure du Mount Kalaga National Park",
      "d": "Ne saute pas dans le puits ouvert : la chute tue · cherche le tunnel bas creusé dans la colline sous les ruines et entre avec la lampe torche (roue des armes), il fait noir complet · un ours noir peut s'y trouver, règle-le d'abord · au coude du fond, éclaire le mur vers le haut : une traînée de sang monte vers une plateforme en planches, avec une échelle cassée et des os · personne n'a encore réussi à l'atteindre (escalade et empilement de véhicules ont échoué) et rien n'est à gagner pour l'instant. · en revanche, sous les ruines en pierre, l'ouverture basse mène à un bassin souterrain : près d'une couverture rouge, ramasse la carte Chrissie – Deep Red (choisis « Collectible Card », pas la radio).",
-     "g": "maj,com",
+     "g": "com",
      "p": "moreau,bonanza"
     },
     {
@@ -636,7 +636,6 @@
      "t": "La grotte rouge de Manifest Canyon (clin d'œil Stranger Things)",
      "w": "Manifest Canyon, au nord-est de Port Gellhorn : pont ferroviaire au-dessus de la route, côté tunnel",
      "d": "Prends la piste de terre entre les falaises orange près du pont et gare-toi au pied de la pente de roche claire, face au tunnel ferroviaire · grimpe la roche à droite des rails : une fente verticale étroite sert d'entrée, à pied · dans la première salle, monte sur la corniche grâce aux planches au sol, puis tourne à droite · accroupis-toi dans le tunnel rond éclairé en rose · à la sortie (corde enroulée, vélo contre le mur), la carte Chrissie – Purple de la série NINE1NINE Dancers est au sol entre la corde et une caisse grise, près d'un magazine rose · les traits au mur et la fissure de lumière bleue ne donnent ni code ni récompense · les deux autres cartes Chrissie : Pink sur le fauteuil marron d'une caravane rouge ouverte de Baywood Road (Port Gellhorn, au sud-est du Pay 'n' Spray), Deep Red près d'une couverture rouge au bassin souterrain de la MacAlister Gold Mine.",
-     "g": "new",
      "p": "manifest,portgellhorn,moreau"
     },
     {
@@ -644,7 +643,7 @@
      "t": "La voix de la fillette dans les champs",
      "w": "Champs au nord de Belville, à l'est d'Ambrosia et au sud de Lake Leonida",
      "d": "Viens seul, entre minuit et 4 h du matin (en voiture ou en RydeMe, peu importe) · une petite fille appelle à l'aide dans les champs : suis sa voix, qui se déplace sans cesse · la scène finit toujours par « It's too late » et du brouillard, sans qu'on la voie · reviens 3 ou 4 jours plus tard : deuxième rencontre, elle te reproche de ne pas l'avoir écoutée, puis dit au revoir · aucune récompense connue pour l'instant, et aucune autre fin trouvée.",
-     "g": "new,com",
+     "g": "com",
      "p": "belville,ambrosia,lakeleonida"
     },
     {
@@ -652,7 +651,7 @@
      "t": "La fillette fantôme et la voiture hantée",
      "w": "Route de montagne au nord de Bret's Killtelligence Provisions, sous un pont ferroviaire, à l'ouest de Lake Tallaloko (Mount Kalaga National Park, Lummox County)",
      "d": "De nuit (idéalement 1 h-4 h), seul (« Split Up » si ton partenaire est là), sans étoile de recherche, dans une voiture à toi ou enregistrée, pas une voiture volée à l'instant · brouillard, lueur verte, le moteur cale et une fillette rampe sur le capot · sors, utilise Call Out et choisis « Hello? » : elle apparaît sur le siège passager et la voiture devient hantée · trophée The Truth Is Out There · ensuite, de nuit avec cette voiture : apparitions sur la banquette, dans le coffre, voiture en feu · pendant la scène de la voiture en feu, tire-lui dessus au pistolet par la vitre avant l'explosion pour un bonus de Focus · pour t'en débarrasser, détruis ou vends la voiture · si rien ne se passe, essaie les petites routes autour de Grayson : la rencontre est aléatoire.",
-     "g": "new,com",
+     "g": "com",
      "p": "kalaga,tallaloko,grayson"
     }
    ]
@@ -808,6 +807,22 @@
      "d": "Le capitaine Jimmy, ivre, te menace avec un fusil-harpon pour te soutirer de l'argent · refuse sa première demande : il descend à 5 $, accepte et paie · suis-le quand il titube vers l'eau, assomme-le · récupère le fusil-harpon, sa casquette et tes 5 $.",
      "g": "com",
      "p": "keylento"
+    },
+    {
+     "id": "armes-x-martha-lyle",
+     "t": "Bonnie & Clyde : armes de Martha et Lyle, et leur Vamos",
+     "w": "Remise abandonnée au bout d'un chemin de Bonanza, au nord de la MacAlister Gold Mine, puis cabane en ruine plus à l'est, vers Moreau (Lummox County)",
+     "d": "Va à la remise : la grande porte est fermée, entre par la porte latérale · ouvre le coffre de la voiture rouillée : revolver unique Lyle's H&L .38 · lis l'album de Martha et Lyle posé à côté (clin d'œil à Bonnie et Clyde) · la voiture est la Declasse Martha's Vamos, unique : fais-la immatriculer chez Pay 'N' Spray pour la garder · roule droit vers l'est jusqu'à la maison en ruine, à la façade effondrée : la plaque devant raconte l'histoire mais ne donne rien · entre par la trappe de cave à droite de la maison, traverse la cave et monte l'échelle · fouille la cheminée : pistolet unique Martha's 1922 · dans la même pièce, carte à collectionner Brianna Blue (Pink).",
+     "g": "new",
+     "p": "bonanza,moreau"
+    },
+    {
+     "id": "armes-x-pistolet-monty",
+     "t": "Le pistolet doré de Monty (Monty's 1992)",
+     "w": "Mission « The Missing Link », chapitre 3 : entrepôt de combats de coqs en face de Sloppy Molly's, Watson Bay",
+     "d": "La mission s'ouvre après « Company Property » : va à Sloppy Molly's avec Lucia, seule · fais une sauvegarde manuelle avant, il n'y a pas de rejeu des missions · suis Andrea jusqu'à Monty, fais la séance photo puis assomme-le au corps à corps · quand l'objectif « Clear a Path for Andrea » commence, abats le premier ennemi puis fais demi-tour vers la salle des photos · le pistolet Monty's 1992 est au sol à côté de l'endroit où était Monty · une fois la mission finie, la salle n'est plus accessible : arme perdue pour de bon · pour le bonus Professional, ne plonge pas Monty jusqu'au bout dans le bassin aux alligators et repose-le sur la terre ferme à la fin.",
+     "g": "new,rat,Chap. 3",
+     "p": "watson"
     }
    ]
   },
@@ -866,8 +881,15 @@
      "t": "La Devil's Rope Gauntlet pare-balles (Hog Stars Garage)",
      "w": "Hog Stars Garage, Acacia St, Ambrosia (repaire des bikers Final Chapter, près du Pay 'n' Spray)",
      "d": "Pas besoin de mission · évite l'entrée gardée : passe par l'arrière, monte sur le toit (échelle côté ouest ou benne à l'angle) et laisse-toi tomber par l'ouverture du toit · règle les bikers et le chien · la Bravado Devil's Rope Gauntlet est ouverte, sans traceur et avec nitro : pas besoin de Slim Jim ni de Key Cloner · sors par le portail · vitres et carrosserie arrêtent les balles, pas les pneus ni les explosions : ferme les vitres avant un combat · enregistre-la (8 500 $) chez Moses ou dans un Pay 'n' Spray s'il te reste une place au garage · ne la vends pas à Randy : elle ne revient pas · sur place aussi : fusil à pompe Final Chapter Shortstraw au mur près de la table du salon (avec des sachets de crystal), et coffre à forcer (« Break Open ») près du frigo Sprunk du bureau, environ 5 000 $.",
-     "g": "new",
      "p": "ambrosia"
+    },
+    {
+     "id": "voitures-x-ganado-jason",
+     "t": "Récupérer la Ganado de Jason (et le pistolet de Brian)",
+     "w": "McClane Garage, est de Hamlet, juste à côté de l'armurerie Big Shots, près de Palmetto Avenue (la mini-carte affiche « McClane Ventilation »)",
+     "d": "Finis l'histoire (chapitre 5 et générique, peu importe la fin), puis continue en exploration libre · prends l'allée à gauche de l'entrée de Big Shots : le rideau métallique est au bout, avec un panneau rouge Loading Area et un cône · ouvre-le : la Vapid '70 Ganado de Jason est là, avec toutes ses modifs du chapitre 1 (version Ultimate comprise) · elle est déjà immatriculée, et le garage devient une place de stockage gratuite · passe les portes bleues derrière la voiture : sur le bureau encombré, prends le pistolet unique Brian's 1922 · si le rideau reste fermé, termine d'abord l'histoire puis reviens.",
+     "g": "new",
+     "p": "hamlet"
     }
    ]
   },
@@ -1580,7 +1602,8 @@
      "id": "astuces-7",
      "t": "Faire livrer ta voiture",
      "w": "Appli Scooter Bros",
-     "d": "Frais selon la distance et l'état de la voiture."
+     "d": "Frais selon la distance et l'état de la voiture · tu peux aussi rappeler une voiture abandonnée ou sur le point de partir en fourrière, avec le butin resté dans le coffre · l'appli propose une réparation sur place : plus besoin de rouler jusqu'au garage avec une épave · elle permet aussi de renommer ta voiture · à savoir : la réparation en station-service ne répare que la carrosserie, pas le moteur.",
+     "g": "maj"
     },
     {
      "id": "astuces-8",
@@ -1598,7 +1621,8 @@
      "id": "astuces-10",
      "t": "Semer la police",
      "w": "Six facteurs",
-     "d": "Apparence (casquette + bandana, à retirer après), tenue (une de rechange dans le coffre), arme visible, véhicule, vidéosurveillance (efface-la dans l'arrière-salle), partenaire (séparez-vous)."
+     "d": "Apparence (casquette + bandana, à retirer après), tenue (une de rechange dans le coffre), arme visible, véhicule, vidéosurveillance (efface-la dans l'arrière-salle), partenaire (séparez-vous). Astuce Pay 'N' Spray : reste dans le menu sans rien acheter jusqu'à ce que le jeu te mette dehors, la recherche retombe sans repeindre la voiture ni perdre sa livrée.",
+     "g": "maj"
     },
     {
      "id": "astuces-11",
@@ -1713,6 +1737,14 @@
      "t": "Se rafraîchir au lavabo (Focus en bonus)",
      "w": "N'importe quel lavabo de toilettes : station-service, supérette, bijouterie…",
      "d": "La pluie, la baignade ou la douche font couler le maquillage de Lucia · à un lavabo, choisis « Freshen Up » : ça nettoie le maquillage abîmé et ça remonte un peu ta barre de Focus pendant un moment · chez toi, le miroir de la salle de bain réapplique gratuitement les looks de base · les looks des magazines scannés avec WAiNK et les exclusifs se refont seulement au salon, en payant.",
+     "p": "-"
+    },
+    {
+     "id": "astuces-x-combat-rapide",
+     "t": "Raccourcis de combat",
+     "w": "En visant (L2 maintenu)",
+     "d": "Touche Triangle pour passer d'une arme à l'autre sans ouvrir la roue · maintiens R1 pour lancer une grenade ou un cocktail Molotov, plus tu maintiens, plus la grenade est « cuite » et explose vite · face à un hélico de police, vise le rotor de queue : il doit se poser ou s'écrase · en braquage ou devant un coffre, maintiens Triangle pour tout rafler d'un coup.",
+     "g": "new,com",
      "p": "-"
     }
    ]
@@ -2090,6 +2122,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
+   "l": "Game Rant — Bonnie & Clyde, Martha et Lyle"
+  },
+  {
+   "u": "https://www.magicgameworld.com/gta-6-martha-lyle-hideouts-guns-vamos-guide/",
+   "l": "MagicGameWorld — planques de Martha et Lyle"
+  },
+  {
+   "u": "https://www.videogameschronicle.com/guide/gta-6-the-missing-link-walkthrough/",
+   "l": "VGC — The Missing Link pas à pas"
+  },
+  {
+   "u": "https://gameriv.com/gta-6-how-to-get-montys-1992-pistol/",
+   "l": "GameRiv — pistolet de Monty"
+  },
+  {
+   "u": "https://holdtoreset.com/how-to-get-jasons-70-ganado-and-brians-1922-pistol-in-gta-6/",
+   "l": "Hold to Reset — Ganado de Jason et pistolet de Brian"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/how-to-get-jasons-car-back-in-gta-6-after-chapter-1-vapid-70-ganado/",
+   "l": "KeenGamer — récupérer la Ganado"
+  },
+  {
+   "u": "https://www.thegamer.com/gta-6-jason-vapid-ganado-how-to-get-after-chapter-1-map-location-secret/",
+   "l": "TheGamer — McClane Garage"
+  },
+  {
+   "u": "https://kotaku.com/24-advanced-gta-6-tips-you-probably-didnt-know-about-2001009942",
+   "l": "Kotaku — 24 astuces avancées"
+  },
+  {
+   "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+   "l": "GamesRadar+ — 19 astuces en voiture"
+  },
   {
    "u": "https://gta6smash.com/news/gta-6-manifest-canyon-red-cave-chrissie-purple-card/",
    "l": "GTA6Smash — grotte rouge et cartes Chrissie"
