@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 7,
- "date": "2026-12-19",
- "label": "19 déc.",
+ "version": 8,
+ "date": "2026-12-20",
+ "label": "20 déc.",
  "news": {
-  "title": "Nouveautés du 19 décembre",
-  "text": "les armes et la Vamos de Martha et Lyle (clin d'œil à Bonnie et Clyde) à Bonanza, le pistolet doré de Monty à ne pas rater au chapitre 3, le retour de la Ganado de Jason après l'histoire, et de nouveaux raccourcis pour Scooter Bros, le Pay 'N' Spray et le combat."
+  "title": "Nouveautés du 20 décembre",
+  "text": "le nouveau glitch de l'échelle qui fait grimper la valeur des sacs de butin, la planque de La Polilla Negra à Watson Bay avec son fusil et son coffre, l'Infernus du parking de la police pour Randy, une moto violette cachée à Starfish Island, le chat patriote qui recharge le Focus, et la chasse façon Saw de Hyde Island détaillée."
  },
  "sections": [
   {
@@ -40,7 +40,7 @@
      "t": "Récupérer les véhicules Ultimate de la planque",
      "w": "Sous la maison de Jason",
      "d": "Dinka Enduro sous la maison, kayak Crest en bas de la rampe vers l'eau. Pour la livrée Retro : emmène la Vapid Ganado de Jason dans un Mod Shop > Pro Builds > Full Kits. Seulement au chapitre 1. Bonne nouvelle : la Ganado elle-même n'est pas perdue, elle revient avec toutes ses modifs après le chapitre 5 (voir Voitures).",
-     "g": "maj,rat,ue,Chap. 1"
+     "g": "rat,ue,Chap. 1"
     },
     {
      "id": "prio-4",
@@ -450,9 +450,10 @@
     },
     {
      "id": "secrets-30",
-     "t": "La chasse de Hyde Island",
-     "w": "Hyde Island, tout en haut de la carte (nord de Lummox)",
-     "d": "Viens seul en bateau ou en hélico et marche sur l'île. Survis au chasseur en armure (chien et sniper) et atteins le hangar à bateau : cash et sniper Island Poacher FF-50."
+     "t": "La chasse de Hyde Island (clin d'œil à Saw)",
+     "w": "Hyde Island, tout en haut de la carte, au large du nord de Lummox County : ponton à côté d'une petite cabane en bois",
+     "d": "Viens seul (Jason ou Lucia, pas en duo), de préférence la nuit, en bateau, jet-ski ou hydravion : aucune route n'y mène · quelques pas dans l'île et tu prends une fléchette : tu te réveilles dans un conteneur rouge, sans ton équipement, avec un collier explosif (il saute si tu quittes l'île) · prends le Nipper .38 devant le conteneur et file vers l'avant-poste éclairé · trouve le fusil à pompe (avant-poste au conteneur orange en haut de l'escalier) · tue d'abord le chien, puis le chasseur en armure : au pistolet de loin, puis au fusil à pompe avec le Focus · fouille son corps : sniper Island Poacher FF-50, munitions et adrénaline · va au hangar à bateau de la rive ouest, entre par la porte latérale et récupère ton équipement près du bateau · en partant : 20 000 $ en liquide et 10 000 $ sur BuckMe. Ce n'est pas une mission de l'histoire, aucun chapitre requis.",
+     "g": "maj"
     },
     {
      "id": "secrets-31",
@@ -653,6 +654,17 @@
      "d": "De nuit (idéalement 1 h-4 h), seul (« Split Up » si ton partenaire est là), sans étoile de recherche, dans une voiture à toi ou enregistrée, pas une voiture volée à l'instant · brouillard, lueur verte, le moteur cale et une fillette rampe sur le capot · sors, utilise Call Out et choisis « Hello? » : elle apparaît sur le siège passager et la voiture devient hantée · trophée The Truth Is Out There · ensuite, de nuit avec cette voiture : apparitions sur la banquette, dans le coffre, voiture en feu · pendant la scène de la voiture en feu, tire-lui dessus au pistolet par la vitre avant l'explosion pour un bonus de Focus · pour t'en débarrasser, détruis ou vends la voiture · si rien ne se passe, essaie les petites routes autour de Grayson : la rencontre est aléatoire.",
      "g": "com",
      "p": "kalaga,tallaloko,grayson"
+    },
+    {
+     "id": "secrets-x-planque-watson-bay",
+     "t": "La planque de La Polilla Negra (Watson Bay)",
+     "w": "Watson Bay Safehouse (repère doré en forme de papillon de nuit), au nord-est de Watson Bay, au bout d'un petit chemin qui part de la route côtière, au bord de la Pelican River",
+     "d": "Sécurité élevée : ignore le portail principal, longe l'eau à l'extérieur de la clôture et escalade-la là où pend une bâche bleue · sers-toi de la cabane blanche près de la piscine pour te cacher des gardes · face à la maison, prends l'escalier extérieur de droite et entre par la porte blanche vitrée · dans la pièce à côté de la cuisine du haut : mallette noire sur la table en bois, fusil La Polilla Negra VF-G1 (silencieux et viseur) · dans la cuisine, lis le petit ordinateur sur la table ronde : la dernière ligne de l'e-mail en espagnol donne le code du coffre noir sous le micro-ondes (choisis Enter Code, pas l'explosif) · environ 3 000 $ dans le coffre, une montre B&G Ark Royal Quantum sur le bureau des écrans de surveillance, et de la cocaïne · au rez-de-chaussée, côté portail, garage près des caisses en bois : Canis Black Moth Kamacho (pas sûr qu'on puisse la garder) · si la police arrive, garde le fusil et le cash et file à la nage par la North Heron River jusqu'aux mangroves.",
+     "g": "new,com",
+     "c": [
+      "1819 (coffre de la cuisine, à vérifier dans l'e-mail)"
+     ],
+     "p": "watson"
     }
    ]
   },
@@ -813,7 +825,6 @@
      "t": "Bonnie & Clyde : armes de Martha et Lyle, et leur Vamos",
      "w": "Remise abandonnée au bout d'un chemin de Bonanza, au nord de la MacAlister Gold Mine, puis cabane en ruine plus à l'est, vers Moreau (Lummox County)",
      "d": "Va à la remise : la grande porte est fermée, entre par la porte latérale · ouvre le coffre de la voiture rouillée : revolver unique Lyle's H&L .38 · lis l'album de Martha et Lyle posé à côté (clin d'œil à Bonnie et Clyde) · la voiture est la Declasse Martha's Vamos, unique : fais-la immatriculer chez Pay 'N' Spray pour la garder · roule droit vers l'est jusqu'à la maison en ruine, à la façade effondrée : la plaque devant raconte l'histoire mais ne donne rien · entre par la trappe de cave à droite de la maison, traverse la cave et monte l'échelle · fouille la cheminée : pistolet unique Martha's 1922 · dans la même pièce, carte à collectionner Brianna Blue (Pink).",
-     "g": "new",
      "p": "bonanza,moreau"
     },
     {
@@ -821,7 +832,7 @@
      "t": "Le pistolet doré de Monty (Monty's 1992)",
      "w": "Mission « The Missing Link », chapitre 3 : entrepôt de combats de coqs en face de Sloppy Molly's, Watson Bay",
      "d": "La mission s'ouvre après « Company Property » : va à Sloppy Molly's avec Lucia, seule · fais une sauvegarde manuelle avant, il n'y a pas de rejeu des missions · suis Andrea jusqu'à Monty, fais la séance photo puis assomme-le au corps à corps · quand l'objectif « Clear a Path for Andrea » commence, abats le premier ennemi puis fais demi-tour vers la salle des photos · le pistolet Monty's 1992 est au sol à côté de l'endroit où était Monty · une fois la mission finie, la salle n'est plus accessible : arme perdue pour de bon · pour le bonus Professional, ne plonge pas Monty jusqu'au bout dans le bassin aux alligators et repose-le sur la terre ferme à la fin.",
-     "g": "new,rat,Chap. 3",
+     "g": "rat,Chap. 3",
      "p": "watson"
     }
    ]
@@ -888,8 +899,26 @@
      "t": "Récupérer la Ganado de Jason (et le pistolet de Brian)",
      "w": "McClane Garage, est de Hamlet, juste à côté de l'armurerie Big Shots, près de Palmetto Avenue (la mini-carte affiche « McClane Ventilation »)",
      "d": "Finis l'histoire (chapitre 5 et générique, peu importe la fin), puis continue en exploration libre · prends l'allée à gauche de l'entrée de Big Shots : le rideau métallique est au bout, avec un panneau rouge Loading Area et un cône · ouvre-le : la Vapid '70 Ganado de Jason est là, avec toutes ses modifs du chapitre 1 (version Ultimate comprise) · elle est déjà immatriculée, et le garage devient une place de stockage gratuite · passe les portes bleues derrière la voiture : sur le bureau encombré, prends le pistolet unique Brian's 1922 · si le rideau reste fermé, termine d'abord l'histoire puis reviens.",
-     "g": "new",
      "p": "hamlet"
+    },
+    {
+     "id": "voitures-x-infernus-randy",
+     "t": "La '96 Pegassi Infernus du parking de la police (Randy)",
+     "w": "Niveau 7 du parking du Crosstown Police Station, Crosstown (Vice City), grand bloc à côté des échangeurs",
+     "d": "Dans la Wish List de Randy, ouverte au chapitre 3 après « Clonin' Keys, Makin' Gs » et ta première livraison · fais le tour du parking le long du mur derrière les arbres, jusqu'à une porte latérale sombre à digicode · choisis Enter Code (pas l'explosif) et tape le code (il est aussi dans l'appli Notes) · monte l'escalier jusqu'au grand 7 bleu (ou prends l'élévateur jaune du coin sud-ouest) : pas de flics à cet étage · clone la clé à la portière plutôt que de casser la vitre · en sortant dans la rue : 2 étoiles et un hélico, sème-les dans les passages souterrains de Crosstown · livre-la sans une rayure au garage de Randy (Leonida Auto World, Balsero) : 15 600 $ plus 7 500 $ de bonus d'état · pour la garder, il faut d'abord que Randy débloque l'enregistrement des traceurs avancés (après la '64 Mamba GT) : 34 750 $ au Pay 'n' Spray.",
+     "g": "new,com,Chap. 3",
+     "c": [
+      "5270 (porte latérale du parking)"
+     ],
+     "p": "vicecity"
+    },
+    {
+     "id": "voitures-x-alvino-violette",
+     "t": "La moto Principe Alvino violette de Starfish Island",
+     "w": "Starfish Island : manoir de Sabal Circle au milieu de l'île, en face d'un grand monument (pas le garage du rond-point nord-est)",
+     "d": "Passe les hautes portes doubles en bois entre les haies · garde le bassin aux nénuphars à ta droite et va aux deux garages ouverts sous les arches blanches, à gauche · gère d'abord les gardes de la maison, de l'arche et du garage · la Principe Burnished Alvino violette est dans le garage de gauche, à côté d'une voiturette de golf bleue · démarre-la au mini-jeu des deux sticks (arcs roses tenus jusqu'à remplir les jauges) · ressors par l'arche et le passage entre les portes en bois · verrouillée, alarmée mais sans traceur : 9 150 $ pour l'enregistrer chez Moses ou au Pay 'n' Spray (revente 2 450 $).",
+     "g": "new,com",
+     "p": "starfish"
     }
    ]
   },
@@ -1069,6 +1098,14 @@
      "d": "Viens en van et gare-le à courte distance (attention aux alligators) · laisse l'autre perso dans le van et sors en tapotant deux fois Triangle/Y pour laisser tourner le moteur · prends les 3 paquets de cocaïne du coffre (jusqu'à 3 600 $) et le fusil Mason & Keen Longshot Sporting Shotgun · recule d'une centaine de mètres, attends quelques secondes, reviens et vérifie le coffre : chez certains joueurs, la cocaïne réapparaît et tu peux recommencer · revends chez Tyrone (environ 1 200 $ le paquet) plutôt que chez Yasmani (800 $) · beaucoup n'arrivent pas à faire réapparaître le butin, et un patch peut corriger l'astuce.",
      "g": "com",
      "p": "gullet"
+    },
+    {
+     "id": "argent-x-glitch-echelle",
+     "t": "Doubler un sac de butin avec une échelle (glitch)",
+     "w": "N'importe quelle échelle ; la plus citée : grande tour derrière Crosstown Cutz et Urban Legendz, nord de Vice City",
+     "d": "Marche encore avec la mise à jour 1.003.001, mais Rockstar peut le corriger à tout moment : fais une sauvegarde manuelle avant · remplis un sac de butin (drogue, bijoux, billets marqués), par exemple à la Southside Trap House de South Vice-Dale · place-toi au pied de l'échelle, tourné vers la gauche · ouvre la roue d'armes (L1 maintenu), onglet objets, choisis le sac et maintiens Rond pour le poser · tourne-toi vers le sac, dos à l'échelle, et ramasse-le (Triangle) · pendant l'animation, tourne-toi tout de suite vers l'échelle : le perso grimpe et la valeur du sac augmente · redescends et recommence en vérifiant la valeur dans l'inventaire · au-delà d'environ 300 000 $ par sac, la valeur peut retomber : arrête-toi là et vends à un receleur (Tyrone, Yasmani…) · pour aller plus loin, range plusieurs sacs pleins dans une camionnette.",
+     "g": "new",
+     "p": "vicecity"
     }
    ]
   },
@@ -1602,8 +1639,7 @@
      "id": "astuces-7",
      "t": "Faire livrer ta voiture",
      "w": "Appli Scooter Bros",
-     "d": "Frais selon la distance et l'état de la voiture · tu peux aussi rappeler une voiture abandonnée ou sur le point de partir en fourrière, avec le butin resté dans le coffre · l'appli propose une réparation sur place : plus besoin de rouler jusqu'au garage avec une épave · elle permet aussi de renommer ta voiture · à savoir : la réparation en station-service ne répare que la carrosserie, pas le moteur.",
-     "g": "maj"
+     "d": "Frais selon la distance et l'état de la voiture · tu peux aussi rappeler une voiture abandonnée ou sur le point de partir en fourrière, avec le butin resté dans le coffre · l'appli propose une réparation sur place : plus besoin de rouler jusqu'au garage avec une épave · elle permet aussi de renommer ta voiture · à savoir : la réparation en station-service ne répare que la carrosserie, pas le moteur."
     },
     {
      "id": "astuces-8",
@@ -1621,8 +1657,7 @@
      "id": "astuces-10",
      "t": "Semer la police",
      "w": "Six facteurs",
-     "d": "Apparence (casquette + bandana, à retirer après), tenue (une de rechange dans le coffre), arme visible, véhicule, vidéosurveillance (efface-la dans l'arrière-salle), partenaire (séparez-vous). Astuce Pay 'N' Spray : reste dans le menu sans rien acheter jusqu'à ce que le jeu te mette dehors, la recherche retombe sans repeindre la voiture ni perdre sa livrée.",
-     "g": "maj"
+     "d": "Apparence (casquette + bandana, à retirer après), tenue (une de rechange dans le coffre), arme visible, véhicule, vidéosurveillance (efface-la dans l'arrière-salle), partenaire (séparez-vous). Astuce Pay 'N' Spray : reste dans le menu sans rien acheter jusqu'à ce que le jeu te mette dehors, la recherche retombe sans repeindre la voiture ni perdre sa livrée."
     },
     {
      "id": "astuces-11",
@@ -1744,8 +1779,16 @@
      "t": "Raccourcis de combat",
      "w": "En visant (L2 maintenu)",
      "d": "Touche Triangle pour passer d'une arme à l'autre sans ouvrir la roue · maintiens R1 pour lancer une grenade ou un cocktail Molotov, plus tu maintiens, plus la grenade est « cuite » et explose vite · face à un hélico de police, vise le rotor de queue : il doit se poser ou s'écrase · en braquage ou devant un coffre, maintiens Triangle pour tout rafler d'un coup.",
-     "g": "new,com",
+     "g": "com",
      "p": "-"
+    },
+    {
+     "id": "astuces-x-chat-patriote",
+     "t": "Le chat patriote (Focus en bonus)",
+     "w": "Maison pavoisée de Tallaloko Lake Rd, à l'est de Lake Tallaloko (East Lummox County), porte d'entrée rouge",
+     "d": "Pose un repère sur les maisons de Tallaloko Lake Rd et vas-y (RydeMe te dépose près d'une clôture blanche fleurie en bleu, blanc, rouge) · longe la clôture, passe le mât au drapeau américain et remonte l'allée · ignore le premier chat sur le gravier et monte sur le perron · le chat bleu à étoiles, aux pattes rayées rouge et blanc, est couché près du paillasson (pas le chat porte-bonheur blanc ni la figurine rouge à la fenêtre) · caresse-le (Triangle) jusqu'au message de bonus de Focus : la barre en haut à gauche devient violette.",
+     "g": "new,com",
+     "p": "tallaloko"
     }
    ]
   },
@@ -2122,6 +2165,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.vice.com/en/article/gta-6-new-money-glitch-ladder/",
+   "l": "VICE — glitch de l'échelle"
+  },
+  {
+   "u": "https://playday.one/2026/12/19/gta-6-new-unlimited-money-glitch-ladder/",
+   "l": "Playday — glitch de l'échelle après 1.003.001"
+  },
+  {
+   "u": "https://comicbook.com/gaming/news/gta-6-grand-theft-auto-vi-money-glitch-ladder-explained/",
+   "l": "ComicBook — glitch de l'échelle expliqué"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-watson-bay-safehouse-guide-b746",
+   "l": "GTA Boom — planque de Watson Bay"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-infernus-location-code-and-payout-8bc2",
+   "l": "GTA Boom — Infernus du parking de la police"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-purple-principe-alvino-v1-location-de48",
+   "l": "GTA Boom — Alvino violette de Starfish Island"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-patriotic-cat-location-unique-animal-a8e2",
+   "l": "GTA Boom — chat patriote"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-saw-manhunt-easter-egg-88e3",
+   "l": "GTA Boom — la chasse façon Saw de Hyde Island"
+  },
+  {
+   "u": "https://insider-gaming.com/gta-6-saw-easter-egg/",
+   "l": "Insider Gaming — easter egg Saw"
+  },
   {
    "u": "https://gamerant.com/gta-6-bonnie-and-clyde-easter-egg-location/",
    "l": "Game Rant — Bonnie & Clyde, Martha et Lyle"
