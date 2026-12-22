@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 9,
- "date": "2026-12-21",
- "label": "21 déc.",
+ "version": 10,
+ "date": "2026-12-22",
+ "label": "22 déc.",
  "news": {
-  "title": "Nouveautés du 21 décembre",
-  "text": "six voitures uniques à cueillir dans les manoirs (Red Queen Dubsta de Leaf Links, Devanity de la maison rose, Vitello de Dante, Queen Bee Paragon, Gold Scarab Windsor, Comet Retro de Capri), Gertrude la caniche qui recharge le Focus, et le glitch du sac qui double en le passant entre Jason et Lucia."
+  "title": "Nouveautés du 22 décembre",
+  "text": "la borne d'arcade Wizard's Ruin de GTA Online cachée au fond de la mer, la boucle de la boutique Quick Buck qui remplit la relation Jason–Lucia, le chihuahua rodéo qui donne du Focus, et le mystère de Nancy enfin complet (appel, corps, code 7522, prix d'immatriculation)."
  },
  "sections": [
   {
@@ -178,11 +178,13 @@
     {
      "id": "codes-4",
      "t": "Le garage de Nancy",
-     "w": "Antenne relais de Manifest Canyon",
-     "d": "Dors deux ou trois fois et reviens quelques jours plus tard : l'écran de la cabane affiche le code. Il ouvre le garage de Nancy, sur la rive au nord-est de Grayson : un Nancy's Crawler gratuit.",
+     "w": "Antenne relais de Manifest Canyon (enclos grillagé, tour rouge et blanche, cabane au pied, accès par une piste en terre), puis garage au bord de l'eau au nord-est de Grayson, vers Moreau",
+     "d": "Faisable dès le chapitre 1, avec Jason ou Lucia · essaie d'ouvrir la porte de la cabane : un haut-parleur t'ordonne de partir · insiste sur la porte : une inconnue t'appelle et menace Jason en citant son passé militaire (continue de forcer la porte pendant l'appel pour plus de dialogues) · pars et laisse passer au moins 2 jours de jeu, 4 au plus selon les guides (dors au besoin) · reviens : la porte s'ouvre, l'ordinateur montre la surveillance de Jason et Lucia et la note « Garage Lock Up » avec le code · lis bien cette note avant d'aller au garage : sinon il peut s'ouvrir vide · va au garage vert en bois au bord de l'eau, au nord-est de Grayson vers Moreau, et tape le code (actionne l'interrupteur à côté de la porte si elle reste fermée) · dedans : Nancy's Crawler, un Canis Crawler '82 blanc personnalisé, gratuit (immatriculation 2 350 $ chez Pay 'N' Spray ou Moses, revente environ 2 365 $) · dans la maison voisine : le corps de Nancy et un téléphone avec son dernier message, où elle explique que ses acheteurs l'ont éliminée · le code 7522 trouvé dans un meuble près du corps n'a encore aucun usage connu.",
      "c": [
       "6156"
-     ]
+     ],
+     "p": "manifest,grayson",
+     "g": "maj"
     },
     {
      "id": "codes-5",
@@ -263,7 +265,8 @@
      "id": "secrets-0",
      "t": "Le garage du complotiste",
      "w": "Belville, Leonard County",
-     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers. Entre dans le garage : un homme y est persuadé de vivre dans un jeu vidéo et parle de « J » et « L ». Tu y trouves une carte à collectionner et un magazine complotiste. Le coffre de la voiture garée devant cache un serpent. L'effraction peut attirer la police."
+     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers · entre dans le garage : un tableau en liège et des post-it montrent que l'habitant se croit dans une simulation (sosies, portes qui ne mènent nulle part, « où sont les enfants ? », un animal tué qui réapparaît une heure plus tard, obsession du chiffre 6) et parle de « J » et « L » · ramasse la carte à collectionner Illuminaughty épinglée au tableau et le magazine Foiled posé sur le lit · le coffre de la voiture garée devant cache un serpent · l'effraction peut attirer la police.",
+     "g": "maj"
     },
     {
      "id": "secrets-1",
@@ -452,8 +455,7 @@
      "id": "secrets-30",
      "t": "La chasse de Hyde Island (clin d'œil à Saw)",
      "w": "Hyde Island, tout en haut de la carte, au large du nord de Lummox County : ponton à côté d'une petite cabane en bois",
-     "d": "Viens seul (Jason ou Lucia, pas en duo), de préférence la nuit, en bateau, jet-ski ou hydravion : aucune route n'y mène · quelques pas dans l'île et tu prends une fléchette : tu te réveilles dans un conteneur rouge, sans ton équipement, avec un collier explosif (il saute si tu quittes l'île) · prends le Nipper .38 devant le conteneur et file vers l'avant-poste éclairé · trouve le fusil à pompe (avant-poste au conteneur orange en haut de l'escalier) · tue d'abord le chien, puis le chasseur en armure : au pistolet de loin, puis au fusil à pompe avec le Focus · fouille son corps : sniper Island Poacher FF-50, munitions et adrénaline · va au hangar à bateau de la rive ouest, entre par la porte latérale et récupère ton équipement près du bateau · en partant : 20 000 $ en liquide et 10 000 $ sur BuckMe. Ce n'est pas une mission de l'histoire, aucun chapitre requis.",
-     "g": ""
+     "d": "Viens seul (Jason ou Lucia, pas en duo), de préférence la nuit, en bateau, jet-ski ou hydravion : aucune route n'y mène · quelques pas dans l'île et tu prends une fléchette : tu te réveilles dans un conteneur rouge, sans ton équipement, avec un collier explosif (il saute si tu quittes l'île) · prends le Nipper .38 devant le conteneur et file vers l'avant-poste éclairé · trouve le fusil à pompe (avant-poste au conteneur orange en haut de l'escalier) · tue d'abord le chien, puis le chasseur en armure : au pistolet de loin, puis au fusil à pompe avec le Focus · fouille son corps : sniper Island Poacher FF-50, munitions et adrénaline · va au hangar à bateau de la rive ouest, entre par la porte latérale et récupère ton équipement près du bateau · en partant : 20 000 $ en liquide et 10 000 $ sur BuckMe. Ce n'est pas une mission de l'histoire, aucun chapitre requis."
     },
     {
      "id": "secrets-31",
@@ -924,7 +926,7 @@
      "id": "voitures-x-red-queen-dubsta",
      "t": "La Benefactor Red Queen Dubsta de Leaf Links",
      "w": "Leaf Links (Vice Beach), côté sud de l'île : le deuxième des deux manoirs du sud, celui de gauche sur la route du bord de mer ; une Granforma Zorrusso est garée dans l'allée juste derrière le portail",
-     "g": "new,Chap. 3",
+     "g": "Chap. 3",
      "p": "vicebeach",
      "d": "Il te faut le Key Cloner (job de Randy « Clonin' Keys, Makin' Gs », chapitre 3) · escalade le mur à côté du portail fermé · prends le chemin de droite et va tout droit : le garage est à gauche · accroupis-toi devant la porte du garage et maintiens l'action jusqu'à ce qu'elle se lève · la Dubsta est juste derrière : choisis Clone Key, pas Smash Window (alarme) · traceur standard : Moses refuse de l'immatriculer, passe par un Pay 'n' Spray (20 750 $, revente 2 650 $) avec une place de garage libre · elle fait partie du set Blinged Up (15 véhicules standout, hors 100 %)."
     },
@@ -932,7 +934,7 @@
      "id": "voitures-x-cotton-candy-devanity",
      "t": "L'Albany Cotton Candy Devanity de la maison rose",
      "w": "Waning Sands, la maison toute rose tout au sud de l'île (allée, chemin et portail en treillis roses)",
-     "g": "new,Chap. 3",
+     "g": "Chap. 3",
      "p": "waning",
      "d": "Il te faut le Snap Gun (fin des « Yasmani's Jewelry Jobs » au chapitre 3, ou plus tôt via la chaîne Casa de Empeño) · escalade le portail en treillis et suis le chemin rose jusqu'à la maison · contourne-la jusqu'au garage : porte latérale à côté d'un tuyau d'arrosage et d'une poubelle verte · ouvre-la au Snap Gun · bonus au fond du garage : la carte Harold Toye - Pink (1re du set Vice City Flamingos) · entre dans la voiture avec Break In (Slim Jim de Moses ou vitre cassée), puis démarre-la aux deux sticks jusqu'à ce que les anneaux deviennent roses · traceur standard : Pay 'n' Spray (21 750 $, revente 5 900 $) · set Girlypop."
     },
@@ -940,7 +942,7 @@
      "id": "voitures-x-vitello-dante",
      "t": "La Vitello de Dante et ses deux motos (Starfish Island)",
      "w": "Sud-ouest de Starfish Island : manoir de Dante Fresh (celui cambriolé dans « Fresh Evidence »), plus facile à aborder côté eau",
-     "g": "new,Chap. 3",
+     "g": "Chap. 3",
      "p": "starfish",
      "d": "Le portail principal est hérissé de pointes : escalade le mur blanc juste à côté et va tout droit · un garde se tient à droite du garage · entre par la porte de garage en face de la porte d'entrée · dedans : la Pegassi Vitello de Dante, une Nagasaki SFB 1000 et une Principe Alvino V1 · les deux motos n'ont pas de traceur : Moses peut les immatriculer (10 500 $ et 9 150 $) · la Vitello demande le Key Cloner et a un traceur avancé : tu ne peux l'immatriculer au Pay 'n' Spray qu'après avoir livré la Mamba GT à Randy et reçu son appel (43 750 $, revente 8 050 $) · ne la confonds pas avec les deux autres Vitello (garage nord-est d'un manoir de Starfish Island, et villa de Waning Sands pour la Wish List de Randy)."
     },
@@ -948,7 +950,6 @@
      "id": "voitures-x-queen-bee-paragon",
      "t": "L'Ascot Queen Bee Paragon au court de tennis",
      "w": "Waning Sands, la villa au court de tennis juste au nord de la maison rose (celle de la Cotton Candy Devanity)",
-     "g": "new",
      "p": "waning",
      "d": "Saute la clôture devant toi et traverse le court de tennis · monte l'escalier de gauche : la Paragon jaune et noire est garée là, dehors · il faut le Key Cloner pour la prendre · traceur avancé : immatriculation possible seulement après la livraison de la Mamba GT à Randy · pour le set Blinged Up, un simple scan WAiNK suffit, pas besoin de la voler."
     },
@@ -956,7 +957,7 @@
      "id": "voitures-x-gold-scarab-windsor",
      "t": "La Buckingham Gold Scarab Windsor du garage en bord de mer",
      "w": "Villa en bord de mer entre Waning Sands et Vice Beach, côté océan : longue allée en montée bordée de hautes haies entre deux grandes propriétés, garage face à l'allée (bâtiments sur ta droite en montant)",
-     "g": "new,com",
+     "g": "com",
      "p": "waning",
      "d": "Plusieurs garages se suivent sur ce tronçon : prends celui qui fait face à l'allée · force la porte du garage avec l'invite à l'écran · la Windsor dorée est derrière · scanne-la avec WAiNK : ça suffit pour le set Blinged Up · pour la conduire, il faut le Key Cloner · traceur avancé : immatriculation (31 650 $) au Pay 'n' Spray seulement après la livraison de la Mamba GT à Randy et son appel."
     },
@@ -964,7 +965,7 @@
      "id": "voitures-x-comet-retro-capri",
      "t": "La Pfister Buttermilk Comet Retro de Capri",
      "w": "Nord-ouest de Capri, la villa ouest du quartier résidentiel en bord d'eau : allée en briques, bateau sur remorque à gauche, SUV sombre devant ; garage à l'arrière, côté piscine",
-     "g": "new,com",
+     "g": "com",
      "p": "capri",
      "d": "Il te faut le Snap Gun (jobs bijoux de Yasmani) · la grande porte de garage ne s'ouvre pas de dehors : passe par la terrasse de la piscine puis le passage étroit le long du mur · pousse le chariot de cartons et la table pliante qui bloquent la porte de service · ouvre-la au Snap Gun · la Comet Retro champagne aux jantes dorées est dedans : maintiens l'invite à la portière conducteur, puis ouvre la porte du garage depuis le siège (pas d'étoile) · traceur avancé : immatriculation (environ 34 250 $) seulement après la Mamba GT de Randy · dans le jardin, caresse Gertrude, la caniche léopard rose (fiche Astuces) · set Blinged Up."
     }
@@ -1152,14 +1153,13 @@
      "t": "Doubler un sac de butin avec une échelle (glitch)",
      "w": "N'importe quelle échelle ; la plus citée : grande tour derrière Crosstown Cutz et Urban Legendz, nord de Vice City",
      "d": "Marche encore avec la mise à jour 1.003.001, mais Rockstar peut le corriger à tout moment : fais une sauvegarde manuelle avant · remplis un sac de butin (drogue, bijoux, billets marqués), par exemple à la Southside Trap House de South Vice-Dale · place-toi au pied de l'échelle, tourné vers la gauche · ouvre la roue d'armes (L1 maintenu), onglet objets, choisis le sac et maintiens Rond pour le poser · tourne-toi vers le sac, dos à l'échelle, et ramasse-le (Triangle) · pendant l'animation, tourne-toi tout de suite vers l'échelle : le perso grimpe et la valeur du sac augmente · redescends et recommence en vérifiant la valeur dans l'inventaire · au-delà d'environ 300 000 $ par sac, la valeur peut retomber : arrête-toi là et vends à un receleur (Tyrone, Yasmani…) · pour aller plus loin, range plusieurs sacs pleins dans une camionnette.",
-     "g": "",
      "p": "vicecity"
     },
     {
      "id": "argent-x-glitch-sac-duo",
      "t": "Doubler un sac en le passant entre Jason et Lucia (glitch)",
      "w": "N'importe où, Jason et Lucia ensemble (à partir du chapitre 2), de préférence au calme ou à côté d'une voiture",
-     "g": "new,Chap. 2",
+     "g": "Chap. 2",
      "d": "Marche encore avec la mise à jour 1.003.001 mais Rockstar peut le corriger : sauvegarde à la main avant, et teste d'abord avec un petit sac · il faut un sac de butin revendable (drogue, bijoux, billets marqués) porté par l'un des deux · maintiens la flèche droite et choisis Hand Over Bag · aussitôt, accroupis-toi (méthode 1) ou mets-toi à couvert contre la voiture avec R1 (méthode 2) · dès que le perso commence à ôter le sac de son épaule, maintiens de nouveau la flèche droite et rechoisis Hand Over Bag : les deux passes doivent tenir en moins d'une seconde · si l'option n'apparaît pas, tu es trop lent ; si elle apparaît sans effet, fais la 2e passe plus tôt · la valeur du sac double à chaque réussite (pas ton cash ni BuckMe) · si la valeur bugue, vends et recommence · revends à Tyrone (drogue) ou Yasmani (bijoux, billets marqués)."
     }
    ]
@@ -1639,6 +1639,13 @@
      "d": "36 cartes The Legends of Ratface : 12 titres, chacun en bleu, bordeaux et violet (suivi : Progress > Collections > Collectible Cards) · Death of Swallow (violet) : bureau aux bougies près de l'escalier, dans la chambre façon Silent Hill du Marbelle Hotel · Illuminaughty (violet) : panneau de liège au-dessus du ventilateur, dans le garage du complotiste de Belville · d'autres sont dans des coffres · chapitre 4, mission Fresh Evidence : au sous-sol de Dante, une pièce à côté de la salle de surveillance expose le costume de Ratman sur un mannequin, impossible à prendre en jeu normal · tatouage Ratface Salute chez Dominion Ink (Downtown), 6 890 $.",
      "g": "com",
      "p": "starfish,vicecity,belville"
+    },
+    {
+     "id": "eggs-x-wizards-ruin",
+     "t": "La borne d'arcade The Wizard's Ruin au fond de la mer (GTA Online)",
+     "w": "Fond de l'océan au sud-est de Gloriana Key, un peu au sud-ouest du Kraken englouti",
+     "g": "new,com",
+     "d": "Il te faut une combinaison de plongée · gare ton bateau à côté de la bouée verte, au sud-est de Gloriana Key · plonge et descends en suivant la pente du fond marin : reste collé au fond, tu ne peux pas la rater · si tu as déjà vu le Kraken (fiche Les monstres marins), la borne est juste un peu au sud-ouest · c'est la borne The Wizard's Ruin des salles d'arcade de GTA Online (mise à jour du Diamond Casino Heist) · elle est hors service et il n'y a rien à ramasser : juste une capture souvenir."
     }
    ]
   },
@@ -1849,9 +1856,25 @@
      "id": "astuces-x-gertrude",
      "t": "Gertrude, la caniche léopard rose (Focus en bonus)",
      "w": "Nord-ouest de Capri, jardin de la villa ouest (allée en briques, bateau sur remorque), près de la niche au bord de l'eau",
-     "g": "new,com",
+     "g": "com",
      "p": "capri",
      "d": "Contourne la maison par la pelouse latérale jusqu'à la niche près de l'eau · Gertrude, caniche à motif léopard rose, est là · choisis Pet (Triangle) : tu gagnes un bonus de Focus · profites-en pour prendre la Buttermilk Comet Retro du garage (fiche Voitures)."
+    },
+    {
+     "id": "astuces-x-relation-quick-buck",
+     "t": "Remplir la relation Jason–Lucia à la boutique Quick Buck (boucle)",
+     "w": "Quick Buck, boutique de prêts de La Perle (nord de Vice City), avec Jason et Lucia ensemble, hors mission",
+     "g": "new,com",
+     "p": "vicecity",
+     "d": "Repéré par plusieurs sites et vidéos, non corrigé avec la mise à jour 1.003.001 : Rockstar peut le retirer · fais le tour du bâtiment : la porte arrière (ou latérale) est à côté du panneau de vidéosurveillance, ouvre-la avec ton outil de crochetage (snap gun) · assomme l'employé sans le tuer · détruis la caméra dans le coin de la pièce (pistolet silencieux), puis coupe l'alarme sur le boîtier mural · vide le coffre et ressors par la même porte · éloigne-toi un peu : « Clean Getaway », « Non-Lethal » et un cœur s'affichent · rentre sans claquer la porte, va jusqu'au coffre et ressors : un nouveau cœur apparaît · répète jusqu'à « Hot Together » (une à cinq minutes) · si le cœur ne vient plus, change de personnage avant de rentrer · selon certains guides, la relation est figée après le point de non-retour du chapitre 5 : fais-le avant."
+    },
+    {
+     "id": "astuces-x-chihuahua-rodeo",
+     "t": "Le chihuahua rodéo et son mini Arthur Morgan (Focus en bonus)",
+     "w": "Frontier Adventure Golf, le mini-golf western au sud de Waning Sands (Valentine Drive, Leonard County)",
+     "g": "new,com",
+     "p": "waning",
+     "d": "Pas besoin de payer une partie : enjambe la guérite ou entre à pied · le chien (« Ride 'Em Chihuahua ») porte une petite figurine de cowboy façon Arthur Morgan · il tourne près des tables de pique-nique vertes, sur la terrasse en bois à droite de l'entrée, ou autour de la guérite, avant le premier trou · choisis Pet : d'après GTA Boom, un bonus de Focus s'affiche (« Focus buffed ») · choisis aussi Study pour l'ajouter à ton carnet d'animaux."
     }
    ]
   },
@@ -2228,6 +2251,62 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://gamerant.com/gta-6-wizards-ruin-arcade-location-where-find-gta-online-easter-egg",
+   "l": "Game Rant — borne Wizard's Ruin sous-marine"
+  },
+  {
+   "u": "https://www.vice.com/en/article/gta-6-relationship-glitch/",
+   "l": "VICE — boucle Quick Buck pour la relation"
+  },
+  {
+   "u": "https://thetab.com/2026/12/10/this-glitch-in-gta-6-means-you-can-max-out-lucia-and-jasons-relationship-in-minutes",
+   "l": "The Tab — relation au maximum en quelques minutes"
+  },
+  {
+   "u": "https://egamers.io/gta-6-loan-store-loop-fills-jason-and-lucias-relationship-meter-in-a-few-minutes/",
+   "l": "eGamers — boucle de la boutique de prêts"
+  },
+  {
+   "u": "https://cut.pro/en/blog/gta-6-max-relationship-quick-buck-trick-2026",
+   "l": "Cut.Pro — état de l'astuce Quick Buck au 21 déc."
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-rodeo-chihuahua-arthur-morgan-doll-location-8ec7",
+   "l": "GTA Boom — chihuahua rodéo et bonus de Focus"
+  },
+  {
+   "u": "https://holdtoreset.com/where-to-find-the-arthur-morgan-on-a-dog-easter-egg-in-gta-6/",
+   "l": "Hold To Reset — le mini Arthur Morgan sur un chien"
+  },
+  {
+   "u": "https://www.playstationlifestyle.net/2026/12/21/gta-6-manifest-canyon-jason-duval-mystery",
+   "l": "PlayStation LifeStyle — appel de Nancy à Manifest Canyon"
+  },
+  {
+   "u": "https://holdtoreset.com/how-to-get-nancys-crawler-in-gta-6/",
+   "l": "Hold To Reset — Nancy's Crawler"
+  },
+  {
+   "u": "https://www.ezg.com/blog/gta-6-nancy-mystery-code-6156-7522",
+   "l": "EZG — codes 6156 et 7522 de Nancy"
+  },
+  {
+   "u": "https://xboxplay.games/gta-6/gta-6-nancy-the-chinese-spy-mystery-all-locations-77865",
+   "l": "Xbox Play — mystère de Nancy, tous les lieux"
+  },
+  {
+   "u": "https://www.magicgameworld.com/gta-6-nancys-crawler-tower-code-moreau-garage-guide/",
+   "l": "Magic Game World — tour et garage de Nancy"
+  },
+  {
+   "u": "https://thegamer.com/gta-6-grand-theft-auto-easter-egg-npc",
+   "l": "TheGamer — le PNJ qui se sait dans une simulation"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-definitive-edition-trilogy-house-grand-theft-auto-6/",
+   "l": "Game Rant — la maison de la Definitive Edition"
+  },
   {
    "u": "https://www.gtaboom.com/gta-6-benefactor-red-queen-dubsta-location-c287",
    "l": "GTA Boom — Red Queen Dubsta de Leaf Links"
