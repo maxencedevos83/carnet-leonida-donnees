@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 10,
- "date": "2026-12-22",
- "label": "22 déc.",
+ "version": 11,
+ "date": "2026-12-23",
+ "label": "23 déc.",
  "news": {
-  "title": "Nouveautés du 22 décembre",
-  "text": "la borne d'arcade Wizard's Ruin de GTA Online cachée au fond de la mer, la boucle de la boutique Quick Buck qui remplit la relation Jason–Lucia, le chihuahua rodéo qui donne du Focus, et le mystère de Nancy enfin complet (appel, corps, code 7522, prix d'immatriculation)."
+  "title": "Nouveautés du 23 décembre",
+  "text": "six armes uniques de plus (le K17 d'EJ à Manifest Canyon, le revolver du canapé pendu de Port Gellhorn, le pistolet du prologue de Lucia, le couteau de Donnie, le Gorse des Parlor Apartments et le SMG de la Trap House de La Perle), le glitch pour garder les gants noirs de Mall Rats et celui pour entrer dans la Sinfrontera National Bank."
  },
  "sections": [
   {
@@ -122,6 +122,14 @@
      "t": "Scanner chaque véhicule croisé",
      "w": "Appli WAiNK",
      "d": "Il en faut 200 sur 277 pour le 100 %, bateaux et avions compris. Le scan montre aussi sécurité, traceur, prix de revente et d'immatriculation."
+    },
+    {
+     "id": "prio-x-gants-mall-rats",
+     "t": "Garder les gants noirs de la mission Mall Rats (glitch)",
+     "w": "Mission de Billy « Mall Rats », chapitre 3, départ au sud d'Ocean Beach ; boutique NOLA sur ta gauche en suivant Billy",
+     "p": "oceanbeach",
+     "g": "new,rat,com,Chap. 3",
+     "d": "Les gants ne se vendent nulle part : c'est la seule façon connue de les garder · fais une sauvegarde manuelle avant (pas de rejouer la mission) · après avoir enfilé la tenue du braquage, suis Billy un instant puis entre chez NOLA · achète et mets des lunettes, puis retire-les aussitôt · touche plusieurs présentoirs de chemises sans rien acheter · en cabine, mets une autre paire de chaussures · enregistre la tenue dans un emplacement vide de Saved Outfits, porte-la et finis la mission · ensuite, dans n'importe quelle boutique avec cabine, change le reste en gardant les gants, et enregistre tes nouvelles tenues ailleurs sans écraser celle-ci · il faut parfois recommencer plusieurs fois · une fois la mission finie, c'est raté."
     }
    ]
   },
@@ -183,8 +191,7 @@
      "c": [
       "6156"
      ],
-     "p": "manifest,grayson",
-     "g": "maj"
+     "p": "manifest,grayson"
     },
     {
      "id": "codes-5",
@@ -264,8 +271,8 @@
     {
      "id": "secrets-0",
      "t": "Le garage du complotiste",
-     "w": "Belville, Leonard County",
-     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers · entre dans le garage : un tableau en liège et des post-it montrent que l'habitant se croit dans une simulation (sosies, portes qui ne mènent nulle part, « où sont les enfants ? », un animal tué qui réapparaît une heure plus tard, obsession du chiffre 6) et parle de « J » et « L » · ramasse la carte à collectionner Illuminaughty épinglée au tableau et le magazine Foiled posé sur le lit · le coffre de la voiture garée devant cache un serpent · l'effraction peut attirer la police.",
+     "w": "Belville, Leonard County, juste au nord de Vice City : maison avec le panneau à vendre « Dream Job, Dream House »",
+     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers · entre dans le garage : un tableau en liège et des post-it montrent que l'habitant se croit dans une simulation (sosies, portes qui ne mènent nulle part, « où sont les enfants ? », un animal tué qui réapparaît une heure plus tard, obsession du chiffre 6) et parle de « J » et « L » (« Who is L? », « J+L are the only free ones »), comme s'il savait que Jason et Lucia sont les seuls personnages joués · ramasse la carte à collectionner Illuminaughty épinglée au tableau et le magazine Foiled posé sur le lit · le coffre de la voiture garée devant cache un serpent · l'effraction peut attirer la police.",
      "g": "maj"
     },
     {
@@ -836,6 +843,53 @@
      "d": "La mission s'ouvre après « Company Property » : va à Sloppy Molly's avec Lucia, seule · fais une sauvegarde manuelle avant, il n'y a pas de rejeu des missions · suis Andrea jusqu'à Monty, fais la séance photo puis assomme-le au corps à corps · quand l'objectif « Clear a Path for Andrea » commence, abats le premier ennemi puis fais demi-tour vers la salle des photos · le pistolet Monty's 1992 est au sol à côté de l'endroit où était Monty · une fois la mission finie, la salle n'est plus accessible : arme perdue pour de bon · pour le bonus Professional, ne plonge pas Monty jusqu'au bout dans le bassin aux alligators et repose-le sur la terre ferme à la fin.",
      "g": "rat,Chap. 3",
      "p": "watson"
+    },
+    {
+     "id": "armes-x-k17-ej",
+     "t": "Le pistolet K17 d'EJ, sa moto et son sac (Manifest Canyon)",
+     "w": "Bord est de Manifest Canyon, au nord de Frogwater : sur la carte, dans le creux du contour blanc du canyon, à côté d'une grande zone sombre",
+     "p": "manifest",
+     "g": "new",
+     "d": "Il faut d'abord finir la mission secondaire de Billy « Twist Wrist, Smash, Grab » · place un repère sur le bord est du canyon et monte la colline herbeuse · sur le sentier de la crête : une moto bleue, la Maibatsu EJ's Sanchez (non verrouillée, sans traceur ; revente environ 2 630 $, immatriculation 1 250 $) · continue de descendre : un Stash Bag au sol, environ 10 000 $ de butin (à revendre chez un receleur) · plus bas, le corps d'EJ : fouille-le (43 $ et des balles de revolver) · juste après, dans l'herbe : le pistolet unique EJ's K17 · une arme unique ramassée reste à toi : si tu meurs, reprends-la au casier d'armes."
+    },
+    {
+     "id": "armes-x-couch-potato",
+     "t": "Le revolver Couch Potato Mustang .357 (canapé pendu)",
+     "w": "Parc de mobile-homes de Port Gellhorn, caravane juste en face de Dunk's Trailer (le receleur débloqué par la mission Slam Dunk)",
+     "p": "portgellhorn",
+     "g": "new",
+     "d": "Un canapé pend à une corde dans le grand arbre à côté de la caravane · vise la corde et tire : le canapé tombe · approche-toi et assieds-toi dessus (Triangle ou Y) · le revolver Couch Potato Mustang .357 s'ajoute à tes armes, chargé de 6 balles · gratuit et sans combat."
+    },
+    {
+     "id": "armes-x-low-point-nipper",
+     "t": "Le Low Point Nipper .38, le pistolet du prologue de Lucia",
+     "w": "Little Cuba, Vice City : toit de la boutique Payday Loans braquée par Lucia dans le prologue, près de Rosita's Cuban Cafe, à côté de l'échangeur et d'un canal",
+     "p": "vicecity",
+     "g": "new",
+     "d": "Monte sur le toit en grimpant par l'arrière, côté parking · le pistolet est posé sur une bouche d'aération ronde en métal, entre les climatiseurs · ramasse-le (L1 ou LB) ; si tu ne le vois pas, passe en mode Focus · encore présent au chapitre 3 selon GTA Boom · ensuite Jason et Lucia peuvent le reprendre dans n'importe quel casier d'armes ou coffre de voiture · il ne se personnalise pas."
+    },
+    {
+     "id": "armes-x-couteau-donnie",
+     "t": "Le couteau et la casquette de Donnie (camp des Kingfishers)",
+     "w": "Camp-abattoir des Kingfishers à Big Pine, un peu au nord de Watson Bay",
+     "p": "bigpine",
+     "g": "new,Chap. 1",
+     "d": "Reviens après avoir fini la mission Swamped · prends la piste en terre jusqu'au camp · dans la cabane à côté de l'enclos à cochons : Donnie's Knife sur la table près de la sortie · passe le portail de l'enclos : Donnie's Cap au sol près des bottes de foin (elle va dans ta garde-robe) · les Kingfishers tirent à vue : pour éviter le combat, prends les deux objets et file vers la sortie · ce n'est pas le revolver de Donnie (fiche à part)."
+    },
+    {
+     "id": "armes-x-gorse-parlor",
+     "t": "Le fusil San4San Gorse 425 des Parlor Apartments",
+     "w": "Parlor Apartments, Rockridge, juste au sud de Salon Belle (arrêt de bus côté ouest, entre par l'est)",
+     "g": "new",
+     "d": "Entre par l'est, tourne à gauche dans le hall et élimine les deux hommes du couloir · prends à droite la porte blanche ouverte avant les sacs-poubelle : deux hommes sur les canapés, un troisième au salon du fond · Stash Bag au sol entre le canapé et le meuble télé · sur le plan de travail de la cuisine : la mallette avec le San4San Gorse 425 (fusil à pompe court) et deux bouteilles de Purple Drank · cocaïne sur la table ronde et la valise orange de la pièce du fond · force le coffre à côté du canapé rouge (pas de code) : environ 4 270 $ · au total environ 400 $ en liquide et 9 900 $ de butin à revendre · à ne pas confondre avec le Smuggler's Gorse 425."
+    },
+    {
+     "id": "armes-x-trap-house-la-perle",
+     "t": "La Trap House de La Perle : SMG Chromium W-10 et Pegassi Charred Toros",
+     "w": "La Perle, Vice City : maison juste au nord de chez Tyrone, près de l'arrêt de bus de Del Rio Boulevard",
+     "p": "vicecity",
+     "g": "new",
+     "d": "Le braquage apparaît comme « Robbery Opportunity » sur la carte quand tu vois quelqu'un se faire jeter dehors ; tu peux y donner rendez-vous à Jason · gardes armés et un pitbull · entre par la porte arrière ouverte, côté nord · tout droit puis à droite, traverse le petit studio d'enregistrement jusqu'à la chambre : SMG Chromium W-10 (déjà équipé de 3 accessoires) dans la mallette sur le lit · cocaïne sur le comptoir de la cuisine (porte verrouillée : Break Open ou snap gun), cash sur la table en bois face à l'entrée arrière, weed et Purple Drank sur la table basse du salon (environ 9 400 $ dans le sac) · en sortant, à gauche : prends la Pegassi Charred Toros noir et or, pas le SUV vert (revente environ 20 000 $, immatriculation 8 950 $) · vérifie qu'il te reste une place de garage avant de la garder."
     }
    ]
   },
@@ -1161,6 +1215,14 @@
      "w": "N'importe où, Jason et Lucia ensemble (à partir du chapitre 2), de préférence au calme ou à côté d'une voiture",
      "g": "Chap. 2",
      "d": "Marche encore avec la mise à jour 1.003.001 mais Rockstar peut le corriger : sauvegarde à la main avant, et teste d'abord avec un petit sac · il faut un sac de butin revendable (drogue, bijoux, billets marqués) porté par l'un des deux · maintiens la flèche droite et choisis Hand Over Bag · aussitôt, accroupis-toi (méthode 1) ou mets-toi à couvert contre la voiture avec R1 (méthode 2) · dès que le perso commence à ôter le sac de son épaule, maintiens de nouveau la flèche droite et rechoisis Hand Over Bag : les deux passes doivent tenir en moins d'une seconde · si l'option n'apparaît pas, tu es trop lent ; si elle apparaît sans effet, fais la 2e passe plus tôt · la valeur du sac double à chaque réussite (pas ton cash ni BuckMe) · si la valeur bugue, vends et recommence · revends à Tyrone (drogue) ou Yasmani (bijoux, billets marqués)."
+    },
+    {
+     "id": "argent-x-glitch-banque-sinfrontera",
+     "t": "Entrer dans la Sinfrontera National Bank hors mission (glitch)",
+     "w": "Sinfrontera National Bank, Tequesta, sud de Vice City : entrée latérale aux grandes portes vitrées (l'entrée principale est en travaux après le braquage)",
+     "p": "vicecity",
+     "g": "new,com",
+     "d": "Il te faut Jason et Lucia ensemble en balade libre, un pick-up à benne ouverte sans treuil à l'avant, un snap gun, des Stash Bags vides et une sauvegarde manuelle · recule le pick-up vers les portes vitrées en laissant juste la place pour Jason · place Jason derrière et ouvre le hayon : il reste coincé contre les portes · passe sur Lucia, puis reviens sur Jason : il doit être passé à l'intérieur · sinon, fais reculer le pick-up par Lucia contre Jason, ou éloigne Lucia et reviens · dedans : guichets et coffres des bureaux, environ 10 000 $ en billets marqués par coffre, à revendre chez Yasmani (Tropik Haze, Little Cuba) · ne force pas les portes à coups de feu et n'explose pas la grande chambre forte (police) : elle reste fermée hors mission · pour sortir : plus de recherche, sauvegarde manuelle puis recharge · d'après KeenGamer, ça marche encore après la mise à jour du 8 décembre."
     }
    ]
   },
@@ -1644,7 +1706,7 @@
      "id": "eggs-x-wizards-ruin",
      "t": "La borne d'arcade The Wizard's Ruin au fond de la mer (GTA Online)",
      "w": "Fond de l'océan au sud-est de Gloriana Key, un peu au sud-ouest du Kraken englouti",
-     "g": "new,com",
+     "g": "com",
      "d": "Il te faut une combinaison de plongée · gare ton bateau à côté de la bouée verte, au sud-est de Gloriana Key · plonge et descends en suivant la pente du fond marin : reste collé au fond, tu ne peux pas la rater · si tu as déjà vu le Kraken (fiche Les monstres marins), la borne est juste un peu au sud-ouest · c'est la borne The Wizard's Ruin des salles d'arcade de GTA Online (mise à jour du Diamond Casino Heist) · elle est hors service et il n'y a rien à ramasser : juste une capture souvenir."
     }
    ]
@@ -1864,7 +1926,7 @@
      "id": "astuces-x-relation-quick-buck",
      "t": "Remplir la relation Jason–Lucia à la boutique Quick Buck (boucle)",
      "w": "Quick Buck, boutique de prêts de La Perle (nord de Vice City), avec Jason et Lucia ensemble, hors mission",
-     "g": "new,com",
+     "g": "com",
      "p": "vicecity",
      "d": "Repéré par plusieurs sites et vidéos, non corrigé avec la mise à jour 1.003.001 : Rockstar peut le retirer · fais le tour du bâtiment : la porte arrière (ou latérale) est à côté du panneau de vidéosurveillance, ouvre-la avec ton outil de crochetage (snap gun) · assomme l'employé sans le tuer · détruis la caméra dans le coin de la pièce (pistolet silencieux), puis coupe l'alarme sur le boîtier mural · vide le coffre et ressors par la même porte · éloigne-toi un peu : « Clean Getaway », « Non-Lethal » et un cœur s'affichent · rentre sans claquer la porte, va jusqu'au coffre et ressors : un nouveau cœur apparaît · répète jusqu'à « Hot Together » (une à cinq minutes) · si le cœur ne vient plus, change de personnage avant de rentrer · selon certains guides, la relation est figée après le point de non-retour du chapitre 5 : fais-le avant."
     },
@@ -1872,7 +1934,7 @@
      "id": "astuces-x-chihuahua-rodeo",
      "t": "Le chihuahua rodéo et son mini Arthur Morgan (Focus en bonus)",
      "w": "Frontier Adventure Golf, le mini-golf western au sud de Waning Sands (Valentine Drive, Leonard County)",
-     "g": "new,com",
+     "g": "com",
      "p": "waning",
      "d": "Pas besoin de payer une partie : enjambe la guérite ou entre à pied · le chien (« Ride 'Em Chihuahua ») porte une petite figurine de cowboy façon Arthur Morgan · il tourne près des tables de pique-nique vertes, sur la terrasse en bois à droite de l'entrée, ou autour de la guérite, avant le premier trou · choisis Pet : d'après GTA Boom, un bonus de Focus s'affiche (« Focus buffed ») · choisis aussi Study pour l'ajouter à ton carnet d'animaux."
     }
@@ -2251,6 +2313,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.gtaboom.com/gta-6-ejs-k17-pistol-location-3d5a",
+   "l": "GTA Boom : K17 d'EJ"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-couch-potato-mustang-357-revolver-location-2178",
+   "l": "GTA Boom : Couch Potato Mustang .357"
+  },
+  {
+   "u": "https://www.gtaboom.com/how-to-get-lucias-prologue-gun-in-gta-6-the-low-point-nipper-38-afe5",
+   "l": "GTA Boom : Low Point Nipper .38"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269",
+   "l": "GTA Boom : couteau et casquette de Donnie"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-parlor-apartments-robbery-san4san-gorse-425-675c",
+   "l": "GTA Boom : Parlor Apartments"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-la-perle-trap-house-robbery-2c7d",
+   "l": "GTA Boom : Trap House de La Perle"
+  },
+  {
+   "u": "https://www.vice.com/en/article/gta-6-how-to-get-gloves/",
+   "l": "VICE : gants de Mall Rats"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-sinfrontera-national-bank-money-glitch-guide/",
+   "l": "KeenGamer : glitch de la Sinfrontera National Bank"
+  },
+  {
+   "u": "https://www.playstationlifestyle.net/2026/12/22/gta-6-creepiest-npc-easter-egg-location",
+   "l": "PlayStation LifeStyle : garage du complotiste"
+  },
   {
    "u": "https://gamerant.com/gta-6-wizards-ruin-arcade-location-where-find-gta-online-easter-egg",
    "l": "Game Rant — borne Wizard's Ruin sous-marine"
