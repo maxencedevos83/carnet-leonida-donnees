@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 11,
- "date": "2026-12-23",
- "label": "23 déc.",
+ "version": 12,
+ "date": "2026-12-24",
+ "label": "24 déc.",
  "news": {
-  "title": "Nouveautés du 23 décembre",
-  "text": "six armes uniques de plus (le K17 d'EJ à Manifest Canyon, le revolver du canapé pendu de Port Gellhorn, le pistolet du prologue de Lucia, le couteau de Donnie, le Gorse des Parlor Apartments et le SMG de la Trap House de La Perle), le glitch pour garder les gants noirs de Mall Rats et celui pour entrer dans la Sinfrontera National Bank."
+  "title": "Nouveautés du 24 décembre",
+  "text": "une salve d'armes uniques (la batte Candy Suxxx de Peacock Estates, le fusil silencieux du Sunrise Motel, le Patriarch DRX à récupérer en vidant le Kalaga Reservoir, les conteneurs SCOOP et plusieurs autres), le message CONSUME caché dans les néons de Panos Plaza et le mystère de la Terre creuse."
  },
  "sections": [
   {
@@ -128,7 +128,7 @@
      "t": "Garder les gants noirs de la mission Mall Rats (glitch)",
      "w": "Mission de Billy « Mall Rats », chapitre 3, départ au sud d'Ocean Beach ; boutique NOLA sur ta gauche en suivant Billy",
      "p": "oceanbeach",
-     "g": "new,rat,com,Chap. 3",
+     "g": "rat,com,Chap. 3",
      "d": "Les gants ne se vendent nulle part : c'est la seule façon connue de les garder · fais une sauvegarde manuelle avant (pas de rejouer la mission) · après avoir enfilé la tenue du braquage, suis Billy un instant puis entre chez NOLA · achète et mets des lunettes, puis retire-les aussitôt · touche plusieurs présentoirs de chemises sans rien acheter · en cabine, mets une autre paire de chaussures · enregistre la tenue dans un emplacement vide de Saved Outfits, porte-la et finis la mission · ensuite, dans n'importe quelle boutique avec cabine, change le reste en gardant les gants, et enregistre tes nouvelles tenues ailleurs sans écraser celle-ci · il faut parfois recommencer plusieurs fois · une fois la mission finie, c'est raté."
     }
    ]
@@ -272,8 +272,7 @@
      "id": "secrets-0",
      "t": "Le garage du complotiste",
      "w": "Belville, Leonard County, juste au nord de Vice City : maison avec le panneau à vendre « Dream Job, Dream House »",
-     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers · entre dans le garage : un tableau en liège et des post-it montrent que l'habitant se croit dans une simulation (sosies, portes qui ne mènent nulle part, « où sont les enfants ? », un animal tué qui réapparaît une heure plus tard, obsession du chiffre 6) et parle de « J » et « L » (« Who is L? », « J+L are the only free ones »), comme s'il savait que Jason et Lucia sont les seuls personnages joués · ramasse la carte à collectionner Illuminaughty épinglée au tableau et le magazine Foiled posé sur le lit · le coffre de la voiture garée devant cache un serpent · l'effraction peut attirer la police.",
-     "g": "maj"
+     "d": "La maison de la photo cachée de San Andreas Definitive Edition existe vraiment, au sud-ouest de Belville : maison claire de plain-pied, porte de garage blanche, deux palmiers · entre dans le garage : un tableau en liège et des post-it montrent que l'habitant se croit dans une simulation (sosies, portes qui ne mènent nulle part, « où sont les enfants ? », un animal tué qui réapparaît une heure plus tard, obsession du chiffre 6) et parle de « J » et « L » (« Who is L? », « J+L are the only free ones »), comme s'il savait que Jason et Lucia sont les seuls personnages joués · ramasse la carte à collectionner Illuminaughty épinglée au tableau et le magazine Foiled posé sur le lit · le coffre de la voiture garée devant cache un serpent · l'effraction peut attirer la police."
     },
     {
      "id": "secrets-1",
@@ -405,7 +404,8 @@
      "id": "secrets-21",
      "t": "La radio secrète The Vault",
      "w": "The Vault, NW 7th St, Downtown Vice City",
-     "d": "Au sud du Jack of Hearts, à l'ouest du NINE1NINE. Monte l'escalier et scanne avec WAiNK (maintenir Haut, puis R1) l'affiche The Vault au masque à gaz. Pour l'écouter : maintiens Gauche sur n'importe quelle radio et choisis The Vault (house underground, techno, électro)."
+     "d": "Au sud du Jack of Hearts, à l'ouest du NINE1NINE. Monte l'escalier et scanne avec WAiNK (maintenir Haut, puis R1) l'affiche The Vault au masque à gaz. Pour l'écouter : maintiens Gauche sur n'importe quelle radio et choisis The Vault (house underground, techno, électro). · dans le club, regarde les marches de l'escalier : deux phrases sinistres y sont inscrites (« This is the end of everything », « There is no more turning back »).",
+     "g": "maj"
     },
     {
      "id": "secrets-22",
@@ -674,6 +674,14 @@
       "1819 (coffre de la cuisine, à vérifier dans l'e-mail)"
      ],
      "p": "watson"
+    },
+    {
+     "id": "secrets-x-terre-creuse",
+     "t": "Le mystère de la Terre creuse (Hollow Earth)",
+     "w": "Stand d'Andrew au bord de la route à Emerald Springs, en face de l'entrepôt Gruppe6 ; Hotel Sapphire, Oldby Island",
+     "p": "emerald",
+     "g": "new,com",
+     "d": "Parle à Andrew, qui veut prouver que la Terre est creuse : il vend un t-shirt Hollow Earth unique · n'entre pas dans sa caravane quand il est là, sinon il devient hostile (absent, elle contient de la méthamphétamine) · reviens environ 5 jours de jeu plus tard : son stand a été englouti par un gouffre, son corps flotte dans l'eau · deuxième adepte à l'Hotel Sapphire d'Oldby Island : parle-lui pour obtenir la casquette Hollow Earth ; en continuant, ton perso finit sur une liste de surveillance FIB et IAA (sans suite visible) · le dirigeable Thicc Herbie disparaît pendant la tempête de la mission du bunker de Freddie (alerte Breaking News) · un guide place le campement côté Gellhorn : si tu ne trouves pas Andrew, cherche aussi par là."
     }
    ]
   },
@@ -849,7 +857,6 @@
      "t": "Le pistolet K17 d'EJ, sa moto et son sac (Manifest Canyon)",
      "w": "Bord est de Manifest Canyon, au nord de Frogwater : sur la carte, dans le creux du contour blanc du canyon, à côté d'une grande zone sombre",
      "p": "manifest",
-     "g": "new",
      "d": "Il faut d'abord finir la mission secondaire de Billy « Twist Wrist, Smash, Grab » · place un repère sur le bord est du canyon et monte la colline herbeuse · sur le sentier de la crête : une moto bleue, la Maibatsu EJ's Sanchez (non verrouillée, sans traceur ; revente environ 2 630 $, immatriculation 1 250 $) · continue de descendre : un Stash Bag au sol, environ 10 000 $ de butin (à revendre chez un receleur) · plus bas, le corps d'EJ : fouille-le (43 $ et des balles de revolver) · juste après, dans l'herbe : le pistolet unique EJ's K17 · une arme unique ramassée reste à toi : si tu meurs, reprends-la au casier d'armes."
     },
     {
@@ -857,7 +864,6 @@
      "t": "Le revolver Couch Potato Mustang .357 (canapé pendu)",
      "w": "Parc de mobile-homes de Port Gellhorn, caravane juste en face de Dunk's Trailer (le receleur débloqué par la mission Slam Dunk)",
      "p": "portgellhorn",
-     "g": "new",
      "d": "Un canapé pend à une corde dans le grand arbre à côté de la caravane · vise la corde et tire : le canapé tombe · approche-toi et assieds-toi dessus (Triangle ou Y) · le revolver Couch Potato Mustang .357 s'ajoute à tes armes, chargé de 6 balles · gratuit et sans combat."
     },
     {
@@ -865,7 +871,6 @@
      "t": "Le Low Point Nipper .38, le pistolet du prologue de Lucia",
      "w": "Little Cuba, Vice City : toit de la boutique Payday Loans braquée par Lucia dans le prologue, près de Rosita's Cuban Cafe, à côté de l'échangeur et d'un canal",
      "p": "vicecity",
-     "g": "new",
      "d": "Monte sur le toit en grimpant par l'arrière, côté parking · le pistolet est posé sur une bouche d'aération ronde en métal, entre les climatiseurs · ramasse-le (L1 ou LB) ; si tu ne le vois pas, passe en mode Focus · encore présent au chapitre 3 selon GTA Boom · ensuite Jason et Lucia peuvent le reprendre dans n'importe quel casier d'armes ou coffre de voiture · il ne se personnalise pas."
     },
     {
@@ -873,14 +878,13 @@
      "t": "Le couteau et la casquette de Donnie (camp des Kingfishers)",
      "w": "Camp-abattoir des Kingfishers à Big Pine, un peu au nord de Watson Bay",
      "p": "bigpine",
-     "g": "new,Chap. 1",
+     "g": "Chap. 1",
      "d": "Reviens après avoir fini la mission Swamped · prends la piste en terre jusqu'au camp · dans la cabane à côté de l'enclos à cochons : Donnie's Knife sur la table près de la sortie · passe le portail de l'enclos : Donnie's Cap au sol près des bottes de foin (elle va dans ta garde-robe) · les Kingfishers tirent à vue : pour éviter le combat, prends les deux objets et file vers la sortie · ce n'est pas le revolver de Donnie (fiche à part)."
     },
     {
      "id": "armes-x-gorse-parlor",
      "t": "Le fusil San4San Gorse 425 des Parlor Apartments",
      "w": "Parlor Apartments, Rockridge, juste au sud de Salon Belle (arrêt de bus côté ouest, entre par l'est)",
-     "g": "new",
      "d": "Entre par l'est, tourne à gauche dans le hall et élimine les deux hommes du couloir · prends à droite la porte blanche ouverte avant les sacs-poubelle : deux hommes sur les canapés, un troisième au salon du fond · Stash Bag au sol entre le canapé et le meuble télé · sur le plan de travail de la cuisine : la mallette avec le San4San Gorse 425 (fusil à pompe court) et deux bouteilles de Purple Drank · cocaïne sur la table ronde et la valise orange de la pièce du fond · force le coffre à côté du canapé rouge (pas de code) : environ 4 270 $ · au total environ 400 $ en liquide et 9 900 $ de butin à revendre · à ne pas confondre avec le Smuggler's Gorse 425."
     },
     {
@@ -888,8 +892,78 @@
      "t": "La Trap House de La Perle : SMG Chromium W-10 et Pegassi Charred Toros",
      "w": "La Perle, Vice City : maison juste au nord de chez Tyrone, près de l'arrêt de bus de Del Rio Boulevard",
      "p": "vicecity",
-     "g": "new",
      "d": "Le braquage apparaît comme « Robbery Opportunity » sur la carte quand tu vois quelqu'un se faire jeter dehors ; tu peux y donner rendez-vous à Jason · gardes armés et un pitbull · entre par la porte arrière ouverte, côté nord · tout droit puis à droite, traverse le petit studio d'enregistrement jusqu'à la chambre : SMG Chromium W-10 (déjà équipé de 3 accessoires) dans la mallette sur le lit · cocaïne sur le comptoir de la cuisine (porte verrouillée : Break Open ou snap gun), cash sur la table en bois face à l'entrée arrière, weed et Purple Drank sur la table basse du salon (environ 9 400 $ dans le sac) · en sortant, à gauche : prends la Pegassi Charred Toros noir et or, pas le SUV vert (revente environ 20 000 $, immatriculation 8 950 $) · vérifie qu'il te reste une place de garage avant de la garder."
+    },
+    {
+     "id": "armes-x-candy-suxxx",
+     "t": "La batte Candy Suxxx Bat (garage de Peacock Estates)",
+     "w": "Peacock Estates : sur l'île de droite, le deuxième manoir en partant du bas (une Granforma Tsunami Zorrusso est garée devant le garage)",
+     "g": "new",
+     "d": "Place un repère sur ce manoir · escalade le portail fermé et suis l'allée pavée vers la maison (inutile de voler la Zorrusso) · prends tout de suite à gauche : deux portes de garage marron éclairées par des appliques · va à celle de gauche et maintiens le stick droit jusqu'à ce que l'anneau se remplisse : la porte se lève · contourne la supercar bleue et argent (à côté d'un bar violet et d'un billard) · la batte est accrochée au mur entre le banc blanc et le râtelier à queues : ramasse-la (L1 / LB) · arme de mêlée unique, gratuite."
+    },
+    {
+     "id": "armes-x-cockroach-sunrise",
+     "t": "Le fusil silencieux Cockroach Xtreme 556 (Sunrise Motel)",
+     "w": "Garage du Sunrise Motel, Tequesta, juste au nord des Y7 Condominiums (rouleaux de papier toilette empilés devant le rideau métallique)",
+     "g": "new,Chap. 1",
+     "d": "Dispo tôt dans le chapitre 1 · place un repère un peu au nord des Y7 Condominiums et repère l'enseigne Sunrise Motel au bord de la route · entre dans le garage en suivant les rouleaux de papier toilette · tout droit : un lance-grenades GLR40 Launcher, et des grenades à fragmentation dans la caisse d'explosifs devant toi · sur les caisses à droite, à côté d'une affiche : le Cockroach Xtreme 556, déjà équipé d'un silencieux et d'une lunette · en face, force le coffre (pas de code, remplis le cercle au bon moment) : pistolet Fairview Kalinga .50, munitions, du cash et la carte à collectionner Anthony Herndon Gold (Los Santos Corkers) · si tu le perds (mort, arrestation), reprends-le au casier d'armes d'un Ammu-Nation ou dans le coffre de ta voiture perso."
+    },
+    {
+     "id": "armes-x-stoner-k17",
+     "t": "Le pistolet Stoner K17 MCD (Big Day Motel)",
+     "w": "Chambre 115 du Big Day Motel, nord d'Ambrosia",
+     "p": "ambrosia",
+     "g": "new,com",
+     "d": "Monte à la chambre 115 · le pistolet unique Stoner K17 MCD est sur la table de chevet · un coffre sur place s'ouvrirait avec le code 4242 (indiqué par un seul guide, à vérifier).",
+     "c": [
+      "4242"
+     ]
+    },
+    {
+     "id": "armes-x-dawson-dam",
+     "t": "Dawson Dam : pistolet Patriarch DRX et sniper Twin's Laird 350",
+     "w": "Dawson Dam et Kalaga Reservoir",
+     "g": "new,com",
+     "d": "Patriarch DRX : il repose au fond du Kalaga Reservoir, à côté d'un break épave · monte sur le toit du bâtiment des générateurs et prends l'échelle jusqu'à la salle de contrôle · règle le niveau d'eau sur Low · dors 5 à 7 jours de jeu pour que le réservoir se vide · descends ramasser le pistolet près de la voiture · Twin's Laird 350 : dans les arbres à l'est du barrage, au pied d'une plateforme de chasse, au sol · à ne pas confondre avec le Hunter's Laird 350 de l'événement aléatoire."
+    },
+    {
+     "id": "armes-x-bobcat-key",
+     "t": "Bobcat Key : SMG Double Cross Vatra et Soldier's Combat Knife",
+     "w": "Fond marin sous un yacht juste à l'ouest de Bobcat Key, et une plage de Bobcat Key",
+     "p": "bobcat",
+     "g": "new,com",
+     "d": "Double Cross Vatra : va en jet-ski jusqu'au yacht ancré juste à l'ouest de Bobcat Key et plonge : le SMG est sur le fond, sous le bateau, avec une planque d'environ 12 800 $ · Soldier's Combat Knife : sur une plage de Bobcat Key, un vieux char rouillé à moitié dans les vagues · ouvre la trappe ronde sur le dessus : le couteau est à l'intérieur."
+    },
+    {
+     "id": "armes-x-gun-nut-sms01",
+     "t": "Le sniper Gun Nut SMS-01 (Key Lento)",
+     "w": "Maison sur pilotis en bord de plage, Surfside Dr, sud de Key Lento",
+     "p": "keylento",
+     "g": "new,com,Chap. 1",
+     "d": "À prendre avant de quitter Key Lento · va à la maison de plage sur pilotis de Surfside Dr, au sud de l'île · le fusil de précision unique Gun Nut SMS-01 est posé sur le plan de travail de la cuisine (un autre guide le place dans l'allée : regarde aux deux endroits)."
+    },
+    {
+     "id": "armes-x-conteneurs-scoop",
+     "t": "Conteneurs SCOOP : Mercenary LMG 6, Cargo H&L .38 et Copperheads W-14",
+     "w": "Port Vice City (deux conteneurs) et quais de Millport, au nord du Pay 'N' Spray",
+     "p": "vicecity,millport",
+     "g": "new,com",
+     "d": "Il te faut l'outil de découpe (Cut-Off Tool) obtenu avec la mission Meet the Heders · à Port Vice City, ouvre les deux conteneurs SCOOP verrouillés : mitrailleuse Mercenary LMG 6 et revolver Cargo H&L .38 · aux quais de Millport, au nord du Pay 'N' Spray, ouvre le conteneur SCOOP : fusil Copperheads W-14."
+    },
+    {
+     "id": "armes-x-nord-leonida",
+     "t": "Nord de Leonida : Redneck W-22, Deadringer et Money Bag 1922, Dirty Drifter",
+     "w": "Sud de Moreau, rive nord de Lummox County et Bonanza",
+     "p": "moreau,bonanza",
+     "g": "new,com",
+     "d": "Redneck W-22 Small Game Rifle : au sud de Moreau, camp près d'un train déraillé · tire dans les planches du wagon jaune et prends le fusil à l'intérieur · Deadringer 1922 et Money Bag 1922 : deux pistolets sur une table, dans une caravane de la rive nord de Lummox County · Dirty Drifter (fusil à pompe) : en bas d'une pente sableuse à Bonanza, dans le coffre d'une voiture bleue épave."
+    },
+    {
+     "id": "armes-x-raul-1922",
+     "t": "Le pistolet Raul's 1922 (entrepôt de Stockyard)",
+     "w": "Bureau de l'entrepôt de Raul, Stockyard",
+     "g": "new,com,Chap. 4",
+     "d": "Dispo après la mission VCIA Takedown (chapitre 4) · retourne à l'entrepôt de Raul à Stockyard · le pistolet unique Raul's 1922 est dans le bureau."
     }
    ]
   },
@@ -1221,7 +1295,7 @@
      "t": "Entrer dans la Sinfrontera National Bank hors mission (glitch)",
      "w": "Sinfrontera National Bank, Tequesta, sud de Vice City : entrée latérale aux grandes portes vitrées (l'entrée principale est en travaux après le braquage)",
      "p": "vicecity",
-     "g": "new,com",
+     "g": "com",
      "d": "Il te faut Jason et Lucia ensemble en balade libre, un pick-up à benne ouverte sans treuil à l'avant, un snap gun, des Stash Bags vides et une sauvegarde manuelle · recule le pick-up vers les portes vitrées en laissant juste la place pour Jason · place Jason derrière et ouvre le hayon : il reste coincé contre les portes · passe sur Lucia, puis reviens sur Jason : il doit être passé à l'intérieur · sinon, fais reculer le pick-up par Lucia contre Jason, ou éloigne Lucia et reviens · dedans : guichets et coffres des bureaux, environ 10 000 $ en billets marqués par coffre, à revendre chez Yasmani (Tropik Haze, Little Cuba) · ne force pas les portes à coups de feu et n'explose pas la grande chambre forte (police) : elle reste fermée hors mission · pour sortir : plus de recherche, sauvegarde manuelle puis recharge · d'après KeenGamer, ça marche encore après la mise à jour du 8 décembre."
     }
    ]
@@ -1708,6 +1782,14 @@
      "w": "Fond de l'océan au sud-est de Gloriana Key, un peu au sud-ouest du Kraken englouti",
      "g": "com",
      "d": "Il te faut une combinaison de plongée · gare ton bateau à côté de la bouée verte, au sud-est de Gloriana Key · plonge et descends en suivant la pente du fond marin : reste collé au fond, tu ne peux pas la rater · si tu as déjà vu le Kraken (fiche Les monstres marins), la borne est juste un peu au sud-ouest · c'est la borne The Wizard's Ruin des salles d'arcade de GTA Online (mise à jour du Diamond Casino Heist) · elle est hors service et il n'y a rien à ramasser : juste une capture souvenir."
+    },
+    {
+     "id": "eggs-x-consume",
+     "t": "Le message CONSUME des néons de Panos Plaza (clin d'œil à They Live)",
+     "w": "Les 7 enseignes au néon détraquées autour de Panos Plaza, Vice City",
+     "p": "vicecity",
+     "g": "new,com",
+     "d": "Viens de nuit : le jour, on croit juste à des néons en panne · sur chacune des 7 enseignes, une seule lettre clignote · lis-les dans l'ordre : C (Corporate Machine), O (Losewood), N (Enslave), S (We Sell Lies), U (Xero…), M (Arm the Nation), E (Fat Berg) · ça forme CONSUME, comme les messages cachés du film They Live de John Carpenter · rien à gagner."
     }
    ]
   },
@@ -2313,6 +2395,38 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.gtaboom.com/gta-6-candy-suxxx-bat-location-3953",
+   "l": "GTA Boom : Candy Suxxx Bat"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-cockroach-xtreme-556-assault-rifle-location-9dfc",
+   "l": "GTA Boom : Cockroach Xtreme 556 du Sunrise Motel"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-chapter-1-legendary-weapon-locations-2ea1",
+   "l": "GTA Boom : armes uniques du chapitre 1"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-weapon-locations-and-unlocks",
+   "l": "GTA Boom : emplacements des armes"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-secrets-easter-eggs-consume-signs",
+   "l": "Game Rant : les néons CONSUME de Vice City"
+  },
+  {
+   "u": "https://www.gamingbible.com/news/gta-6-hidden-secrets-easter-eggs-missed-discoveries-936296-20261223",
+   "l": "GAMINGbible : 12 secrets faciles à rater"
+  },
+  {
+   "u": "https://xboxplay.games/gta-6/where-to-find-the-hollow-earth-mystery-in-gta-6-map-77953",
+   "l": "Xbox & Play Games : mystère de la Terre creuse"
+  },
+  {
+   "u": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/the-hollow-earther/",
+   "l": "Dexerto : The Hollow Earther"
+  },
   {
    "u": "https://www.gtaboom.com/gta-6-ejs-k17-pistol-location-3d5a",
    "l": "GTA Boom : K17 d'EJ"
