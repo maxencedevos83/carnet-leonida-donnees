@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 12,
- "date": "2026-12-24",
- "label": "24 déc.",
+ "version": 13,
+ "date": "2026-12-25",
+ "label": "25 déc.",
  "news": {
-  "title": "Nouveautés du 24 décembre",
-  "text": "une salve d'armes uniques (la batte Candy Suxxx de Peacock Estates, le fusil silencieux du Sunrise Motel, le Patriarch DRX à récupérer en vidant le Kalaga Reservoir, les conteneurs SCOOP et plusieurs autres), le message CONSUME caché dans les néons de Panos Plaza et le mystère de la Terre creuse."
+  "title": "Nouveautés du 25 décembre",
+  "text": "la Sungrazer gratuite d'Ambrosia avec le leurre pour pêcher le Candy Fish, la Thrax du porte-voitures de Boone Speedway, les tenues ratables de Key Lento (vide-grenier de Sharleen), la tenue de Lucia des fuites de 2022, le message caché d'une chanson radio, et le bon code du coffre BURG (80085)."
  },
  "sections": [
   {
@@ -130,6 +130,22 @@
      "p": "oceanbeach",
      "g": "rat,com,Chap. 3",
      "d": "Les gants ne se vendent nulle part : c'est la seule façon connue de les garder · fais une sauvegarde manuelle avant (pas de rejouer la mission) · après avoir enfilé la tenue du braquage, suis Billy un instant puis entre chez NOLA · achète et mets des lunettes, puis retire-les aussitôt · touche plusieurs présentoirs de chemises sans rien acheter · en cabine, mets une autre paire de chaussures · enregistre la tenue dans un emplacement vide de Saved Outfits, porte-la et finis la mission · ensuite, dans n'importe quelle boutique avec cabine, change le reste en gardant les gants, et enregistre tes nouvelles tenues ailleurs sans écraser celle-ci · il faut parfois recommencer plusieurs fois · une fois la mission finie, c'est raté."
+    },
+    {
+     "id": "prio-x-vide-grenier-sharleen",
+     "t": "Le vide-grenier de Ms. Sharleen et Gary l'alligator",
+     "w": "Key Lento, à l'est de la maison de Jason : suis les flèches jaunes « yard sale » jusqu'à la maison rose à véranda, avec cabane blanche et tables sous un auvent bleu",
+     "p": "keylento",
+     "g": "new,rat,Chap. 1",
+     "d": "Avance un peu dans le chapitre 1 : panneaux et ballons signalent le vide-grenier · Sharleen est dans un fauteuil gris près de la clôture · achète le Gator Howling Moon T-Shirt (12 $), les Second-Hand Classic Sneakers bleu clair (7 $) et les Round Shades à verres violets (2 $) · Gary, son alligator, est dans la même cour : tu peux le caresser après une petite intro, mais selon ta façon de le saluer il peut te mordre · ouvre aussi la porte du garage derrière les tables · tout disparaît à la fin du chapitre 1 (le vide-grenier de Sharleen à Port Gellhorn, avec un chapeau de cow-boy, est un autre événement)."
+    },
+    {
+     "id": "prio-x-tenues-key-lento",
+     "t": "Les autres tenues ratables de Key Lento",
+     "w": "Mobile-home de Donnie, The Rusty Anchor et The Siren's Chest (sud-ouest de Key Lento)",
+     "p": "keylento",
+     "g": "new,rat,com,Chap. 1",
+     "d": "Lunettes aviateur de Donnie : pendant la mission « Don Gone », prends-les sur l'étagère de la salle de bain de son mobile-home · t-shirt The Rusty Anchor : après « Day Release », réponds au texto de Cal, fais « Ring the Bell! » au bar et ramène-le chez lui ; le bar vend alors ses vêtements, achète-les avant la mission « Swamped » · collier en or gravé : après « Feng Shui », achète-le avec Jason (475 $) chez The Siren's Chest · tout ça disparaît si tu quittes le chapitre 1 · la casquette de Donnie se récupère plus tard (fiche du camp des Kingfishers)."
     }
    ]
   },
@@ -197,20 +213,23 @@
      "id": "codes-5",
      "t": "La cabane de Lake Tallaloko",
      "w": "Evergreen Cabin, rive ouest de Lake Tallaloko (Lummox County)",
-     "d": "Après le chapitre 2 · photographie l'e-mail de Marcus Fielding sur l'ordinateur au fond du Poppers Convenience de Watson Bay · et celui de Zanda Burg dans l'installation sous-marine BURG : à l'est de Little Hardin Island, repère les grosses bouées jaunes, plonge et entre par la trappe sous la station (il y a 5 labos de ce type, chacun avec ses e-mails et une météorite) · le poème de sa signature désigne les quatre sculptures : Blanco Memorial, Dalton Island, Tallaloko Amphitheater et Monument of Leonidan Supremacy · leurs symboles donnent le code · dans la pièce fermée de la cabane : une cassette de 67 200 $ et le Tallaloko Knife · le coffre de l'installation BURG s'ouvre avec 880585.",
+     "d": "Après le chapitre 2 · photographie l'e-mail de Marcus Fielding sur l'ordinateur au fond du Poppers Convenience de Watson Bay · et celui de Zanda Burg dans l'installation sous-marine BURG : à l'est de Little Hardin Island, repère les grosses bouées jaunes, plonge et entre par la trappe sous la station (il y a 5 labos de ce type, chacun avec ses e-mails et une météorite) · le poème de sa signature désigne les quatre sculptures : Blanco Memorial, Dalton Island, Tallaloko Amphitheater et Monument of Leonidan Supremacy · leurs symboles donnent le code · dans la pièce fermée de la cabane : une cassette de 67 200 $ et le Tallaloko Knife · le coffre BURG : lis les ordinateurs de la station à l'est de Key Lento pour obtenir l'objectif Locate Underwater Meteorite et le code 80085 (et non 880585), puis va à la station à l'ouest de Mile Zero Air Station, au sud des Riquezas Keys (un « 1 » est peint au mur) : le coffre intérieur s'ouvre avec 80085 et contient une météorite.",
      "c": [
       "7304",
-      "880585"
-     ]
+      "80085"
+     ],
+     "g": "maj"
     },
     {
      "id": "codes-6",
      "t": "Le garage d'Andrew Node",
-     "w": "Starfish Island, Vice City",
-     "d": "Garage de la planque : une Truffade Thrax unique, sans traceur (70 000 $ pour l'immatriculer).",
+     "w": "No Flusher HQ (repère après le 10e tag), puis manoir du sud de Starfish Island, Vice City",
+     "d": "Scanne avec WAiNK au moins 10 des 15 tags No Flusher (les 10 premiers de la liste sont à Ocean Beach ; suivi dans Progress > Collections > WAiNK Locations) · après le premier scan, un groupe de discussion t'écrit : réponds Yes · après le 10e, le No Flusher HQ apparaît sur la carte · le code de la porte est noté au dos du papier à côté du clavier · lis le tableau et l'ordinateur pour avoir l'adresse du manoir, au sud de Starfish Island (Sabal Circle selon la plupart des guides) · viens en bateau pour éviter les gardes de l'entrée de l'île · ouvre le garage : une Truffade Thrax unique, déverrouillée, sans alarme ni traceur · 70 000 $ pour l'immatriculer, ou utilise l'immatriculation gratuite de Moses si tu ne l'as pas encore prise.",
      "c": [
       "8554013"
-     ]
+     ],
+     "p": "oceanbeach,starfish",
+     "g": "maj"
     },
     {
      "id": "codes-7",
@@ -404,8 +423,7 @@
      "id": "secrets-21",
      "t": "La radio secrète The Vault",
      "w": "The Vault, NW 7th St, Downtown Vice City",
-     "d": "Au sud du Jack of Hearts, à l'ouest du NINE1NINE. Monte l'escalier et scanne avec WAiNK (maintenir Haut, puis R1) l'affiche The Vault au masque à gaz. Pour l'écouter : maintiens Gauche sur n'importe quelle radio et choisis The Vault (house underground, techno, électro). · dans le club, regarde les marches de l'escalier : deux phrases sinistres y sont inscrites (« This is the end of everything », « There is no more turning back »).",
-     "g": "maj"
+     "d": "Au sud du Jack of Hearts, à l'ouest du NINE1NINE. Monte l'escalier et scanne avec WAiNK (maintenir Haut, puis R1) l'affiche The Vault au masque à gaz. Pour l'écouter : maintiens Gauche sur n'importe quelle radio et choisis The Vault (house underground, techno, électro). · dans le club, regarde les marches de l'escalier : deux phrases sinistres y sont inscrites (« This is the end of everything », « There is no more turning back »)."
     },
     {
      "id": "secrets-22",
@@ -680,8 +698,16 @@
      "t": "Le mystère de la Terre creuse (Hollow Earth)",
      "w": "Stand d'Andrew au bord de la route à Emerald Springs, en face de l'entrepôt Gruppe6 ; Hotel Sapphire, Oldby Island",
      "p": "emerald",
-     "g": "new,com",
+     "g": "com",
      "d": "Parle à Andrew, qui veut prouver que la Terre est creuse : il vend un t-shirt Hollow Earth unique · n'entre pas dans sa caravane quand il est là, sinon il devient hostile (absent, elle contient de la méthamphétamine) · reviens environ 5 jours de jeu plus tard : son stand a été englouti par un gouffre, son corps flotte dans l'eau · deuxième adepte à l'Hotel Sapphire d'Oldby Island : parle-lui pour obtenir la casquette Hollow Earth ; en continuant, ton perso finit sur une liste de surveillance FIB et IAA (sans suite visible) · le dirigeable Thicc Herbie disparaît pendant la tempête de la mission du bunker de Freddie (alerte Breaking News) · un guide place le campement côté Gellhorn : si tu ne trouves pas Andrew, cherche aussi par là."
+    },
+    {
+     "id": "secrets-x-tractor-revenge",
+     "t": "La vengeance au tracteur de Caleb (Tractor Revenge)",
+     "w": "Route entre le Starlet Motel et Frogswater (Kelly County), puis la ferme des Howe",
+     "p": "portgellhorn",
+     "g": "new,com,Chap. 2",
+     "d": "Dès le chapitre 2, croise Caleb sur son tracteur, épandeur déjà attelé · choisis « You Good? » puis accepte de l'aider · il t'emmène à la ferme des Howe, chez Stacey, son ancienne patronne · prends Manure Spray dans la roue d'armes (L1 / LB, stick droit) et tire avec R1 / RB : ça sort par la droite, gare-toi le long de la cible · arrose les murs, la porte arrière, la piscine, sa voiture, la porte d'entrée, puis Stacey quand elle sort · file dès que quelqu'un crie qu'il va chercher le fusil · arrête-toi dans un coin tranquille : Caleb descend · récompense : la casquette Stanley Engines (pas d'argent)."
     }
    ]
   },
@@ -898,14 +924,13 @@
      "id": "armes-x-candy-suxxx",
      "t": "La batte Candy Suxxx Bat (garage de Peacock Estates)",
      "w": "Peacock Estates : sur l'île de droite, le deuxième manoir en partant du bas (une Granforma Tsunami Zorrusso est garée devant le garage)",
-     "g": "new",
      "d": "Place un repère sur ce manoir · escalade le portail fermé et suis l'allée pavée vers la maison (inutile de voler la Zorrusso) · prends tout de suite à gauche : deux portes de garage marron éclairées par des appliques · va à celle de gauche et maintiens le stick droit jusqu'à ce que l'anneau se remplisse : la porte se lève · contourne la supercar bleue et argent (à côté d'un bar violet et d'un billard) · la batte est accrochée au mur entre le banc blanc et le râtelier à queues : ramasse-la (L1 / LB) · arme de mêlée unique, gratuite."
     },
     {
      "id": "armes-x-cockroach-sunrise",
      "t": "Le fusil silencieux Cockroach Xtreme 556 (Sunrise Motel)",
      "w": "Garage du Sunrise Motel, Tequesta, juste au nord des Y7 Condominiums (rouleaux de papier toilette empilés devant le rideau métallique)",
-     "g": "new,Chap. 1",
+     "g": "Chap. 1",
      "d": "Dispo tôt dans le chapitre 1 · place un repère un peu au nord des Y7 Condominiums et repère l'enseigne Sunrise Motel au bord de la route · entre dans le garage en suivant les rouleaux de papier toilette · tout droit : un lance-grenades GLR40 Launcher, et des grenades à fragmentation dans la caisse d'explosifs devant toi · sur les caisses à droite, à côté d'une affiche : le Cockroach Xtreme 556, déjà équipé d'un silencieux et d'une lunette · en face, force le coffre (pas de code, remplis le cercle au bon moment) : pistolet Fairview Kalinga .50, munitions, du cash et la carte à collectionner Anthony Herndon Gold (Los Santos Corkers) · si tu le perds (mort, arrestation), reprends-le au casier d'armes d'un Ammu-Nation ou dans le coffre de ta voiture perso."
     },
     {
@@ -913,7 +938,7 @@
      "t": "Le pistolet Stoner K17 MCD (Big Day Motel)",
      "w": "Chambre 115 du Big Day Motel, nord d'Ambrosia",
      "p": "ambrosia",
-     "g": "new,com",
+     "g": "com",
      "d": "Monte à la chambre 115 · le pistolet unique Stoner K17 MCD est sur la table de chevet · un coffre sur place s'ouvrirait avec le code 4242 (indiqué par un seul guide, à vérifier).",
      "c": [
       "4242"
@@ -923,7 +948,7 @@
      "id": "armes-x-dawson-dam",
      "t": "Dawson Dam : pistolet Patriarch DRX et sniper Twin's Laird 350",
      "w": "Dawson Dam et Kalaga Reservoir",
-     "g": "new,com",
+     "g": "com",
      "d": "Patriarch DRX : il repose au fond du Kalaga Reservoir, à côté d'un break épave · monte sur le toit du bâtiment des générateurs et prends l'échelle jusqu'à la salle de contrôle · règle le niveau d'eau sur Low · dors 5 à 7 jours de jeu pour que le réservoir se vide · descends ramasser le pistolet près de la voiture · Twin's Laird 350 : dans les arbres à l'est du barrage, au pied d'une plateforme de chasse, au sol · à ne pas confondre avec le Hunter's Laird 350 de l'événement aléatoire."
     },
     {
@@ -931,7 +956,7 @@
      "t": "Bobcat Key : SMG Double Cross Vatra et Soldier's Combat Knife",
      "w": "Fond marin sous un yacht juste à l'ouest de Bobcat Key, et une plage de Bobcat Key",
      "p": "bobcat",
-     "g": "new,com",
+     "g": "com",
      "d": "Double Cross Vatra : va en jet-ski jusqu'au yacht ancré juste à l'ouest de Bobcat Key et plonge : le SMG est sur le fond, sous le bateau, avec une planque d'environ 12 800 $ · Soldier's Combat Knife : sur une plage de Bobcat Key, un vieux char rouillé à moitié dans les vagues · ouvre la trappe ronde sur le dessus : le couteau est à l'intérieur."
     },
     {
@@ -939,7 +964,7 @@
      "t": "Le sniper Gun Nut SMS-01 (Key Lento)",
      "w": "Maison sur pilotis en bord de plage, Surfside Dr, sud de Key Lento",
      "p": "keylento",
-     "g": "new,com,Chap. 1",
+     "g": "com,Chap. 1",
      "d": "À prendre avant de quitter Key Lento · va à la maison de plage sur pilotis de Surfside Dr, au sud de l'île · le fusil de précision unique Gun Nut SMS-01 est posé sur le plan de travail de la cuisine (un autre guide le place dans l'allée : regarde aux deux endroits)."
     },
     {
@@ -947,7 +972,7 @@
      "t": "Conteneurs SCOOP : Mercenary LMG 6, Cargo H&L .38 et Copperheads W-14",
      "w": "Port Vice City (deux conteneurs) et quais de Millport, au nord du Pay 'N' Spray",
      "p": "vicecity,millport",
-     "g": "new,com",
+     "g": "com",
      "d": "Il te faut l'outil de découpe (Cut-Off Tool) obtenu avec la mission Meet the Heders · à Port Vice City, ouvre les deux conteneurs SCOOP verrouillés : mitrailleuse Mercenary LMG 6 et revolver Cargo H&L .38 · aux quais de Millport, au nord du Pay 'N' Spray, ouvre le conteneur SCOOP : fusil Copperheads W-14."
     },
     {
@@ -955,14 +980,14 @@
      "t": "Nord de Leonida : Redneck W-22, Deadringer et Money Bag 1922, Dirty Drifter",
      "w": "Sud de Moreau, rive nord de Lummox County et Bonanza",
      "p": "moreau,bonanza",
-     "g": "new,com",
+     "g": "com",
      "d": "Redneck W-22 Small Game Rifle : au sud de Moreau, camp près d'un train déraillé · tire dans les planches du wagon jaune et prends le fusil à l'intérieur · Deadringer 1922 et Money Bag 1922 : deux pistolets sur une table, dans une caravane de la rive nord de Lummox County · Dirty Drifter (fusil à pompe) : en bas d'une pente sableuse à Bonanza, dans le coffre d'une voiture bleue épave."
     },
     {
      "id": "armes-x-raul-1922",
      "t": "Le pistolet Raul's 1922 (entrepôt de Stockyard)",
      "w": "Bureau de l'entrepôt de Raul, Stockyard",
-     "g": "new,com,Chap. 4",
+     "g": "com,Chap. 4",
      "d": "Dispo après la mission VCIA Takedown (chapitre 4) · retourne à l'entrepôt de Raul à Stockyard · le pistolet unique Raul's 1922 est dans le bureau."
     }
    ]
@@ -1096,6 +1121,22 @@
      "g": "com",
      "p": "capri",
      "d": "Il te faut le Snap Gun (jobs bijoux de Yasmani) · la grande porte de garage ne s'ouvre pas de dehors : passe par la terrasse de la piscine puis le passage étroit le long du mur · pousse le chariot de cartons et la table pliante qui bloquent la porte de service · ouvre-la au Snap Gun · la Comet Retro champagne aux jantes dorées est dedans : maintiens l'invite à la portière conducteur, puis ouvre la porte du garage depuis le siège (pas d'étoile) · traceur avancé : immatriculation (environ 34 250 $) seulement après la Mamba GT de Randy · dans le jardin, caresse Gertrude, la caniche léopard rose (fiche Astuces) · set Blinged Up."
+    },
+    {
+     "id": "voitures-x-sungrazer-anti-sugar",
+     "t": "La Sirius Holdout Sungrazer et le Candy Cane Lure (garage d'Anti Sugar)",
+     "w": "Anti Sugar Residence, bord sud-ouest d'Ambrosia : la seule maison restée debout sur un terrain rasé, juste à l'est de deux longs étangs étroits, devant les cheminées de l'usine Allied Crystal",
+     "p": "ambrosia",
+     "g": "new",
+     "d": "Depuis l'allée, scanne la maison avec WAiNK : elle compte comme Curiosity · va au garage séparé, à côté de la maison · force la porte avant (pas d'alarme), plutôt que la porte arrière · dedans, la Sirius Holdout Sungrazer ('61 lowrider rouge) est déverrouillée : traceur standard, à gérer avant de la garder · enregistre-la chez Moses ou au Pay 'n' Spray (un guide annonce 15 500 $, revente 4 200 $) · sur l'établi sous la fenêtre : le Candy Cane Lure, introuvable en boutique, seul leurre qui attrape le Candy Fish (fiche Astuces) · sur l'étagère en bois près du calendrier : la carte dorée Georgie Macklerath (Gold) du set Vice City Manatees."
+    },
+    {
+     "id": "voitures-x-thrax-speedway",
+     "t": "La Truffade Thrax du porte-voitures de Boone Speedway",
+     "w": "Terrain en terre au sud de Boone Speedway, Hamlet, à côté des conteneurs (repère : le conteneur SCOOP) : porte-voitures attelé à un camion",
+     "p": "hamlet",
+     "g": "new,com",
+     "d": "La voiture du porte-voitures change au hasard : fais une sauvegarde manuelle à côté et recharge jusqu'à tomber sur la Thrax (un joueur y a passé environ 15 minutes) · scanne-la avec WAiNK pour vérifier · place-toi entre les rampes à l'arrière et appuie sur Triangle / Y pour les baisser · monte avec le Key Cloner · quand Unhook apparaît, appuie sur Droite depuis le siège de la Thrax (depuis le camion, tu décroches toute la remorque) et descends en marche arrière · traceur avancé : roule sans t'arrêter · immatriculation 100 000 $, possible seulement après la mission de Randy « ¡Dale Mamba! » · attention : ne la vends pas à Randy, sinon sa mission Mansion Thrax de Dalton Island peut ne jamais se déclencher."
     }
    ]
   },
@@ -1788,8 +1829,24 @@
      "t": "Le message CONSUME des néons de Panos Plaza (clin d'œil à They Live)",
      "w": "Les 7 enseignes au néon détraquées autour de Panos Plaza, Vice City",
      "p": "vicecity",
-     "g": "new,com",
+     "g": "com",
      "d": "Viens de nuit : le jour, on croit juste à des néons en panne · sur chacune des 7 enseignes, une seule lettre clignote · lis-les dans l'ordre : C (Corporate Machine), O (Losewood), N (Enslave), S (We Sell Lies), U (Xero…), M (Arm the Nation), E (Fat Berg) · ça forme CONSUME, comme les messages cachés du film They Live de John Carpenter · rien à gagner."
+    },
+    {
+     "id": "eggs-x-tenue-leak-lucia",
+     "t": "La tenue de Lucia des fuites de 2022 (Hamlet Thrift)",
+     "w": "Boutique Hamlet Thrift, Hamlet, en jouant Lucia",
+     "p": "hamlet",
+     "g": "new",
+     "d": "Entre avec Lucia et va sur la droite du magasin · dans Jeans : Slim Fit Jeans, coloris Dusty Blue Camo (19 $), le pantalon camouflage bleu accroché près du plafond · dans Crop Tops, juste à droite : Long Sleeve Crop Top, coloris Hot Pink (18 $), pas le Worn Cinched Crop Top · tu reconstitues la tenue de Lucia des vidéos ayant fuité en 2022 · des sosies de Jason et Lucia version fuite traînent devant la boutique : méfie-toi, ils peuvent te braquer ta voiture."
+    },
+    {
+     "id": "eggs-x-rhythm-of-the-night",
+     "t": "Le message caché de « Rhythm of the Night » (CircoLoco Records Radio)",
+     "w": "Radio CircoLoco Records Radio, morceau « Rhythm of the Night » de Michael Bibi",
+     "p": "-",
+     "g": "new",
+     "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe."
     }
    ]
   },
@@ -2019,6 +2076,30 @@
      "g": "com",
      "p": "waning",
      "d": "Pas besoin de payer une partie : enjambe la guérite ou entre à pied · le chien (« Ride 'Em Chihuahua ») porte une petite figurine de cowboy façon Arthur Morgan · il tourne près des tables de pique-nique vertes, sur la terrasse en bois à droite de l'entrée, ou autour de la guérite, avant le premier trou · choisis Pet : d'après GTA Boom, un bonus de Focus s'affiche (« Focus buffed ») · choisis aussi Study pour l'ajouter à ton carnet d'animaux."
+    },
+    {
+     "id": "astuces-x-candy-fish",
+     "t": "Pêcher le Candy Fish, le seul poisson mutant coloré",
+     "w": "Lake Leonida, au large de la zone d'herbes, avec un bateau pris près du tiki bar Anakala Sam's (nord-est d'Ambrosia)",
+     "p": "lakeleonida",
+     "g": "new,com",
+     "d": "Récupère d'abord le Candy Cane Lure dans le garage d'Anti Sugar (fiche Voitures) : il s'ajoute tout seul aux leurres de la canne · mets la canne à pêche du coffre de ta voiture dans ton équipement avant de monter en bateau · prends le bateau amarré près d'Anakala Sam's (verrouillé, sans alarme ni traceur) · dépasse les herbes jusqu'en eau libre et équipe le Candy Cane Lure : le Candy Fish ignore les autres leurres et appâts · quand il tire, pousse la canne dans le sens opposé sans mouliner · quand il arrête, mouline · recommence jusqu'à le sortir."
+    },
+    {
+     "id": "astuces-x-ancre-bateau",
+     "t": "Jeter l'ancre (et les autres commandes du bateau)",
+     "w": "Aux commandes d'un bateau",
+     "p": "-",
+     "g": "new",
+     "d": "Maintiens Gauche sur la croix · fais défiler avec le stick droit jusqu'aux commandes du véhicule · sur un bateau : jeter l'ancre, couper le moteur, allumer les néons sous la coque · utile car tu ne peux ni posséder un bateau ni le marquer sur la carte : ancré, il t'attend pendant que tu plonges ou explores."
+    },
+    {
+     "id": "astuces-x-baby-bonnet-cat",
+     "t": "Le Baby Bonnet Cat, chat à bonnet de bébé (Little Cuba)",
+     "w": "Chambre 14 du motel El Lado Soleado, Little Cuba, Vice City",
+     "p": "vicecity",
+     "g": "new,com",
+     "d": "Va à la chambre 14 d'El Lado Soleado · la porte est fermée : ouvre-la au Snap Gun ou avec Break Open · le chat coiffé d'un bonnet de bébé est à l'intérieur : caresse-le et prends-le en photo · c'est l'un des 5 animaux uniques ; le guide ne dit pas s'il donne un bonus de Focus comme Gertrude, le chat patriote et le chihuahua rodéo."
     }
    ]
   },
@@ -2395,6 +2476,66 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-a-free-mercury-comet-from-a-hidden-ambrosia-garage-aS35x5Q86nl0",
+   "l": "AltChar : Sungrazer du garage d'Ambrosia"
+  },
+  {
+   "u": "https://timesaver.gg/tools/gta-6/cars/free/holdout-sungrazer",
+   "l": "Timesaver : Holdout Sungrazer"
+  },
+  {
+   "u": "https://xboxplay.games/gta-6/gta-6-how-to-catch-the-candy-fish-candy-cane-lure-77730",
+   "l": "Xbox & Play Games : Candy Fish et Candy Cane Lure"
+  },
+  {
+   "u": "https://gamertagmythras.com/blog/gta-6/gta-6-truffade-thrax-location",
+   "l": "Mythras : les trois Truffade Thrax"
+  },
+  {
+   "u": "https://gamertagmythras.com/blog/gta-6/gta-6-manure-spreader-location",
+   "l": "Mythras : épandeur et Tractor Revenge"
+  },
+  {
+   "u": "https://itemlevel.net/gta-6-all-underwater-research-facilities-meteorite-locations/",
+   "l": "ItemLevel : stations sous-marines BURG et code 80085"
+  },
+  {
+   "u": "https://www.magicgameworld.com/gta-6-ms-sharleen-yard-sale-key-lento-missable-clothes",
+   "l": "Magic Game World : vide-grenier de Ms. Sharleen"
+  },
+  {
+   "u": "https://vulkk.com/2026/11/24/how-to-get-the-gator-howling-moon-t-shirt-and-meet-gary-the-gator-in-gta-6/",
+   "l": "Vulkk : Gator Howling Moon et Gary"
+  },
+  {
+   "u": "https://powerupgaming.co.uk/2026/12/18/gta-6-rare-outfits-all-secret-missable-locations/",
+   "l": "PowerUp Gaming : tenues rares et ratables"
+  },
+  {
+   "u": "https://insider-gaming.com/where-to-find-lucias-original-leak-outfit-in-gta-6/",
+   "l": "Insider Gaming : tenue de Lucia des fuites"
+  },
+  {
+   "u": "https://games.gg/grand-theft-auto-vi/guides/how-to-get-lucias-leak-outfit-in-grand-theft-auto-6/",
+   "l": "GAMES.GG : tenue de Lucia des fuites"
+  },
+  {
+   "u": "https://screenrant.com/gta-6-hidden-message-town-easter-egg/",
+   "l": "Screen Rant : le message radio et la ville cachée"
+  },
+  {
+   "u": "https://www.gamebyte.com/gta-6-hidden-message/",
+   "l": "GameByte : message caché de Rhythm of the Night"
+  },
+  {
+   "u": "https://www.svg.com/2343177/gta-6-hidden-gameplay-tips/",
+   "l": "SVG : 5 astuces cachées (ancre du bateau)"
+  },
+  {
+   "u": "https://www.gtaboom.com/gta-6-unique-animals-guide-e304",
+   "l": "GTA Boom : les animaux uniques"
+  },
   {
    "u": "https://www.gtaboom.com/gta-6-candy-suxxx-bat-location-3953",
    "l": "GTA Boom : Candy Suxxx Bat"
