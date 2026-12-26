@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 13,
- "date": "2026-12-25",
- "label": "25 déc.",
+ "version": 14,
+ "date": "2026-12-26",
+ "label": "26 déc.",
  "news": {
-  "title": "Nouveautés du 25 décembre",
-  "text": "la Sungrazer gratuite d'Ambrosia avec le leurre pour pêcher le Candy Fish, la Thrax du porte-voitures de Boone Speedway, les tenues ratables de Key Lento (vide-grenier de Sharleen), la tenue de Lucia des fuites de 2022, le message caché d'une chanson radio, et le bon code du coffre BURG (80085)."
+  "title": "Nouveautés du 26 décembre",
+  "text": "l'entrepôt aux poupées robots de Vice Noveltease, les deux voyantes de Grayson (Rita et Scarlet Sun), un conteneur SCOOP rempli de décorations de Noël, la Christmas House de Key Lento détaillée (caniche, bateau Rudolph) et la livrée de Noël de la Dubsta chez One-Eyed Willie's."
  },
  "sections": [
   {
@@ -136,7 +136,7 @@
      "t": "Le vide-grenier de Ms. Sharleen et Gary l'alligator",
      "w": "Key Lento, à l'est de la maison de Jason : suis les flèches jaunes « yard sale » jusqu'à la maison rose à véranda, avec cabane blanche et tables sous un auvent bleu",
      "p": "keylento",
-     "g": "new,rat,Chap. 1",
+     "g": "rat,Chap. 1",
      "d": "Avance un peu dans le chapitre 1 : panneaux et ballons signalent le vide-grenier · Sharleen est dans un fauteuil gris près de la clôture · achète le Gator Howling Moon T-Shirt (12 $), les Second-Hand Classic Sneakers bleu clair (7 $) et les Round Shades à verres violets (2 $) · Gary, son alligator, est dans la même cour : tu peux le caresser après une petite intro, mais selon ta façon de le saluer il peut te mordre · ouvre aussi la porte du garage derrière les tables · tout disparaît à la fin du chapitre 1 (le vide-grenier de Sharleen à Port Gellhorn, avec un chapeau de cow-boy, est un autre événement)."
     },
     {
@@ -144,7 +144,7 @@
      "t": "Les autres tenues ratables de Key Lento",
      "w": "Mobile-home de Donnie, The Rusty Anchor et The Siren's Chest (sud-ouest de Key Lento)",
      "p": "keylento",
-     "g": "new,rat,com,Chap. 1",
+     "g": "rat,com,Chap. 1",
      "d": "Lunettes aviateur de Donnie : pendant la mission « Don Gone », prends-les sur l'étagère de la salle de bain de son mobile-home · t-shirt The Rusty Anchor : après « Day Release », réponds au texto de Cal, fais « Ring the Bell! » au bar et ramène-le chez lui ; le bar vend alors ses vêtements, achète-les avant la mission « Swamped » · collier en or gravé : après « Feng Shui », achète-le avec Jason (475 $) chez The Siren's Chest · tout ça disparaît si tu quittes le chapitre 1 · la casquette de Donnie se récupère plus tard (fiche du camp des Kingfishers)."
     }
    ]
@@ -217,8 +217,7 @@
      "c": [
       "7304",
       "80085"
-     ],
-     "g": "maj"
+     ]
     },
     {
      "id": "codes-6",
@@ -228,8 +227,7 @@
      "c": [
       "8554013"
      ],
-     "p": "oceanbeach,starfish",
-     "g": "maj"
+     "p": "oceanbeach,starfish"
     },
     {
      "id": "codes-7",
@@ -706,8 +704,40 @@
      "t": "La vengeance au tracteur de Caleb (Tractor Revenge)",
      "w": "Route entre le Starlet Motel et Frogswater (Kelly County), puis la ferme des Howe",
      "p": "portgellhorn",
-     "g": "new,com,Chap. 2",
+     "g": "com,Chap. 2",
      "d": "Dès le chapitre 2, croise Caleb sur son tracteur, épandeur déjà attelé · choisis « You Good? » puis accepte de l'aider · il t'emmène à la ferme des Howe, chez Stacey, son ancienne patronne · prends Manure Spray dans la roue d'armes (L1 / LB, stick droit) et tire avec R1 / RB : ça sort par la droite, gare-toi le long de la cible · arrose les murs, la porte arrière, la piscine, sa voiture, la porte d'entrée, puis Stacey quand elle sort · file dès que quelqu'un crie qu'il va chercher le fusil · arrête-toi dans un coin tranquille : Caleb descend · récompense : la casquette Stanley Engines (pas d'argent)."
+    },
+    {
+     "id": "secrets-x-conteneur-noel",
+     "t": "Le conteneur SCOOP de Noël (Evergreen Mall)",
+     "w": "Derrière l'Evergreen Mall, Waning Sands",
+     "p": "waning",
+     "d": "Il te faut l'outil de découpe des conteneurs SCOOP (Cut-Off Tool, chapitre 3) · fais le tour de l'Evergreen Mall par l'arrière · ouvre le conteneur SCOOP caché : il est rempli de décorations de Noël · ramasse les quelques liasses de billets ; pas d'autre récompense.",
+     "g": "new,com,Chap. 3"
+    },
+    {
+     "id": "secrets-x-vice-noveltease",
+     "t": "L'entrepôt aux poupées robots (Vice Noveltease)",
+     "w": "Decor District, nord de Vice City : NE 17th St, sous la voie rapide surélevée près de MVP Parking, au nord-est du Stockyard Speedshop",
+     "p": "vicecity",
+     "d": "Viens la nuit, de préférence après 22 h, avec Jason seul (avec Lucia, le rideau reste fermé) · l'entrée est à côté d'un distributeur vert et d'un abribus : quand l'intérieur brille en rose, passe accroupi sous le rideau à moitié ouvert · les poupées se réveillent et t'attaquent : si l'une te plaque au sol, martèle Carré/X pour te libérer, sinon tu meurs · défends-toi avec les marteaux et pieds-de-biche par terre ou ton arme · au fond, sur l'établi près de la sortie : la carte à collectionner America's Next Top Hooker: Chastity, et un Zombix dans la trousse de secours murale · sors par la porte du fond : une dernière vague peut te ramener dedans, martèle encore Carré/X jusqu'à te retrouver dehors près de la benne.",
+     "g": "new"
+    },
+    {
+     "id": "secrets-x-rita-voyante",
+     "t": "Rita, la voyante de Grayson",
+     "w": "Grayson (Lummox County) : maison de plain-pied aux lumières violettes, main rouge en néon et enseigne PSYCHIC, en montant la route en pente à droite du Pay 'n' Spray et de la station-service",
+     "p": "grayson",
+     "d": "Viens après 21 h (idéal vers minuit) avec Jason ou Lucia seul, pas en duo · ne fais pas de voyage rapide jusqu'à sa porte (elle peut rester fermée) : prends un RydeMe jusqu'au Pay 'n' Spray et finis à pied · entre, réveille Rita si elle dort, assieds-toi et tends ta paume · la lecture dépend de ton avancée, de ta relation, de ton épargne BuckMe et de ton profil criminel, avec des allusions aux secrets de Leonida (cimetière d'animaux, bateau fantôme, Skunk Ape, NoFlushers) · elle demande 50 $ après coup : tu peux refuser ; aucune récompense · après plusieurs visites, elle t'offre une lecture gratuite, puis tu la retrouves brûlée sur sa chaise et c'est fini : sauvegarde à la main avant d'accepter.",
+     "g": "new"
+    },
+    {
+     "id": "secrets-x-scarlet-sun",
+     "t": "Scarlet Sun, la liseuse d'aura (Return to Scarlet)",
+     "w": "Stand au parasol arc-en-ciel à côté d'un van Youga décoré, rue principale de Grayson (Lummox County)",
+     "p": "grayson",
+     "d": "Mission annexe possible à tout chapitre, avec Jason ou Lucia · accepte une lecture d'aura (elle demande d'abord une offrande en cash) · quelques jours de jeu plus tard, elle t'envoie ses résultats et te propose une 2e séance · reviens seul et assieds-toi (Sit on the chair) : la lecture finit en cri face à la caméra, puis elle s'enfuit · pas de vraie récompense, mais tu peux prendre la trentaine de dollars de son pot à pourboires.",
+     "g": "new"
     }
    ]
   },
@@ -1127,7 +1157,6 @@
      "t": "La Sirius Holdout Sungrazer et le Candy Cane Lure (garage d'Anti Sugar)",
      "w": "Anti Sugar Residence, bord sud-ouest d'Ambrosia : la seule maison restée debout sur un terrain rasé, juste à l'est de deux longs étangs étroits, devant les cheminées de l'usine Allied Crystal",
      "p": "ambrosia",
-     "g": "new",
      "d": "Depuis l'allée, scanne la maison avec WAiNK : elle compte comme Curiosity · va au garage séparé, à côté de la maison · force la porte avant (pas d'alarme), plutôt que la porte arrière · dedans, la Sirius Holdout Sungrazer ('61 lowrider rouge) est déverrouillée : traceur standard, à gérer avant de la garder · enregistre-la chez Moses ou au Pay 'n' Spray (un guide annonce 15 500 $, revente 4 200 $) · sur l'établi sous la fenêtre : le Candy Cane Lure, introuvable en boutique, seul leurre qui attrape le Candy Fish (fiche Astuces) · sur l'étagère en bois près du calendrier : la carte dorée Georgie Macklerath (Gold) du set Vice City Manatees."
     },
     {
@@ -1135,7 +1164,7 @@
      "t": "La Truffade Thrax du porte-voitures de Boone Speedway",
      "w": "Terrain en terre au sud de Boone Speedway, Hamlet, à côté des conteneurs (repère : le conteneur SCOOP) : porte-voitures attelé à un camion",
      "p": "hamlet",
-     "g": "new,com",
+     "g": "com",
      "d": "La voiture du porte-voitures change au hasard : fais une sauvegarde manuelle à côté et recharge jusqu'à tomber sur la Thrax (un joueur y a passé environ 15 minutes) · scanne-la avec WAiNK pour vérifier · place-toi entre les rampes à l'arrière et appuie sur Triangle / Y pour les baisser · monte avec le Key Cloner · quand Unhook apparaît, appuie sur Droite depuis le siège de la Thrax (depuis le camion, tu décroches toute la remorque) et descends en marche arrière · traceur avancé : roule sans t'arrêter · immatriculation 100 000 $, possible seulement après la mission de Randy « ¡Dale Mamba! » · attention : ne la vends pas à Randy, sinon sa mission Mansion Thrax de Dalton Island peut ne jamais se déclencher."
     }
    ]
@@ -1404,8 +1433,9 @@
     {
      "id": "keylento-9",
      "t": "Christmas House et Nagasaki Rudolph Tao",
-     "w": "Sunset Dr / Laguna Dr",
-     "d": "Scanne la maison décorée (curiosité WAiNK) et la voiture garée devant. Plus visible la nuit."
+     "w": "Sunset Dr, côté mer, juste derrière la banque Fleeca de Key Lento",
+     "d": "Maison rayée rouge et blanc sur pilotis, accessible dès le chapitre 1 · viens la nuit (environ 20 h – 4 h) : les lumières, le Père Noël et ses rennes sur le toit et le bonhomme de neige du jardin ne s'allument qu'à ce moment-là · scanne la maison avec WAiNK (curiosité, compte pour le 100 %) ; on ne peut pas y entrer · dans le jardin, près de la niche illuminée (ou dans la cour de devant le jour) : la Festive Poodle ; choisis Study (pas Pet) pour l'ajouter aux animaux, catégorie Other · devant la maison, le bateau Nagasaki Rudolph Tao est sur une remorque : monte dans le véhicule qui la tire, ou accroche-la à un véhicule muni d'une barre de remorquage (à poser dans un atelier de tuning si le modèle le permet), en reculant dessus · une alarme se déclenche à l'attelage ; emmène-le jusqu'à une plage ou une rampe pour le mettre à l'eau · d'après les guides, tu ne peux pas le garder pour de bon · rien de spécial ne s'est passé le 25 décembre : pas de neige ni d'événement en solo, les vidéos enneigées viennent de jeux modifiés.",
+     "g": "maj"
     },
     {
      "id": "keylento-10",
@@ -1837,7 +1867,6 @@
      "t": "La tenue de Lucia des fuites de 2022 (Hamlet Thrift)",
      "w": "Boutique Hamlet Thrift, Hamlet, en jouant Lucia",
      "p": "hamlet",
-     "g": "new",
      "d": "Entre avec Lucia et va sur la droite du magasin · dans Jeans : Slim Fit Jeans, coloris Dusty Blue Camo (19 $), le pantalon camouflage bleu accroché près du plafond · dans Crop Tops, juste à droite : Long Sleeve Crop Top, coloris Hot Pink (18 $), pas le Worn Cinched Crop Top · tu reconstitues la tenue de Lucia des vidéos ayant fuité en 2022 · des sosies de Jason et Lucia version fuite traînent devant la boutique : méfie-toi, ils peuvent te braquer ta voiture."
     },
     {
@@ -1845,7 +1874,6 @@
      "t": "Le message caché de « Rhythm of the Night » (CircoLoco Records Radio)",
      "w": "Radio CircoLoco Records Radio, morceau « Rhythm of the Night » de Michael Bibi",
      "p": "-",
-     "g": "new",
      "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe."
     }
    ]
@@ -2082,7 +2110,7 @@
      "t": "Pêcher le Candy Fish, le seul poisson mutant coloré",
      "w": "Lake Leonida, au large de la zone d'herbes, avec un bateau pris près du tiki bar Anakala Sam's (nord-est d'Ambrosia)",
      "p": "lakeleonida",
-     "g": "new,com",
+     "g": "com",
      "d": "Récupère d'abord le Candy Cane Lure dans le garage d'Anti Sugar (fiche Voitures) : il s'ajoute tout seul aux leurres de la canne · mets la canne à pêche du coffre de ta voiture dans ton équipement avant de monter en bateau · prends le bateau amarré près d'Anakala Sam's (verrouillé, sans alarme ni traceur) · dépasse les herbes jusqu'en eau libre et équipe le Candy Cane Lure : le Candy Fish ignore les autres leurres et appâts · quand il tire, pousse la canne dans le sens opposé sans mouliner · quand il arrête, mouline · recommence jusqu'à le sortir."
     },
     {
@@ -2090,7 +2118,6 @@
      "t": "Jeter l'ancre (et les autres commandes du bateau)",
      "w": "Aux commandes d'un bateau",
      "p": "-",
-     "g": "new",
      "d": "Maintiens Gauche sur la croix · fais défiler avec le stick droit jusqu'aux commandes du véhicule · sur un bateau : jeter l'ancre, couper le moteur, allumer les néons sous la coque · utile car tu ne peux ni posséder un bateau ni le marquer sur la carte : ancré, il t'attend pendant que tu plonges ou explores."
     },
     {
@@ -2098,7 +2125,7 @@
      "t": "Le Baby Bonnet Cat, chat à bonnet de bébé (Little Cuba)",
      "w": "Chambre 14 du motel El Lado Soleado, Little Cuba, Vice City",
      "p": "vicecity",
-     "g": "new,com",
+     "g": "com",
      "d": "Va à la chambre 14 d'El Lado Soleado · la porte est fermée : ouvre-la au Snap Gun ou avec Break Open · le chat coiffé d'un bonnet de bébé est à l'intérieur : caresse-le et prends-le en photo · c'est l'un des 5 animaux uniques ; le guide ne dit pas s'il donne un bonus de Focus comme Gertrude, le chat patriote et le chihuahua rodéo."
     }
    ]
@@ -2371,8 +2398,8 @@
      "id": "ultimate-3",
      "t": "One-Eyed Willie's Auto Shop",
      "w": "SR-27, North Leonard County",
-     "d": "Peintures et carrosserie exclusives.",
-     "g": "ue"
+     "d": "Peintures et carrosserie exclusives · Cosmetics > Willie's Creations > Mystery Paint Job (995 $) : chaque modèle a sa propre peinture surprise, découverte seulement après avoir payé · amène une Benefactor Dubsta (par exemple celle de Freddie, fiche Planques) : tu obtiens une livrée de Noël rouge et verte, Père Noël sur le capot et rétroviseurs en ampoules · si une autre peinture sort, réessaie.",
+     "g": "maj,ue"
     },
     {
      "id": "ultimate-4",
@@ -2476,6 +2503,46 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.vice.com/en/article/gta-6-christmas-easter-eggs-locations/",
+   "l": "Vice — secrets de Noël (conteneur de l'Evergreen Mall, Dubsta)"
+  },
+  {
+   "u": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
+   "l": "GamesRadar+ — easter eggs de Noël"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-christmas-house-location-rudolph-boat-poodle/",
+   "l": "Game Rant — Christmas House, bateau et caniche"
+  },
+  {
+   "u": "https://theloadout.com/gta-6-hides-5-christmas-secrets-where-to-find-them-all",
+   "l": "The Loadout — 5 secrets de Noël"
+  },
+  {
+   "u": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-sex-robot-workshop-survive-the-ambush",
+   "l": "Gfinity — entrepôt Vice Noveltease"
+  },
+  {
+   "u": "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/",
+   "l": "Dexerto — entrepôt aux poupées robots"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-how-to-find-rita-the-fortune-teller/",
+   "l": "KeenGamer — Rita la voyante"
+  },
+  {
+   "u": "https://thetab.com/2026/12/09/gta-6-has-a-fortune-teller-who-can-reveal-your-biggest-secrets-so-heres-where-to-find-her",
+   "l": "The Tab — la voyante de Grayson"
+  },
+  {
+   "u": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+   "l": "PowerPyx — Scarlet Sun"
+  },
+  {
+   "u": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/scarlet-sun/",
+   "l": "Dexerto — Scarlet Sun"
+  },
   {
    "u": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-a-free-mercury-comet-from-a-hidden-ambrosia-garage-aS35x5Q86nl0",
    "l": "AltChar : Sungrazer du garage d'Ambrosia"
