@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 15,
- "date": "2026-12-27",
- "label": "27 déc.",
+ "version": 16,
+ "date": "2026-12-28",
+ "label": "28 déc.",
  "news": {
-  "title": "Nouveautés du 27 décembre",
-  "text": "trois hausses de stats permanentes (l'Experimental Drug de la Mill Station Radar Base, la fraise mutante de Kyle McKittrick et le concours de tir aux iguanes), la fontaine de Jouvence de Capri, la danse ratable de Vicki au Delights Cabaret, le coffre du labo Farm Fix et les repaires à chats de Capri et Little Cuba."
+  "title": "Nouveautés du 28 décembre",
+  "text": "les vieux sosies de Jason et Lucia qui attaquent à l'Eager Beaver de Port Gellhorn, le drapeau à planter au sommet du Mount Kalaga pour déclencher un feu d'artifice, et Ray, le triton influenceur des Shoeless Keys qui donne un bonus de Focus permanent."
  },
  "sections": [
   {
@@ -153,7 +153,7 @@
      "w": "Delights Cabaret, Port Gellhorn (icône D violette sur la carte) : grande scène au fond du club",
      "p": "portgellhorn",
      "d": "Ça se joue juste après la mission Girls' Trip du chapitre 2, avec Lucia (le changement de perso n'est pas encore débloqué) · fais une sauvegarde à la main en sortant de la mission · ne dors pas, ne fais pas avancer l'heure et ne lance pas d'autre mission principale : reviens le même jour de jeu · vise entre 15 h et 18 h ; le show commence vers 17 h 30 · assieds-toi près de la grande scène et attends que le DJ annonce Vicki (si une autre danseuse passe, patiente) · un pourboire de 5 $ la fait venir plus près, avec des répliques de Lucia · aucune récompense, juste une scène unique ; pas de danse privée · après la mission Afternoon Delight, Vicki quitte le club pour de bon : il faut alors recharger une sauvegarde du chapitre 2.",
-     "g": "new,rat,Chap. 2"
+     "g": "rat,Chap. 2"
     }
    ]
   },
@@ -294,7 +294,7 @@
      "c": [
       "2121"
      ],
-     "g": "new,com"
+     "g": "com"
     }
    ]
   },
@@ -764,7 +764,7 @@
      "w": "Mill Station Radar Base, dans les marais de Grassrivers, juste au nord de Watson Bay",
      "p": "grassrivers",
      "d": "Faisable dès le chapitre 1 · viens équipé (gilet, soins, arme silencieuse si possible) : les gardes en tenue militaire portent des gilets · arrive par le nord : grimpe sur la benne près du poste de contrôle abîmé, passe sur son toit, puis prends l'échelle derrière le buggy noir jusqu'au toit du bâtiment principal · descends par la trappe ouverte dans la réserve : le fusil à pompe à lunette Hostile Super400 est dans une mallette sur une étagère · passe la double porte vers le bureau : neutralise le garde, force le petit coffre (pas de code) et ramasse le cash · évite les portes côté est : elles donnent sur le labo et te font repérer · par l'autre porte du bureau, la salle de soins dans un coin : la seringue Experimental Drug est près du fauteuil · injecte-la (Triangle/Y) : santé max augmentée pour de bon, seulement pour le perso qui l'utilise · elle n'est pas comptée comme objet de valeur, le jeu ne te la rappelle pas : ne repars pas sans · les sachets de pilules du labo (environ 1 050 $ pièce) se revendent à Tyrone · file par une clôture avant l'arrivée de la police.",
-     "g": "new"
+     "g": ""
     },
     {
      "id": "secrets-x-fraise-kyle",
@@ -772,7 +772,7 @@
      "w": "Affiche Pilot Wanted devant la réception du Starlet Motel (Port Gellhorn), puis la ferme McKittrick et sa piste d'atterrissage (repère KM)",
      "p": "portgellhorn",
      "d": "Dès le chapitre 2, inspecte l'affiche Pilot Wanted : le repère KM apparaît · Check Out McKittrick Farm : pilote son avion d'épandage, choisis l'outil de pulvérisation dans la roue des armes et maintiens R1/RB au-dessus de Kyle, trois passages, puis atterris sur la piste et parle-lui · Collect Chemicals for Kyle : va chercher le van blanc de produits chez les bikers ; ils demandent 5 000 $, tu peux descendre à 3 000 $ (Negotiate, puis Pay Later et Give Collateral en laissant l'avion de Kyle en gage), ou voler le van et semer les 2 étoiles · gare le van dans la grange et parle à Kyle : il te paie via BuckMe et t'offre une énorme fraise mutante · choisis Eat : endurance max augmentée pour de bon (les autres fraises de la ferme ne donnent qu'un boost passager) · bien plus tard (parfois au chapitre 3), un texto bizarre lance Buddy? : soit tu laisses Kyle massacrer la police sans parler au chef (aucune récompense ; son câlin te coûte un peu de santé), soit tu aides la police et l'agent de Mutandis et tu tues Kyle avant qu'il ne tue les policiers (5 000 $) · ne touche pas à son corps : tu meurs écrasé · les deux fins comptent pour le trophée Strangers & Freaks.",
-     "g": "new,Chap. 2"
+     "g": "Chap. 2"
     },
     {
      "id": "secrets-x-chats",
@@ -780,7 +780,23 @@
      "w": "Capri (garage d'une maison bleu foncé) et Little Cuba, Vice City (immeuble au nord-est de chez Yasmani, appartement 14)",
      "p": "capri,vicecity",
      "d": "Capri : ignore les voitures et la maison, ouvre la porte du garage de la maison bleu foncé et referme-la derrière toi, sinon des chats s'échappent · Little Cuba : monte jusqu'à l'appartement 14, entre par effraction ou avec le Snap Gun et ferme la porte · étudie chaque chat (Study) pour tes animaux, puis félicite-le ou gronde-le · dans l'appartement, pièce de droite : le livre Passion B.C. (compte pour les 30 livres et magazines du 100 %).",
+     "g": "com"
+    },
+    {
+     "id": "secrets-x-vieux-sosies",
+     "t": "Les vieux sosies de Jason et Lucia (« That's my face! »)",
+     "w": "Station-service Eager Beaver Gas, sur la route principale qui traverse Port Gellhorn (Kelly County)",
+     "p": "portgellhorn",
+     "d": "Rencontre aléatoire, sans icône ni chapitre précis · monte dans n'importe quelle voiture près de la station et reste immobile ; passer devant en roulant la déclenche parfois aussi · avec Jason : un vieil homme torse nu aux cheveux gris fonce sur toi en criant « That's my face! » et te sort de la voiture · avec Lucia : une femme âgée aux cheveux gris-blond tente de te poignarder par la vitre · impossible de discuter : défends-toi · récompense : le sosie lâche une adrénaline (adrenaline shot) à ramasser par terre · si personne ne vient, repars et reviens plus tard, il faut souvent plusieurs essais · les fans y voient un lien avec les clones de The Final Flush (fiche plus haut), mais Rockstar n'a rien confirmé.",
      "g": "new,com"
+    },
+    {
+     "id": "secrets-x-feux-artifice-kalaga",
+     "t": "Le drapeau et les feux d'artifice du Mount Kalaga",
+     "w": "Sentiers du Mount Kalaga (Kalaga National Park, au nord de Lummox County), juste à l'est du sommet ; le drapeau se plante au sommet, près du nid d'aigle",
+     "p": "kalaga",
+     "d": "Monte vers le sommet par le Mount Kalaga Cycling Trail et cherche un joggeur qui court avec un grand drapeau américain · il n'est pas toujours là : ça peut prendre de quelques minutes à plus d'une heure de jeu · frappe-le juste assez pour qu'il tombe et lâche le drapeau, puis ramasse-le · grimpe jusqu'au sommet sans le lâcher · sur les plus hauts rochers, près de l'aigle et de son nid, choisis Place (Triangle/Y) · un feu d'artifice éclate une dizaine de secondes, plus joli le soir · aucune récompense, juste la scène.",
+     "g": "new"
     }
    ]
   },
@@ -2177,7 +2193,7 @@
      "w": "Petit parc au sud de Capri, à environ 70 m au nord-ouest de l'armurerie Woodhatch, en face de l'hôpital à l'enseigne rouge Emergency",
      "p": "capri",
      "d": "Accessible dès le chapitre 1, une fois que tu as une voiture, avec Jason ou Lucia · dans le parc, repère le kiosque au toit sombre : la fontaine est un pied gris avec un bec ; la plaque au dos dit « Fuente de la Eterna Juventud » (Inspect) · place-toi côté bec et choisis Drink (Triangle/Y) : l'écran se trouble, puis santé, endurance et Focus sont boostées · l'effet est temporaire, ce n'est pas une hausse permanente : reviens quelques jours de jeu plus tard pour recommencer · attention aux flics corrompus de Capri : une arrestation là-bas peut finir en enlèvement au lieu de la prison.",
-     "g": "new"
+     "g": ""
     },
     {
      "id": "astuces-x-tir-iguanes",
@@ -2185,7 +2201,15 @@
      "w": "Bois à l'est de Port Gellhorn (Kelly County), près du chantier routier ; rencontre aléatoire sans icône",
      "p": "portgellhorn",
      "d": "Possible dès le chapitre 2, de jour · dans la zone, active le Focus et suis les voix et les coups de feu : trois hommes de la Leonida Ecological Society, avec des citrouilles et une cage grillagée · parle-leur et accepte l'entraînement : prends le Duke 556 rouge posé dans le bidon à côté et tire sur les citrouilles · accepte ensuite le pari (en général 100 $, parfois plus) · à l'ouverture de la cage, active le Focus tout de suite et tire vite sur les iguanes qui s'éparpillent, sans chercher le tir parfait, pendant environ 40 à 45 secondes · si tu as le meilleur score, va voir le chef pour encaisser (souvent le double de la mise) · gain : Focus max augmenté pour de bon pour le perso qui gagne (l'autre doit gagner aussi pour l'avoir), et tu gardes le Duke 556 · si la clairière est vide, reviens le lendemain ; sauvegarde avant, et ne tire pas sur les écologistes ensuite (mauvais pour ton profil criminel).",
-     "g": "new,Chap. 2"
+     "g": "Chap. 2"
+    },
+    {
+     "id": "astuces-x-triton-ray",
+     "t": "Ray, le triton influenceur des Shoeless Keys (Focus max permanent)",
+     "w": "Petit îlot isolé de Gambit Bay, dans les Shoeless Keys, au nord-ouest de Key Lento : tente rose, caméra sur trépied et bateau amarré",
+     "p": "shoeless",
+     "d": "Viens en bateau ou en jet-ski, plutôt de jour · choisis d'abord le perso qui doit avoir le bonus et sauvegarde dans le coin · active le Focus sur l'homme en queue de sirène turquoise et parle-lui (gentil ou moqueur, peu importe) · ne renverse pas le trépied et ne passe pas devant la caméra, sinon il se bat · quand il demande de l'eau pour ne pas sécher, accepte et utilise le vaporisateur posé à côté de lui · gain : Focus max augmenté pour de bon (environ +3 %), seulement pour ce perso ; refuser ne coûte rien · si tu restes, il finit par sortir de son rôle et te demande de dire à sa femme qu'il est au bowling.",
+     "g": "new"
     }
    ]
   },
@@ -2562,6 +2586,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-older-jason-lucia-easter-egg-location/",
+   "l": "games.gg — vieux sosies de Jason et Lucia"
+  },
+  {
+   "u": "https://powerupgaming.co.uk/2026/12/26/gta-6-players-attacked-old-clones-jason-lucia/",
+   "l": "Power Up Gaming — vieux clones de Jason et Lucia"
+  },
+  {
+   "u": "https://www.dexerto.com/wikis/gta-6/easter-eggs/older-jason-and-lucia-easter-egg/",
+   "l": "Dexerto — vieux Jason et Lucia de Port Gellhorn"
+  },
+  {
+   "u": "https://www.techtimes.co.uk/gta-6-elderly-jason-lucia-lookalike-encounters-1811493",
+   "l": "Tech Times — sosies âgés à l'Eager Beaver"
+  },
+  {
+   "u": "https://gtaplaybook.com/gta6/answers/fireworks/",
+   "l": "GTA Playbook — feux d'artifice"
+  },
+  {
+   "u": "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-gta6-secret-fireworks-easter-egg-mount-kalaga/",
+   "l": "Into Indie Games — feux d'artifice du Mount Kalaga"
+  },
+  {
+   "u": "https://gamerpillar.com/gta-6-how-to-get-secret-fireworks-easter-egg/",
+   "l": "Gamerpillar — drapeau et feux d'artifice"
+  },
+  {
+   "u": "https://www.gfinityesports.com/article/gta-6-how-to-find-the-merman-get-a-permanent-focus-stat-boost",
+   "l": "Gfinity — le triton et son bonus de Focus"
+  },
+  {
+   "u": "https://www.magicgameworld.com/gta-6-permanent-focus-upgrades-you-can-miss-on-the-way-to-vice-city/",
+   "l": "Magic Game World — bonus de Focus ratables"
+  },
   {
    "u": "https://www.vice.com/en/article/gta-6-vicki-dance-location-how-to-unlock/",
    "l": "Vice — danse de Vicki au Delights Cabaret"
