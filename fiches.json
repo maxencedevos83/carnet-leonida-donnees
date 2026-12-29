@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 16,
- "date": "2026-12-28",
- "label": "28 déc.",
+ "version": 17,
+ "date": "2026-12-29",
+ "label": "29 déc.",
  "news": {
-  "title": "Nouveautés du 28 décembre",
-  "text": "les vieux sosies de Jason et Lucia qui attaquent à l'Eager Beaver de Port Gellhorn, le drapeau à planter au sommet du Mount Kalaga pour déclencher un feu d'artifice, et Ray, le triton influenceur des Shoeless Keys qui donne un bonus de Focus permanent."
+  "title": "Nouveautés du 29 décembre",
+  "text": "la Splattered Vitello et le masque gratuit Half Respirator de la maison peinte de Capri, la Blista LIV AS1 au coffre plein de clins d'œil à Olivia Rodrigo, le butin caché dans les chasses d'eau des toilettes et le centre d'appels des arnaqueurs de Waning Sands."
  },
  "sections": [
   {
@@ -788,15 +788,14 @@
      "w": "Station-service Eager Beaver Gas, sur la route principale qui traverse Port Gellhorn (Kelly County)",
      "p": "portgellhorn",
      "d": "Rencontre aléatoire, sans icône ni chapitre précis · monte dans n'importe quelle voiture près de la station et reste immobile ; passer devant en roulant la déclenche parfois aussi · avec Jason : un vieil homme torse nu aux cheveux gris fonce sur toi en criant « That's my face! » et te sort de la voiture · avec Lucia : une femme âgée aux cheveux gris-blond tente de te poignarder par la vitre · impossible de discuter : défends-toi · récompense : le sosie lâche une adrénaline (adrenaline shot) à ramasser par terre · si personne ne vient, repars et reviens plus tard, il faut souvent plusieurs essais · les fans y voient un lien avec les clones de The Final Flush (fiche plus haut), mais Rockstar n'a rien confirmé.",
-     "g": "new,com"
+     "g": "com"
     },
     {
      "id": "secrets-x-feux-artifice-kalaga",
      "t": "Le drapeau et les feux d'artifice du Mount Kalaga",
      "w": "Sentiers du Mount Kalaga (Kalaga National Park, au nord de Lummox County), juste à l'est du sommet ; le drapeau se plante au sommet, près du nid d'aigle",
      "p": "kalaga",
-     "d": "Monte vers le sommet par le Mount Kalaga Cycling Trail et cherche un joggeur qui court avec un grand drapeau américain · il n'est pas toujours là : ça peut prendre de quelques minutes à plus d'une heure de jeu · frappe-le juste assez pour qu'il tombe et lâche le drapeau, puis ramasse-le · grimpe jusqu'au sommet sans le lâcher · sur les plus hauts rochers, près de l'aigle et de son nid, choisis Place (Triangle/Y) · un feu d'artifice éclate une dizaine de secondes, plus joli le soir · aucune récompense, juste la scène.",
-     "g": "new"
+     "d": "Monte vers le sommet par le Mount Kalaga Cycling Trail et cherche un joggeur qui court avec un grand drapeau américain · il n'est pas toujours là : ça peut prendre de quelques minutes à plus d'une heure de jeu · frappe-le juste assez pour qu'il tombe et lâche le drapeau, puis ramasse-le · grimpe jusqu'au sommet sans le lâcher · sur les plus hauts rochers, près de l'aigle et de son nid, choisis Place (Triangle/Y) · un feu d'artifice éclate une dizaine de secondes, plus joli le soir · aucune récompense, juste la scène."
     }
    ]
   },
@@ -1225,6 +1224,14 @@
      "p": "hamlet",
      "g": "com",
      "d": "La voiture du porte-voitures change au hasard : fais une sauvegarde manuelle à côté et recharge jusqu'à tomber sur la Thrax (un joueur y a passé environ 15 minutes) · scanne-la avec WAiNK pour vérifier · place-toi entre les rampes à l'arrière et appuie sur Triangle / Y pour les baisser · monte avec le Key Cloner · quand Unhook apparaît, appuie sur Droite depuis le siège de la Thrax (depuis le camion, tu décroches toute la remorque) et descends en marche arrière · traceur avancé : roule sans t'arrêter · immatriculation 100 000 $, possible seulement après la mission de Randy « ¡Dale Mamba! » · attention : ne la vends pas à Randy, sinon sa mission Mansion Thrax de Dalton Island peut ne jamais se déclencher."
+    },
+    {
+     "id": "voitures-x-vitello-peinte-capri",
+     "t": "La Splattered Vitello et le masque Half Respirator (maison peinte de Capri)",
+     "w": "Vela Rota Drive, pointe nord-ouest de Capri, côte nord face à Court Sound : la maison à deux étages couverte d'éclaboussures de peinture",
+     "p": "capri",
+     "g": "new",
+     "d": "Aucun repère sur la carte : cherche la maison bariolée de peinture · la Pegassi Splattered Vitello, supercar éclaboussée de peinture, est garée dans l'allée · il faut le Key Cloner (chapitre 3) et elle a un traceur avancé, donc alarme assurée (immatriculation 43 750 $, revente 17 150 $) · passe à côté de la voiture et prends le passage étroit entre le mur et la haie (poubelle verte, palette sur l'herbe) · derrière, près de la piscine aux sculptures rouges et du tournesol en métal, le masque Half Respirator (Black Paint Stained) est posé sur l'établi en bois sous le patio couvert, contre le mur violet : il est gratuit · tu le retrouves dans Accessories > Masks > Respirators ; deux guides le disent réservé à Lucia, un autre dit que Jason peut aussi le porter · sur place aussi : un flamant à cocaïne près de la porte latérale, et une carte à collectionner (Amie) signalée sur le lit d'extérieur du balcon arrière, accessible par le toit en grimpant sur la poubelle verte · bonus tout près : le Surgical Mask, gratuit et portable par les deux, est sur l'établi rouge à côté d'une clé à molette dans l'atelier Vulcar Marine du port nord de Capri, près de l'enseigne Land Ho ; file vite, les ouvriers peuvent devenir hostiles et la police arriver."
     }
    ]
   },
@@ -1934,6 +1941,22 @@
      "w": "Radio CircoLoco Records Radio, morceau « Rhythm of the Night » de Michael Bibi",
      "p": "-",
      "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe."
+    },
+    {
+     "id": "eggs-x-blista-liv-as1",
+     "t": "La Blista LIV AS1 (clin d'œil à Olivia Rodrigo)",
+     "w": "Camp de cabanes au toit rouge sur la rive est de la rivière, au nord-est de Leonida State Prison (South Kelly County), sous l'auvent près du long hangar",
+     "p": "gellhorn",
+     "g": "new,com",
+     "d": "Sur la carte, pars de Leonida State Prison et regarde au nord-est : un groupe de cabanes au toit rouge, à l'ouest et au sud d'un petit étang · ne prends pas la route juste au nord de l'étang : suis la piste qui traverse les cabanes vers la rivière · au bout ouest du camp, la piste se sépare en deux : prends la branche du haut, vers le long hangar · la Dinka Blista est garée juste en dessous, côté rivière, avec la plaque LIV AS1 et deux papillons · force le coffre : guitare électrique blanche, casque violet, un CD et un pistolet à ramasser · tu peux ensuite repartir avec la voiture · le lien avec Olivia Rodrigo vient des fans (sa chanson « good 4 u » passe sur Flash FM) : Rockstar n'a rien confirmé, et les guides ne décrivent pas tous l'endroit pareil."
+    },
+    {
+     "id": "eggs-x-centre-appels-arnaque",
+     "t": "Le centre d'appels des arnaqueurs",
+     "w": "Près de Catalan Blvd, Waning Sands",
+     "p": "waning",
+     "g": "new,com",
+     "d": "Un bâtiment discret cache un faux centre d'appels · entre avec Jason ou Lucia : des box alignés, des téléphones partout · au mur, un tableau « Top Targets » couvert de photos des victimes visées · un clin d'œil aux arnaques par téléphone · rien à gagner, juste la visite."
     }
    ]
   },
@@ -2208,8 +2231,15 @@
      "t": "Ray, le triton influenceur des Shoeless Keys (Focus max permanent)",
      "w": "Petit îlot isolé de Gambit Bay, dans les Shoeless Keys, au nord-ouest de Key Lento : tente rose, caméra sur trépied et bateau amarré",
      "p": "shoeless",
-     "d": "Viens en bateau ou en jet-ski, plutôt de jour · choisis d'abord le perso qui doit avoir le bonus et sauvegarde dans le coin · active le Focus sur l'homme en queue de sirène turquoise et parle-lui (gentil ou moqueur, peu importe) · ne renverse pas le trépied et ne passe pas devant la caméra, sinon il se bat · quand il demande de l'eau pour ne pas sécher, accepte et utilise le vaporisateur posé à côté de lui · gain : Focus max augmenté pour de bon (environ +3 %), seulement pour ce perso ; refuser ne coûte rien · si tu restes, il finit par sortir de son rôle et te demande de dire à sa femme qu'il est au bowling.",
-     "g": "new"
+     "d": "Viens en bateau ou en jet-ski, plutôt de jour · choisis d'abord le perso qui doit avoir le bonus et sauvegarde dans le coin · active le Focus sur l'homme en queue de sirène turquoise et parle-lui (gentil ou moqueur, peu importe) · ne renverse pas le trépied et ne passe pas devant la caméra, sinon il se bat · quand il demande de l'eau pour ne pas sécher, accepte et utilise le vaporisateur posé à côté de lui · gain : Focus max augmenté pour de bon (environ +3 %), seulement pour ce perso ; refuser ne coûte rien · si tu restes, il finit par sortir de son rôle et te demande de dire à sa femme qu'il est au bowling."
+    },
+    {
+     "id": "astuces-x-chasses-eau",
+     "t": "Fouiller les chasses d'eau des toilettes (butin caché)",
+     "w": "Toilettes des boutiques que tu braques, et d'autres toilettes de Leonida",
+     "p": "-",
+     "g": "new",
+     "d": "Pendant un braquage, jette un œil aux toilettes en mode Focus : certaines chasses d'eau cachent du butin · approche-toi et choisis Open pour soulever le couvercle du réservoir · dedans : des bijoux ou de la drogue, à revendre comme le reste du butin · tu peux aussi faire sauter le couvercle d'un tir, mais le bruit alerte tout le monde · toutes les chasses d'eau ne cachent rien : vérifie à chaque passage, ça peut expliquer un butin plus maigre que prévu."
     }
    ]
   },
@@ -2586,6 +2616,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
+   "l": "PlayStation LifeStyle — supercar et masque gratuit de Capri"
+  },
+  {
+   "u": "https://leonidahub.org/en/news/gta-6-gas-mask-the-free-half-respirator-in-capri-the-paint-covered-vitello-and-the-card-at-the-same-house",
+   "l": "Leonida Hub — Half Respirator et Splattered Vitello de Capri"
+  },
+  {
+   "u": "https://www.gtalab.gg/en/guides/half-respirator-surgical-mask-capri",
+   "l": "GTALAB — Half Respirator et Surgical Mask de Capri"
+  },
+  {
+   "u": "https://geekradar.co/article/gta-vi-liv-as1-blista-olivia-rodrigo",
+   "l": "GeekRadar — Blista LIV AS1"
+  },
+  {
+   "u": "https://www.radiorock.com.br/en/news/gta-6-hidden-car-olivia-rodrigo-easter-egg",
+   "l": "89 A Rádio Rock — voiture clin d'œil à Olivia Rodrigo"
+  },
+  {
+   "u": "https://www.ibtimes.co.uk/gta-6-hidden-loot-toilet-cisterns-1841311",
+   "l": "IBTimes — butin dans les chasses d'eau"
+  },
+  {
+   "u": "https://www.gamepro.de/artikel/warum-ihr-in-gta-6-die-toiletten-nicht-uebersehen-solltet,3464577.html",
+   "l": "GamePro — bijoux dans les toilettes"
+  },
+  {
+   "u": "https://playstationlifestyle.net/2026/12/28/gta-6-vice-city-call-center-easter-egg",
+   "l": "PlayStation LifeStyle — centre d'appels d'arnaqueurs"
+  },
+  {
+   "u": "https://libertycity.net/map/gta6/5808-scam-call-center.html",
+   "l": "LibertyCity.net — Scam Call Center (carte)"
+  },
   {
    "u": "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-older-jason-lucia-easter-egg-location/",
    "l": "games.gg — vieux sosies de Jason et Lucia"
