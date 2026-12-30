@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 17,
- "date": "2026-12-29",
- "label": "29 déc.",
+ "version": 18,
+ "date": "2026-12-30",
+ "label": "30 déc.",
  "news": {
-  "title": "Nouveautés du 29 décembre",
-  "text": "la Splattered Vitello et le masque gratuit Half Respirator de la maison peinte de Capri, la Blista LIV AS1 au coffre plein de clins d'œil à Olivia Rodrigo, le butin caché dans les chasses d'eau des toilettes et le centre d'appels des arnaqueurs de Waning Sands."
+  "title": "Nouveautés du 30 décembre",
+  "text": "les ruines englouties de l'« Atlantide » de Leonida Bay, la Spiderweb Coquette cachée de la maison de la fête de Key Lento, les codes des coffres des repaires de gangs et de la balade libre, le masque Senator des braqueurs de Rococo Rich et le glitch d'argent sur le toit de Yasmani."
  },
  "sections": [
   {
@@ -295,6 +295,47 @@
       "2121"
      ],
      "g": "com"
+    },
+    {
+     "id": "codes-x-coffres-repaires",
+     "t": "Codes des coffres des repaires de gangs (Illegal Operations)",
+     "w": "Repaires de gangs de Port Gellhorn, Grassrivers, Hamlet, Leonard County, La Perle, Little Cuba, Balsero, Watson Bay, Bobcat Key et Waxman Island",
+     "p": "portgellhorn,pelican,hamlet,vicecity,balsero,watson",
+     "g": "new",
+     "c": [
+      "6823 Brooks Boatworks",
+      "0300 Kingpin Bowling",
+      "6969 La Cascara Motel",
+      "6769 Sunrise RV Park",
+      "7777 Nova Auto Junkyard",
+      "1982 The Thirsty Wolf",
+      "4444 Janjak's Garage",
+      "4124 Illegal Sneaker Trade",
+      "1965 Casa Guardia",
+      "1122 Saber Shipping Facility",
+      "8046 Saber Shipping Yard",
+      "1886 Palmer Fishing Warehouse",
+      "5800 Chatfield Storage",
+      "9256 Leonida Carrier Warehouse",
+      "789987 puis 031462 Black Eagle Warehouse"
+     ],
+     "d": "Chaque code est aussi écrit dans le repaire : s'il ne marche pas sur ta partie, cherche l'indice en mode Focus ou fais sauter le coffre (sticky bomb) · Kolt & Associates, Port Gellhorn : Brooks Boatworks 6823, coffre du bureau à gauche du bâtiment ; les trois codes Kolt sont notés dans le bureau de l'étage (escalier extérieur côté est) ; Kingpin Bowling 0300, bureau nord-est ; La Cascara Motel 6969, chambre grillagée du lieutenant au dernier étage · Kingfishers : Sunrise RV Park, Pelican Valley 6769, entrepôt du quai (bloc-notes dans la cabane voisine) · M7 : Nova Auto Junkyard, Hamlet 7777, bureau du garage près du bus scolaire jaune · Final Chapter : The Thirsty Wolf, à l'est d'Ambrosia 1982 (indice sur le drapeau du gang près de la sortie arrière) ; Farm Fix Meth Lab 2121 (fiche à part) · San4San, La Perle : Janjak's Garage 4444 (post-it sur le frigo ; cash, Declasse Gin Tulip rose et fusil San4San KZ-59) ; Illegal Sneaker Trade 4124 (appartement de l'étage en face de Drip Drops) · Guardia Brothers : Casa Guardia, Little Cuba 1965 ; Saber Shipping Facility, Balsero 1122 (note « Oficina ») ; Saber Shipping Yard, Little Cuba 8046 · La Polilla Negra : Watson Bay Safehouse 1819 (fiche à part) ; Palmer Fishing Warehouse, Bobcat Key 1886, salon de l'étage (certains ont 1887) · autres : Chatfield Storage & Logistics, Waxman Island 5800 (peut varier) ; Leonida Carrier Warehouse, Balsero 9256 (bureau du fond, par la trappe du toit) ; Black Eagle Warehouse, Balsero : porte du bureau 789987 puis coffre 031462 · Carter Mining Boathouse, au nord de Bonanza : code aléatoire, sur un post-it jaune."
+    },
+    {
+     "id": "codes-x-coffres-balade",
+     "t": "Autres coffres à code de la balade libre",
+     "w": "Cottonmouth Lake, Belville, Emerald Springs, Belpoint Island, Mount Hailes Country Club (Lake Leonida) et Royal Bay Marina (Watson Bay)",
+     "p": "grassrivers,belville,emerald,belpoint,lakeleonida,watson",
+     "g": "new,com",
+     "c": [
+      "44017 mobile-home de Cottonmouth Lake",
+      "62412 laverie de Belville",
+      "23554 Deserted Home",
+      "731997 yacht de Belpoint",
+      "1818 Mount Hailes Country Club",
+      "0135 Royal Bay Marina"
+     ],
+     "d": "Mobile-home de la rive ouest de Cottonmouth Lake, près de chez Jason : coffre 44017, juste avant la chambre ; l'indice est sur le mur de droite de la chambre (017 lisible en zoomant, les deux 4 cachés dans l'image du pont et dans le G de la carte postale) ; 100 à 500 $ et la carte Laki Maivia · laverie abandonnée du nord-ouest de Belville : entre par le toit, coffre 62412, code noté sous la carte à collectionner · Deserted Home, sud-ouest d'Emerald Springs : entre par le toit, coffre 23554 · yacht échoué au sud de Belpoint Island (ouest de Capri) : coffre derrière le tableau, 731997 (un guide donne 4242) · Mount Hailes Country Club, près de Lake Leonida : 1818, dans le petit bâtiment à droite du club-house (indice : les drapeaux de golf) · Royal Bay Marina, Watson Bay : 0135, bureau de l'entrepôt au 2e étage (les 4 derniers chiffres du téléphone de l'enseigne ; peut varier) · ailleurs, la plupart des coffres de braquage ont un code aléatoire : post-it, bloc-notes, ou option « Safe Code? » en menaçant un employé."
     }
    ]
   },
@@ -796,6 +837,22 @@
      "w": "Sentiers du Mount Kalaga (Kalaga National Park, au nord de Lummox County), juste à l'est du sommet ; le drapeau se plante au sommet, près du nid d'aigle",
      "p": "kalaga",
      "d": "Monte vers le sommet par le Mount Kalaga Cycling Trail et cherche un joggeur qui court avec un grand drapeau américain · il n'est pas toujours là : ça peut prendre de quelques minutes à plus d'une heure de jeu · frappe-le juste assez pour qu'il tombe et lâche le drapeau, puis ramasse-le · grimpe jusqu'au sommet sans le lâcher · sur les plus hauts rochers, près de l'aigle et de son nid, choisis Place (Triangle/Y) · un feu d'artifice éclate une dizaine de secondes, plus joli le soir · aucune récompense, juste la scène."
+    },
+    {
+     "id": "secrets-x-ruines-atlantis",
+     "t": "Les ruines englouties de Leonida Bay (l'« Atlantide »)",
+     "w": "Fond marin de Leonida Bay, au large de la côte sud de Mariana County : un peu à l'est du petit îlot au phare isolé (là où la carte affiche Leonida Bay), entre Mile Zero Air Station au sud-ouest et Gambit Bay à l'est",
+     "p": "goose,shoeless",
+     "g": "new",
+     "d": "Il te faut un bateau et l'équipement de plongée (la plongée arrive dès le chapitre 1) · file jusqu'au phare isolé de Leonida Bay, avance un peu vers l'est et plonge · au fond, suis le câble qui court sur le sable : bouteilles de plongée abandonnées et tiges de métal qui dessinent des fondations, signes de fouilles · plus loin, une rangée de grandes dalles de pierre puis un grand anneau de pierre posé à plat · nage dans le passage entre deux murs couverts d'algues : derrière, des piliers debout, un dallage et des marches · tout au bout, une entrée effondrée, déjà creusée par quelqu'un, où personne n'a encore réussi à passer · rien à gagner pour l'instant · indice du jeu : la fiche WAiNK Abismo Key Carcass suggère que l'Atlantide existe peut-être, et beaucoup y voient la ville cachée du message de Rhythm of the Night (fiche Easter eggs), sans confirmation de Rockstar · la nuit, requins possibles."
+    },
+    {
+     "id": "secrets-x-masque-senator",
+     "t": "Le masque Senator des braqueurs de Rococo Rich",
+     "w": "Bijouterie Rococo Rich, Ocean Beach (Vice City)",
+     "p": "oceanbeach",
+     "g": "new,com",
+     "d": "Événement aléatoire : des PNJ braquent parfois la bijouterie quand tu passes ; s'il ne se déclenche pas, reviens plus tard · laisse-les sortir et suis-les jusqu'à leur camionnette de fuite · approche-toi, ouvre l'arrière de la camionnette et prends le masque Senator dans le coffre · gratuit ; un guide le dit portable par Jason et par Lucia."
     }
    ]
   },
@@ -1230,8 +1287,19 @@
      "t": "La Splattered Vitello et le masque Half Respirator (maison peinte de Capri)",
      "w": "Vela Rota Drive, pointe nord-ouest de Capri, côte nord face à Court Sound : la maison à deux étages couverte d'éclaboussures de peinture",
      "p": "capri",
-     "g": "new",
+     "g": "",
      "d": "Aucun repère sur la carte : cherche la maison bariolée de peinture · la Pegassi Splattered Vitello, supercar éclaboussée de peinture, est garée dans l'allée · il faut le Key Cloner (chapitre 3) et elle a un traceur avancé, donc alarme assurée (immatriculation 43 750 $, revente 17 150 $) · passe à côté de la voiture et prends le passage étroit entre le mur et la haie (poubelle verte, palette sur l'herbe) · derrière, près de la piscine aux sculptures rouges et du tournesol en métal, le masque Half Respirator (Black Paint Stained) est posé sur l'établi en bois sous le patio couvert, contre le mur violet : il est gratuit · tu le retrouves dans Accessories > Masks > Respirators ; deux guides le disent réservé à Lucia, un autre dit que Jason peut aussi le porter · sur place aussi : un flamant à cocaïne près de la porte latérale, et une carte à collectionner (Amie) signalée sur le lit d'extérieur du balcon arrière, accessible par le toit en grimpant sur la poubelle verte · bonus tout près : le Surgical Mask, gratuit et portable par les deux, est sur l'établi rouge à côté d'une clé à molette dans l'atelier Vulcar Marine du port nord de Capri, près de l'enseigne Land Ho ; file vite, les ouvriers peuvent devenir hostiles et la police arriver."
+    },
+    {
+     "id": "voitures-x-spiderweb-coquette",
+     "t": "La Spiderweb Coquette de la maison de la fête (Key Lento)",
+     "w": "Maison de la fête, Dolphin Dr, pointe nord-est de Key Lento, au bord de l'eau juste au sud du pont vers Corsair Key (statue verte de lamantin coiffée d'un cône devant)",
+     "p": "keylento",
+     "g": "new",
+     "c": [
+      "092319"
+     ],
+     "d": "Monte l'escalier extérieur à gauche de la maison ; si la porte est verrouillée, ouvre-la au snap gun · à l'entrée, le tableau House Rules interdit d'aller au garage ; la photo de la voiture posée à gauche n'est pas la bonne · va à la cuisine : la photo de la Coquette accrochée à côté du frigo porte la date 09/23/19 · derrière la maison, au rez-de-chaussée, porte métallique avec un clavier : tape 092319 · dans le garage, l'Invetero Spiderweb Coquette rouge, sans alarme, traceur standard (revente 11 200 $, immatriculation 8 750 $) · fais-la immatriculer au Pay 'N' Spray pour la garder, sinon elle peut disparaître si tu meurs ou te fais arrêter ; elle n'a pas de coffre · dans la même maison : carte, montre et magazine (fiches Key Lento)."
     }
    ]
   },
@@ -1416,8 +1484,9 @@
      "id": "argent-x-glitch-echelle",
      "t": "Doubler un sac de butin avec une échelle (glitch)",
      "w": "N'importe quelle échelle ; la plus citée : grande tour derrière Crosstown Cutz et Urban Legendz, nord de Vice City",
-     "d": "Marche encore avec la mise à jour 1.003.001, mais Rockstar peut le corriger à tout moment : fais une sauvegarde manuelle avant · remplis un sac de butin (drogue, bijoux, billets marqués), par exemple à la Southside Trap House de South Vice-Dale · place-toi au pied de l'échelle, tourné vers la gauche · ouvre la roue d'armes (L1 maintenu), onglet objets, choisis le sac et maintiens Rond pour le poser · tourne-toi vers le sac, dos à l'échelle, et ramasse-le (Triangle) · pendant l'animation, tourne-toi tout de suite vers l'échelle : le perso grimpe et la valeur du sac augmente · redescends et recommence en vérifiant la valeur dans l'inventaire · au-delà d'environ 300 000 $ par sac, la valeur peut retomber : arrête-toi là et vends à un receleur (Tyrone, Yasmani…) · pour aller plus loin, range plusieurs sacs pleins dans une camionnette.",
-     "p": "vicecity"
+     "d": "Marche encore avec la mise à jour 1.003.001, mais Rockstar peut le corriger à tout moment : fais une sauvegarde manuelle avant · remplis un sac de butin (drogue, bijoux, billets marqués), par exemple à la Southside Trap House de South Vice-Dale · place-toi au pied de l'échelle, tourné vers la gauche · ouvre la roue d'armes (L1 maintenu), onglet objets, choisis le sac et maintiens Rond pour le poser · tourne-toi vers le sac, dos à l'échelle, et ramasse-le (Triangle) · pendant l'animation, tourne-toi tout de suite vers l'échelle : le perso grimpe et la valeur du sac augmente · redescends et recommence en vérifiant la valeur dans l'inventaire · au-delà d'environ 300 000 $ par sac, la valeur peut retomber : arrête-toi là et vends à un receleur (Tyrone, Yasmani…) · pour aller plus loin, range plusieurs sacs pleins dans une camionnette. · variante plus rentable, toujours valable après la mise à jour du 8 décembre : dès le chapitre 3, fais-le sur le toit de Tropik Haze, la boutique de Yasmani à Little Cuba (monte sur le toit depuis un véhicule haut, van ou pick-up garé contre le mur) · gonfle le sac vers 200 000–300 000 $, pose-le sur le toit, saute en bas les mains vides et vends à Yasmani (Sell Stash) : la première vente paie bien moins que la valeur affichée · remonte, refais le glitch une seule fois, pose le sac, redescends et revends : à partir de là, chaque vente rapporte environ 200 000 $, sans quitter les lieux · meilleur butin à doubler : billets marqués et bijoux de l'opération des PTT Youngin$ au Kamar Devon Community Center, Southside (billets à côté de la compteuse de billets du bureau, bijoux sur la table près de la kitchenette).",
+     "p": "vicecity",
+     "g": "maj"
     },
     {
      "id": "argent-x-glitch-sac-duo",
@@ -1940,14 +2009,15 @@
      "t": "Le message caché de « Rhythm of the Night » (CircoLoco Records Radio)",
      "w": "Radio CircoLoco Records Radio, morceau « Rhythm of the Night » de Michael Bibi",
      "p": "-",
-     "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe."
+     "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe. · piste la plus suivie : les ruines englouties de Leonida Bay, au large de la côte sud de Mariana County (fiche Planques & secrets), mais rien ne prouve le lien · autres pistes testées sans résultat : SOS Island, un phare à lampe rouge au large de Key Lento, une tour de guet près de Moreau, le stand Hollow Earth d'Emerald Springs et la porte à runes de Big Entrance (Dalton Island).",
+     "g": "maj"
     },
     {
      "id": "eggs-x-blista-liv-as1",
      "t": "La Blista LIV AS1 (clin d'œil à Olivia Rodrigo)",
      "w": "Camp de cabanes au toit rouge sur la rive est de la rivière, au nord-est de Leonida State Prison (South Kelly County), sous l'auvent près du long hangar",
      "p": "gellhorn",
-     "g": "new,com",
+     "g": "com",
      "d": "Sur la carte, pars de Leonida State Prison et regarde au nord-est : un groupe de cabanes au toit rouge, à l'ouest et au sud d'un petit étang · ne prends pas la route juste au nord de l'étang : suis la piste qui traverse les cabanes vers la rivière · au bout ouest du camp, la piste se sépare en deux : prends la branche du haut, vers le long hangar · la Dinka Blista est garée juste en dessous, côté rivière, avec la plaque LIV AS1 et deux papillons · force le coffre : guitare électrique blanche, casque violet, un CD et un pistolet à ramasser · tu peux ensuite repartir avec la voiture · le lien avec Olivia Rodrigo vient des fans (sa chanson « good 4 u » passe sur Flash FM) : Rockstar n'a rien confirmé, et les guides ne décrivent pas tous l'endroit pareil."
     },
     {
@@ -1955,7 +2025,7 @@
      "t": "Le centre d'appels des arnaqueurs",
      "w": "Près de Catalan Blvd, Waning Sands",
      "p": "waning",
-     "g": "new,com",
+     "g": "com",
      "d": "Un bâtiment discret cache un faux centre d'appels · entre avec Jason ou Lucia : des box alignés, des téléphones partout · au mur, un tableau « Top Targets » couvert de photos des victimes visées · un clin d'œil aux arnaques par téléphone · rien à gagner, juste la visite."
     }
    ]
@@ -2238,7 +2308,7 @@
      "t": "Fouiller les chasses d'eau des toilettes (butin caché)",
      "w": "Toilettes des boutiques que tu braques, et d'autres toilettes de Leonida",
      "p": "-",
-     "g": "new",
+     "g": "",
      "d": "Pendant un braquage, jette un œil aux toilettes en mode Focus : certaines chasses d'eau cachent du butin · approche-toi et choisis Open pour soulever le couvercle du réservoir · dedans : des bijoux ou de la drogue, à revendre comme le reste du butin · tu peux aussi faire sauter le couvercle d'un tir, mais le bruit alerte tout le monde · toutes les chasses d'eau ne cachent rien : vérifie à chaque passage, ça peut expliquer un butin plus maigre que prévu."
     }
    ]
@@ -2616,6 +2686,62 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
+   "l": "GameSpot — ruines englouties de Leonida Bay"
+  },
+  {
+   "u": "https://www.middleeastgamer.com/gta-6-atlantis-location/",
+   "l": "Middle East Gamer — emplacement de l'Atlantide"
+  },
+  {
+   "u": "https://g6map.com/guides/gta-6-hidden-radio-message/",
+   "l": "G6Map — message radio caché et ruines"
+  },
+  {
+   "u": "https://www.vice.com/en/article/gta-6-money-glitch-yasmani-roof/",
+   "l": "VICE — glitch d'argent sur le toit de Yasmani"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-new-ladder-money-glitch-make-200k-in-20-seconds/",
+   "l": "KeenGamer — glitch de l'échelle chez Yasmani"
+  },
+  {
+   "u": "https://comicbook.com/gaming/feature/gta-6-money-glitch-is-the-fastest-yet-earns-10-million-in-5-minutes-with-yasmani/",
+   "l": "ComicBook — glitch Yasmani"
+  },
+  {
+   "u": "https://gtascoop.com/guides/gta-6-safe-codes/",
+   "l": "GTA Scoop — codes des coffres"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-all-safe-codes-and-locations/",
+   "l": "KeenGamer — tous les codes de coffres"
+  },
+  {
+   "u": "https://www.videogameschronicle.com/guide/gta-6-brooks-boatworks-safe-code-and-location-how-to-find-and-open-the-safe/",
+   "l": "VGC — coffre de Brooks Boatworks"
+  },
+  {
+   "u": "https://beebom.com/gta-6-cottonmouth-lake-trailer-safe-code/",
+   "l": "Beebom — coffre du mobile-home de Cottonmouth Lake"
+  },
+  {
+   "u": "https://gtaintel.com/news/spiderweb-coquette-location-and-garage-code-in-gta-6",
+   "l": "GTA Intel — Spiderweb Coquette"
+  },
+  {
+   "u": "https://www.altchar.com/guides/grand-theft-auto-6-how-to-get-the-hidden-corvette-from-key-lentos-party-house-aAE699K38Jn4",
+   "l": "AltChar — Coquette de la maison de la fête"
+  },
+  {
+   "u": "https://www.ezg.com/blog/gta-6-free-rare-masks-locations",
+   "l": "EZG — masques rares gratuits"
+  },
+  {
+   "u": "https://www.iggm.com/news/gta-6-free-rare-masks-locations",
+   "l": "IGGM — masques gratuits"
+  },
   {
    "u": "https://www.playstationlifestyle.net/2026/12/28/gta-6-hidden-supercar-free-mask-location",
    "l": "PlayStation LifeStyle — supercar et masque gratuit de Capri"
