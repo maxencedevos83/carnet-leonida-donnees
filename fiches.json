@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 18,
- "date": "2026-12-30",
- "label": "30 déc.",
+ "version": 19,
+ "date": "2026-12-31",
+ "label": "31 déc.",
  "news": {
-  "title": "Nouveautés du 30 décembre",
-  "text": "les ruines englouties de l'« Atlantide » de Leonida Bay, la Spiderweb Coquette cachée de la maison de la fête de Key Lento, les codes des coffres des repaires de gangs et de la balade libre, le masque Senator des braqueurs de Rococo Rich et le glitch d'argent sur le toit de Yasmani."
+  "title": "Nouveautés du 31 décembre",
+  "text": "la scène cachée de la mort de Gil Reynolds dans Safe Word, le glitch des deux hot-dogs d'Emerald Springs, le coffre de la Fleeca d'Ocean Beach ouvert à la mitraillette, le faux tunnel peint du Vice Decor District et des vêtements cachés gratuits, plus le clown du Haymarket et la boisson violette complétés."
  },
  "sections": [
   {
@@ -301,7 +301,6 @@
      "t": "Codes des coffres des repaires de gangs (Illegal Operations)",
      "w": "Repaires de gangs de Port Gellhorn, Grassrivers, Hamlet, Leonard County, La Perle, Little Cuba, Balsero, Watson Bay, Bobcat Key et Waxman Island",
      "p": "portgellhorn,pelican,hamlet,vicecity,balsero,watson",
-     "g": "new",
      "c": [
       "6823 Brooks Boatworks",
       "0300 Kingpin Bowling",
@@ -326,7 +325,7 @@
      "t": "Autres coffres à code de la balade libre",
      "w": "Cottonmouth Lake, Belville, Emerald Springs, Belpoint Island, Mount Hailes Country Club (Lake Leonida) et Royal Bay Marina (Watson Bay)",
      "p": "grassrivers,belville,emerald,belpoint,lakeleonida,watson",
-     "g": "new,com",
+     "g": "com",
      "c": [
       "44017 mobile-home de Cottonmouth Lake",
       "62412 laverie de Belville",
@@ -474,8 +473,10 @@
     {
      "id": "secrets-20",
      "t": "L'ascenseur hanté du Haymarket Hotel",
-     "w": "Vice Beach, à l'ouest d'Ocean Beach",
-     "d": "Après minuit (vu vers 4 h, pas à 20 h). Dans le hall, l'ascenseur de gauche est « hors service », avec un ballon rouge à côté. Prends celui de droite, rempli de ballons, et monte : quand la lumière clignote, un clown ensanglanté surgit avec une machette, puis disparaît. Faisable à tout moment du jeu."
+     "w": "Haymarket, Portside Lane, ouest d'Ocean Beach (Vice City) : immeuble au bord de l'eau face à Starfish Island, près de la marina, enseigne Haymarket au-dessus d'une entrée vitrée",
+     "d": "Viens la nuit : le plus souvent entre 22 h et 2 h, parfois vers 3 h 40 ; rien vu à 20 h · bon signe dans le hall : l'ascenseur de gauche est « hors service », barré, avec un ballon rouge devant, et une musique de fête foraine au loin · passe l'accueil, tourne à gauche vers les deux ascenseurs près du banc en bois · ignore celui au ballon rouge, appelle celui de droite, rempli de ballons, et choisis le toit · quand la lumière clignote, un clown ensanglanté surgit avec une machette, puis disparaît : il ne te blesse pas · en sortant, ramasse le ticket rose au sol : c'est une caméra cachée de l'émission « Scared Sh*t » ; sa récompense (un caleçon propre) ne sert à rien · la vraie récompense de la même émission est au Big House Storage (fiche La boisson violette) · faisable avec Jason ou Lucia dès la fin du prologue ; sauvegarde avant, on ne sait pas si la scène se rejoue.",
+     "p": "oceanbeach",
+     "g": "maj"
     },
     {
      "id": "secrets-21",
@@ -647,8 +648,9 @@
     {
      "id": "secrets-48",
      "t": "La boisson violette",
-     "w": "Big House Storage Inc, près de l'hôtel Marbelle (Vice City)",
-     "d": "Prends l'ascenseur jusqu'aux box, ouvre celui avec l'autocollant rouge « Scared Shit » près de la porte et bois le breuvage violet : un événement unique se déclenche."
+     "w": "Big House Storage Inc, sud de Crosstown, près de l'hôtel Marbelle (Vice City)",
+     "d": "À partir du chapitre 3, et viens seul · prends l'ascenseur de l'accueil jusqu'aux box · un seul box fermé est ouvrable : celui avec l'autocollant rouge « Scared Shit » à côté du clavier · soulève le rideau bleu et entre · bois le breuvage violet du gobelet, sous le panneau « Smile, you're on camera » · tu te réveilles en pleine chute : ouvre vite ton parachute · récompense : la combinaison rouge Scared Sh*t Coveralls · c'est la suite du ticket rose de l'ascenseur hanté du Haymarket (fiche à part).",
+     "g": "maj,Chap. 3"
     },
     {
      "id": "secrets-49",
@@ -780,32 +782,28 @@
      "t": "L'entrepôt aux poupées robots (Vice Noveltease)",
      "w": "Decor District, nord de Vice City : NE 17th St, sous la voie rapide surélevée près de MVP Parking, au nord-est du Stockyard Speedshop",
      "p": "vicecity",
-     "d": "Viens la nuit, de préférence après 22 h, avec Jason seul (avec Lucia, le rideau reste fermé) · l'entrée est à côté d'un distributeur vert et d'un abribus : quand l'intérieur brille en rose, passe accroupi sous le rideau à moitié ouvert · les poupées se réveillent et t'attaquent : si l'une te plaque au sol, martèle Carré/X pour te libérer, sinon tu meurs · défends-toi avec les marteaux et pieds-de-biche par terre ou ton arme · au fond, sur l'établi près de la sortie : la carte à collectionner America's Next Top Hooker: Chastity, et un Zombix dans la trousse de secours murale · sors par la porte du fond : une dernière vague peut te ramener dedans, martèle encore Carré/X jusqu'à te retrouver dehors près de la benne.",
-     "g": ""
+     "d": "Viens la nuit, de préférence après 22 h, avec Jason seul (avec Lucia, le rideau reste fermé) · l'entrée est à côté d'un distributeur vert et d'un abribus : quand l'intérieur brille en rose, passe accroupi sous le rideau à moitié ouvert · les poupées se réveillent et t'attaquent : si l'une te plaque au sol, martèle Carré/X pour te libérer, sinon tu meurs · défends-toi avec les marteaux et pieds-de-biche par terre ou ton arme · au fond, sur l'établi près de la sortie : la carte à collectionner America's Next Top Hooker: Chastity, et un Zombix dans la trousse de secours murale · sors par la porte du fond : une dernière vague peut te ramener dedans, martèle encore Carré/X jusqu'à te retrouver dehors près de la benne."
     },
     {
      "id": "secrets-x-rita-voyante",
      "t": "Rita, la voyante de Grayson",
      "w": "Grayson (Lummox County) : maison de plain-pied aux lumières violettes, main rouge en néon et enseigne PSYCHIC, en montant la route en pente à droite du Pay 'n' Spray et de la station-service",
      "p": "grayson",
-     "d": "Viens après 21 h (idéal vers minuit) avec Jason ou Lucia seul, pas en duo · ne fais pas de voyage rapide jusqu'à sa porte (elle peut rester fermée) : prends un RydeMe jusqu'au Pay 'n' Spray et finis à pied · entre, réveille Rita si elle dort, assieds-toi et tends ta paume · la lecture dépend de ton avancée, de ta relation, de ton épargne BuckMe et de ton profil criminel, avec des allusions aux secrets de Leonida (cimetière d'animaux, bateau fantôme, Skunk Ape, NoFlushers) · elle demande 50 $ après coup : tu peux refuser ; aucune récompense · après plusieurs visites, elle t'offre une lecture gratuite, puis tu la retrouves brûlée sur sa chaise et c'est fini : sauvegarde à la main avant d'accepter.",
-     "g": ""
+     "d": "Viens après 21 h (idéal vers minuit) avec Jason ou Lucia seul, pas en duo · ne fais pas de voyage rapide jusqu'à sa porte (elle peut rester fermée) : prends un RydeMe jusqu'au Pay 'n' Spray et finis à pied · entre, réveille Rita si elle dort, assieds-toi et tends ta paume · la lecture dépend de ton avancée, de ta relation, de ton épargne BuckMe et de ton profil criminel, avec des allusions aux secrets de Leonida (cimetière d'animaux, bateau fantôme, Skunk Ape, NoFlushers) · elle demande 50 $ après coup : tu peux refuser ; aucune récompense · après plusieurs visites, elle t'offre une lecture gratuite, puis tu la retrouves brûlée sur sa chaise et c'est fini : sauvegarde à la main avant d'accepter."
     },
     {
      "id": "secrets-x-scarlet-sun",
      "t": "Scarlet Sun, la liseuse d'aura (Return to Scarlet)",
      "w": "Stand au parasol arc-en-ciel à côté d'un van Youga décoré, rue principale de Grayson (Lummox County)",
      "p": "grayson",
-     "d": "Mission annexe possible à tout chapitre, avec Jason ou Lucia · accepte une lecture d'aura (elle demande d'abord une offrande en cash) · quelques jours de jeu plus tard, elle t'envoie ses résultats et te propose une 2e séance · reviens seul et assieds-toi (Sit on the chair) : la lecture finit en cri face à la caméra, puis elle s'enfuit · pas de vraie récompense, mais tu peux prendre la trentaine de dollars de son pot à pourboires.",
-     "g": ""
+     "d": "Mission annexe possible à tout chapitre, avec Jason ou Lucia · accepte une lecture d'aura (elle demande d'abord une offrande en cash) · quelques jours de jeu plus tard, elle t'envoie ses résultats et te propose une 2e séance · reviens seul et assieds-toi (Sit on the chair) : la lecture finit en cri face à la caméra, puis elle s'enfuit · pas de vraie récompense, mais tu peux prendre la trentaine de dollars de son pot à pourboires."
     },
     {
      "id": "secrets-x-mill-station",
      "t": "Mill Station Radar Base : l'Experimental Drug (santé max permanente)",
      "w": "Mill Station Radar Base, dans les marais de Grassrivers, juste au nord de Watson Bay",
      "p": "grassrivers",
-     "d": "Faisable dès le chapitre 1 · viens équipé (gilet, soins, arme silencieuse si possible) : les gardes en tenue militaire portent des gilets · arrive par le nord : grimpe sur la benne près du poste de contrôle abîmé, passe sur son toit, puis prends l'échelle derrière le buggy noir jusqu'au toit du bâtiment principal · descends par la trappe ouverte dans la réserve : le fusil à pompe à lunette Hostile Super400 est dans une mallette sur une étagère · passe la double porte vers le bureau : neutralise le garde, force le petit coffre (pas de code) et ramasse le cash · évite les portes côté est : elles donnent sur le labo et te font repérer · par l'autre porte du bureau, la salle de soins dans un coin : la seringue Experimental Drug est près du fauteuil · injecte-la (Triangle/Y) : santé max augmentée pour de bon, seulement pour le perso qui l'utilise · elle n'est pas comptée comme objet de valeur, le jeu ne te la rappelle pas : ne repars pas sans · les sachets de pilules du labo (environ 1 050 $ pièce) se revendent à Tyrone · file par une clôture avant l'arrivée de la police.",
-     "g": ""
+     "d": "Faisable dès le chapitre 1 · viens équipé (gilet, soins, arme silencieuse si possible) : les gardes en tenue militaire portent des gilets · arrive par le nord : grimpe sur la benne près du poste de contrôle abîmé, passe sur son toit, puis prends l'échelle derrière le buggy noir jusqu'au toit du bâtiment principal · descends par la trappe ouverte dans la réserve : le fusil à pompe à lunette Hostile Super400 est dans une mallette sur une étagère · passe la double porte vers le bureau : neutralise le garde, force le petit coffre (pas de code) et ramasse le cash · évite les portes côté est : elles donnent sur le labo et te font repérer · par l'autre porte du bureau, la salle de soins dans un coin : la seringue Experimental Drug est près du fauteuil · injecte-la (Triangle/Y) : santé max augmentée pour de bon, seulement pour le perso qui l'utilise · elle n'est pas comptée comme objet de valeur, le jeu ne te la rappelle pas : ne repars pas sans · les sachets de pilules du labo (environ 1 050 $ pièce) se revendent à Tyrone · file par une clôture avant l'arrivée de la police."
     },
     {
      "id": "secrets-x-fraise-kyle",
@@ -843,7 +841,6 @@
      "t": "Les ruines englouties de Leonida Bay (l'« Atlantide »)",
      "w": "Fond marin de Leonida Bay, au large de la côte sud de Mariana County : un peu à l'est du petit îlot au phare isolé (là où la carte affiche Leonida Bay), entre Mile Zero Air Station au sud-ouest et Gambit Bay à l'est",
      "p": "goose,shoeless",
-     "g": "new",
      "d": "Il te faut un bateau et l'équipement de plongée (la plongée arrive dès le chapitre 1) · file jusqu'au phare isolé de Leonida Bay, avance un peu vers l'est et plonge · au fond, suis le câble qui court sur le sable : bouteilles de plongée abandonnées et tiges de métal qui dessinent des fondations, signes de fouilles · plus loin, une rangée de grandes dalles de pierre puis un grand anneau de pierre posé à plat · nage dans le passage entre deux murs couverts d'algues : derrière, des piliers debout, un dallage et des marches · tout au bout, une entrée effondrée, déjà creusée par quelqu'un, où personne n'a encore réussi à passer · rien à gagner pour l'instant · indice du jeu : la fiche WAiNK Abismo Key Carcass suggère que l'Atlantide existe peut-être, et beaucoup y voient la ville cachée du message de Rhythm of the Night (fiche Easter eggs), sans confirmation de Rockstar · la nuit, requins possibles."
     },
     {
@@ -851,8 +848,24 @@
      "t": "Le masque Senator des braqueurs de Rococo Rich",
      "w": "Bijouterie Rococo Rich, Ocean Beach (Vice City)",
      "p": "oceanbeach",
-     "g": "new,com",
+     "g": "com",
      "d": "Événement aléatoire : des PNJ braquent parfois la bijouterie quand tu passes ; s'il ne se déclenche pas, reviens plus tard · laisse-les sortir et suis-les jusqu'à leur camionnette de fuite · approche-toi, ouvre l'arrière de la camionnette et prends le masque Senator dans le coffre · gratuit ; un guide le dit portable par Jason et par Lucia."
+    },
+    {
+     "id": "secrets-x-mort-gil-reynolds",
+     "t": "La scène cachée de la mort de Gil Reynolds (mission Safe Word)",
+     "w": "Villa de Gil Reynolds, pendant la mission Safe Word",
+     "p": "-",
+     "g": "new,Chap. 3",
+     "d": "Pendant Safe Word, Jason et Lucia arrachent le coffre d'entraînement du mur de la villa de Gil Reynolds et le traînent avec la voiture · au lieu de filer avec la poursuite, recule, fais demi-tour et reviens dans la propriété, coffre toujours accroché · écrase Gil Reynolds avec la voiture · le jeu ne te le propose jamais, mais la suite change : l'appel de Nicole après la mission se fait avec Cindy, sa femme, et non avec Gil ; Nicole raccroche en lui souhaitant un bon veuvage · rien à gagner, c'est juste une scène rare · sauvegarde à la main avant la mission si tu veux voir les deux versions."
+    },
+    {
+     "id": "secrets-x-vetements-caches",
+     "t": "Vêtements cachés gratuits (lunettes, casquettes, chemise tigre)",
+     "w": "Bar sur pilotis à l'est de Southwind, îles de Grassrivers, Cone Castle (Grassrivers), docks de Waxman Island, Dawson Dam, Frogswater et Little Cuba",
+     "p": "permit,grassrivers,waxman,vicecity",
+     "g": "new,com",
+     "d": "Ramasse-les et ils restent dans ta garde-robe · US Flag Aviators (Jason) : sur la table ronde rouge du bar sur pilotis en pleine mer, à l'est de Southwind ; viens en bateau · Snakeskin Bucket Hat : dans la cabane de chasseurs d'une petite île de sable à l'ouest de Grassrivers (au nord de Wetman Bay), posé sur les caisses ou une cage au fond ; viens en bateau ou en hydroglisseur, arme à la main · Cone Castle Cap (Lucia) : accrochée au mât du parasol de la table devant le Cone Castle, au bord de l'US-82, Grassrivers ; à côté, le Cone Castle T-Shirt est à l'arrière du camion jaune · Hawaiian Shirt, Red Tiger Print : dans le coffre de la décapotable rouge du chantier naval sous le pont de Waxman Island ; un guide dit qu'il faut d'abord voir la fusillade de rue au motel d'Ocean Beach, vers midi · un seul guide cite aussi : Big Bucks Cap, accrochée à un arbre près d'un mort et d'un quad, dans les bois à l'est de Dawson Dam ; Dino Golf Cap (Lucia), sur le nez du tricératops couché du Dino Golf de Frogswater ; 3 Hole Ski Mask Mint, sur le comptoir vitré à gauche de la porte du prêteur sur gages Fast Cash de Little Cuba, la nuit, pendant le braquage."
     }
    ]
   },
@@ -1287,7 +1300,6 @@
      "t": "La Splattered Vitello et le masque Half Respirator (maison peinte de Capri)",
      "w": "Vela Rota Drive, pointe nord-ouest de Capri, côte nord face à Court Sound : la maison à deux étages couverte d'éclaboussures de peinture",
      "p": "capri",
-     "g": "",
      "d": "Aucun repère sur la carte : cherche la maison bariolée de peinture · la Pegassi Splattered Vitello, supercar éclaboussée de peinture, est garée dans l'allée · il faut le Key Cloner (chapitre 3) et elle a un traceur avancé, donc alarme assurée (immatriculation 43 750 $, revente 17 150 $) · passe à côté de la voiture et prends le passage étroit entre le mur et la haie (poubelle verte, palette sur l'herbe) · derrière, près de la piscine aux sculptures rouges et du tournesol en métal, le masque Half Respirator (Black Paint Stained) est posé sur l'établi en bois sous le patio couvert, contre le mur violet : il est gratuit · tu le retrouves dans Accessories > Masks > Respirators ; deux guides le disent réservé à Lucia, un autre dit que Jason peut aussi le porter · sur place aussi : un flamant à cocaïne près de la porte latérale, et une carte à collectionner (Amie) signalée sur le lit d'extérieur du balcon arrière, accessible par le toit en grimpant sur la poubelle verte · bonus tout près : le Surgical Mask, gratuit et portable par les deux, est sur l'établi rouge à côté d'une clé à molette dans l'atelier Vulcar Marine du port nord de Capri, près de l'enseigne Land Ho ; file vite, les ouvriers peuvent devenir hostiles et la police arriver."
     },
     {
@@ -1295,7 +1307,6 @@
      "t": "La Spiderweb Coquette de la maison de la fête (Key Lento)",
      "w": "Maison de la fête, Dolphin Dr, pointe nord-est de Key Lento, au bord de l'eau juste au sud du pont vers Corsair Key (statue verte de lamantin coiffée d'un cône devant)",
      "p": "keylento",
-     "g": "new",
      "c": [
       "092319"
      ],
@@ -1485,8 +1496,7 @@
      "t": "Doubler un sac de butin avec une échelle (glitch)",
      "w": "N'importe quelle échelle ; la plus citée : grande tour derrière Crosstown Cutz et Urban Legendz, nord de Vice City",
      "d": "Marche encore avec la mise à jour 1.003.001, mais Rockstar peut le corriger à tout moment : fais une sauvegarde manuelle avant · remplis un sac de butin (drogue, bijoux, billets marqués), par exemple à la Southside Trap House de South Vice-Dale · place-toi au pied de l'échelle, tourné vers la gauche · ouvre la roue d'armes (L1 maintenu), onglet objets, choisis le sac et maintiens Rond pour le poser · tourne-toi vers le sac, dos à l'échelle, et ramasse-le (Triangle) · pendant l'animation, tourne-toi tout de suite vers l'échelle : le perso grimpe et la valeur du sac augmente · redescends et recommence en vérifiant la valeur dans l'inventaire · au-delà d'environ 300 000 $ par sac, la valeur peut retomber : arrête-toi là et vends à un receleur (Tyrone, Yasmani…) · pour aller plus loin, range plusieurs sacs pleins dans une camionnette. · variante plus rentable, toujours valable après la mise à jour du 8 décembre : dès le chapitre 3, fais-le sur le toit de Tropik Haze, la boutique de Yasmani à Little Cuba (monte sur le toit depuis un véhicule haut, van ou pick-up garé contre le mur) · gonfle le sac vers 200 000–300 000 $, pose-le sur le toit, saute en bas les mains vides et vends à Yasmani (Sell Stash) : la première vente paie bien moins que la valeur affichée · remonte, refais le glitch une seule fois, pose le sac, redescends et revends : à partir de là, chaque vente rapporte environ 200 000 $, sans quitter les lieux · meilleur butin à doubler : billets marqués et bijoux de l'opération des PTT Youngin$ au Kamar Devon Community Center, Southside (billets à côté de la compteuse de billets du bureau, bijoux sur la table près de la kitchenette).",
-     "p": "vicecity",
-     "g": "maj"
+     "p": "vicecity"
     },
     {
      "id": "argent-x-glitch-sac-duo",
@@ -1502,6 +1512,22 @@
      "p": "vicecity",
      "g": "com",
      "d": "Il te faut Jason et Lucia ensemble en balade libre, un pick-up à benne ouverte sans treuil à l'avant, un snap gun, des Stash Bags vides et une sauvegarde manuelle · recule le pick-up vers les portes vitrées en laissant juste la place pour Jason · place Jason derrière et ouvre le hayon : il reste coincé contre les portes · passe sur Lucia, puis reviens sur Jason : il doit être passé à l'intérieur · sinon, fais reculer le pick-up par Lucia contre Jason, ou éloigne Lucia et reviens · dedans : guichets et coffres des bureaux, environ 10 000 $ en billets marqués par coffre, à revendre chez Yasmani (Tropik Haze, Little Cuba) · ne force pas les portes à coups de feu et n'explose pas la grande chambre forte (police) : elle reste fermée hors mission · pour sortir : plus de recherche, sauvegarde manuelle puis recharge · d'après KeenGamer, ça marche encore après la mise à jour du 8 décembre."
+    },
+    {
+     "id": "argent-x-glitch-hot-dogs",
+     "t": "Doubler un sac de butin avec deux hot-dogs (glitch d'Emerald Springs)",
+     "w": "Emerald Springs (Kelly County) : stand Chihuahua Hotdogs au bord de l'eau, près du Sky Ride, puis le petit enclos triangulaire de la terrasse en bois derrière",
+     "p": "emerald",
+     "g": "new",
+     "d": "Signalé fin décembre sur la mise à jour 1.003.001 (la dernière sortie) ; Rockstar peut le corriger : sauvegarde à la main avant et teste avec un petit sac · il te faut un sac de butin revendable plein (drogue, bijoux, billets marqués) et un peu de cash · entre dans Emerald Springs par l'entrée principale et suis l'allée à gauche jusqu'au stand Chihuahua Hotdogs, au bord de l'eau · achète deux hot-dogs (environ 8 $) et garde-en un dans chaque main : ça marcherait sans, mais moins souvent · fais demi-tour vers la cabine du Sky Ride, dépasse-la et monte la rampe en bois · enjambe la rambarde pour entrer dans le petit enclos en triangle, dos à la rambarde que tu viens de passer · pose le sac pour qu'il tombe derrière toi · sans bouger le perso, tourne seulement la caméra et ramasse le sac · réussi si le sac revient direct sur ton dos sans que le perso se baisse : sa valeur grimpe ; s'il se baisse, c'est raté, recommence · plus le sac est gros, moins ça marche, et la valeur peut retomber : vends-le (Tyrone pour la drogue, Yasmani pour bijoux et billets) puis recommence avec un petit sac · plutôt avec Jason · variante signalée par un seul site : le bateau sur remorque près de la boutique de Yasmani, à Little Cuba ; monte dedans, pose le sac dans le bateau et ramasse-le, puis vends à Yasmani juste à côté · voir aussi les glitchs de l'échelle et du sac passé entre Jason et Lucia."
+    },
+    {
+     "id": "argent-x-glitch-coffre-fleeca",
+     "t": "Ouvrir le coffre de la Fleeca d'Ocean Beach avant le chapitre 4 (glitch)",
+     "w": "Fleeca Bank, Ocean Beach (Vice City)",
+     "p": "oceanbeach",
+     "g": "new,com,Chap. 3",
+     "d": "Normalement, les salles des coffres ne s'ouvrent qu'au chapitre 4, en suivant le fourgon blindé jusqu'à ce que le garde ouvre la porte · d'après des joueurs, seule l'agence Fleeca d'Ocean Beach réagit : arme-toi d'une mitraillette (SMG) · vise la poignée de la porte du coffre sous le bon angle et tire : chaque tir la pousse un peu plus · quand l'ouverture est assez large, entre et ramasse l'argent · l'alarme n'est pas coupée : la police arrive dès que tu commences à prendre le cash, prévois ta fuite (voiture garée près de la sortie) · gains annoncés par des joueurs : environ 80 000 $ au chapitre 3, parfois un peu plus de 100 000 $ · garde le brouilleur des packs d'encre (chapitre 3) pour que les billets ne t'explosent pas dessus · fais une sauvegarde manuelle avant."
     }
    ]
   },
@@ -1569,8 +1595,7 @@
      "id": "keylento-9",
      "t": "Christmas House et Nagasaki Rudolph Tao",
      "w": "Sunset Dr, côté mer, juste derrière la banque Fleeca de Key Lento",
-     "d": "Maison rayée rouge et blanc sur pilotis, accessible dès le chapitre 1 · viens la nuit (environ 20 h – 4 h) : les lumières, le Père Noël et ses rennes sur le toit et le bonhomme de neige du jardin ne s'allument qu'à ce moment-là · scanne la maison avec WAiNK (curiosité, compte pour le 100 %) ; on ne peut pas y entrer · dans le jardin, près de la niche illuminée (ou dans la cour de devant le jour) : la Festive Poodle ; choisis Study (pas Pet) pour l'ajouter aux animaux, catégorie Other · devant la maison, le bateau Nagasaki Rudolph Tao est sur une remorque : monte dans le véhicule qui la tire, ou accroche-la à un véhicule muni d'une barre de remorquage (à poser dans un atelier de tuning si le modèle le permet), en reculant dessus · une alarme se déclenche à l'attelage ; emmène-le jusqu'à une plage ou une rampe pour le mettre à l'eau · d'après les guides, tu ne peux pas le garder pour de bon · rien de spécial ne s'est passé le 25 décembre : pas de neige ni d'événement en solo, les vidéos enneigées viennent de jeux modifiés.",
-     "g": ""
+     "d": "Maison rayée rouge et blanc sur pilotis, accessible dès le chapitre 1 · viens la nuit (environ 20 h – 4 h) : les lumières, le Père Noël et ses rennes sur le toit et le bonhomme de neige du jardin ne s'allument qu'à ce moment-là · scanne la maison avec WAiNK (curiosité, compte pour le 100 %) ; on ne peut pas y entrer · dans le jardin, près de la niche illuminée (ou dans la cour de devant le jour) : la Festive Poodle ; choisis Study (pas Pet) pour l'ajouter aux animaux, catégorie Other · devant la maison, le bateau Nagasaki Rudolph Tao est sur une remorque : monte dans le véhicule qui la tire, ou accroche-la à un véhicule muni d'une barre de remorquage (à poser dans un atelier de tuning si le modèle le permet), en reculant dessus · une alarme se déclenche à l'attelage ; emmène-le jusqu'à une plage ou une rampe pour le mettre à l'eau · d'après les guides, tu ne peux pas le garder pour de bon · rien de spécial ne s'est passé le 25 décembre : pas de neige ni d'événement en solo, les vidéos enneigées viennent de jeux modifiés."
     },
     {
      "id": "keylento-10",
@@ -2009,8 +2034,7 @@
      "t": "Le message caché de « Rhythm of the Night » (CircoLoco Records Radio)",
      "w": "Radio CircoLoco Records Radio, morceau « Rhythm of the Night » de Michael Bibi",
      "p": "-",
-     "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe. · piste la plus suivie : les ruines englouties de Leonida Bay, au large de la côte sud de Mariana County (fiche Planques & secrets), mais rien ne prouve le lien · autres pistes testées sans résultat : SOS Island, un phare à lampe rouge au large de Key Lento, une tour de guet près de Moreau, le stand Hollow Earth d'Emerald Springs et la porte à runes de Big Entrance (Dalton Island).",
-     "g": "maj"
+     "d": "Mets la station et écoute le morceau vers 1 min 48 : une voix parlée est cachée sous le beat (monte le son, ou cherche la version voix isolée par les joueurs) · elle parle d'une route qui ne devrait pas exister au-delà des marais et de panneaux cassés là où la radio s'éteint, d'une ville cachée sous les palmiers au bord de l'océan, d'un phare en feu qui apparaît puis disparaît et d'une ville enterrée sous l'herbe · personne n'a encore trouvé le lieu : les recherches à Grassrivers et Gullet Marsh n'ont rien donné, et Rockstar n'a rien dit · si tu cherches, repère les endroits où la radio coupe. · piste la plus suivie : les ruines englouties de Leonida Bay, au large de la côte sud de Mariana County (fiche Planques & secrets), mais rien ne prouve le lien · autres pistes testées sans résultat : SOS Island, un phare à lampe rouge au large de Key Lento, une tour de guet près de Moreau, le stand Hollow Earth d'Emerald Springs et la porte à runes de Big Entrance (Dalton Island)."
     },
     {
      "id": "eggs-x-blista-liv-as1",
@@ -2027,6 +2051,14 @@
      "p": "waning",
      "g": "com",
      "d": "Un bâtiment discret cache un faux centre d'appels · entre avec Jason ou Lucia : des box alignés, des téléphones partout · au mur, un tableau « Top Targets » couvert de photos des victimes visées · un clin d'œil aux arnaques par téléphone · rien à gagner, juste la visite."
+    },
+    {
+     "id": "eggs-x-faux-tunnel",
+     "t": "Le faux tunnel peint (clin d'œil à Bip Bip et Coyote)",
+     "w": "Vice Decor District, Vice City : environ 160 m au sud-est de la boutique Fufu, sous la voie rapide surélevée, au carrefour en T de la bretelle d'accès, près d'une station-service",
+     "p": "vicecity",
+     "g": "new",
+     "d": "Mets un repère sur la boutique Fufu et pars environ 160 m vers le sud-est, vers la station-service et la route surélevée · reste au niveau de la rue : sous la voie rapide, un mur est peint comme l'entrée d'un tunnel, avec la route qui continue · arrive doucement et arrête-toi avant le carrefour : de face, l'illusion est parfaite · descends et avance en biais vers le mur pour voir le trompe-l'œil se casser · de près, à pied : un enjoliveur au milieu de fleurs et de bougies, un aigle au-dessus, un singe orange dans un arbre peint et une affiche Leonida Man · rien à gagner ; si tu fonces dedans, c'est un vrai mur et la voiture s'écrase · Rockstar n'a pas confirmé le lien avec les dessins animés Looney Tunes."
     }
    ]
   },
@@ -2285,8 +2317,7 @@
      "t": "La fontaine de Jouvence de Capri (santé, endurance et Focus en bonus)",
      "w": "Petit parc au sud de Capri, à environ 70 m au nord-ouest de l'armurerie Woodhatch, en face de l'hôpital à l'enseigne rouge Emergency",
      "p": "capri",
-     "d": "Accessible dès le chapitre 1, une fois que tu as une voiture, avec Jason ou Lucia · dans le parc, repère le kiosque au toit sombre : la fontaine est un pied gris avec un bec ; la plaque au dos dit « Fuente de la Eterna Juventud » (Inspect) · place-toi côté bec et choisis Drink (Triangle/Y) : l'écran se trouble, puis santé, endurance et Focus sont boostées · l'effet est temporaire, ce n'est pas une hausse permanente : reviens quelques jours de jeu plus tard pour recommencer · attention aux flics corrompus de Capri : une arrestation là-bas peut finir en enlèvement au lieu de la prison.",
-     "g": ""
+     "d": "Accessible dès le chapitre 1, une fois que tu as une voiture, avec Jason ou Lucia · dans le parc, repère le kiosque au toit sombre : la fontaine est un pied gris avec un bec ; la plaque au dos dit « Fuente de la Eterna Juventud » (Inspect) · place-toi côté bec et choisis Drink (Triangle/Y) : l'écran se trouble, puis santé, endurance et Focus sont boostées · l'effet est temporaire, ce n'est pas une hausse permanente : reviens quelques jours de jeu plus tard pour recommencer · attention aux flics corrompus de Capri : une arrestation là-bas peut finir en enlèvement au lieu de la prison."
     },
     {
      "id": "astuces-x-tir-iguanes",
@@ -2308,7 +2339,6 @@
      "t": "Fouiller les chasses d'eau des toilettes (butin caché)",
      "w": "Toilettes des boutiques que tu braques, et d'autres toilettes de Leonida",
      "p": "-",
-     "g": "",
      "d": "Pendant un braquage, jette un œil aux toilettes en mode Focus : certaines chasses d'eau cachent du butin · approche-toi et choisis Open pour soulever le couvercle du réservoir · dedans : des bijoux ou de la drogue, à revendre comme le reste du butin · tu peux aussi faire sauter le couvercle d'un tir, mais le bruit alerte tout le monde · toutes les chasses d'eau ne cachent rien : vérifie à chaque passage, ça peut expliquer un butin plus maigre que prévu."
     }
    ]
@@ -2686,6 +2716,50 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://www.dexerto.com/gta/gta-6-chapter-3-has-a-secret-character-death-cutscene-that-most-players-completely-missed-3440312/",
+   "l": "Dexerto — scène cachée de la mort de Gil Reynolds"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-chapter-3-gil-reynolds-death-cutscene/",
+   "l": "Game Rant — mort de Gil Reynolds dans Safe Word"
+  },
+  {
+   "u": "https://www.notebookcheck.net/GTA-6-Players-discover-bank-vault-glitch-with-up-to-100-000-in-loot.1491871.0.html",
+   "l": "Notebookcheck — glitch du coffre de la Fleeca d'Ocean Beach"
+  },
+  {
+   "u": "https://cosmicbook.news/gta-6-money-glitch-back",
+   "l": "Cosmic Book News — glitchs des hot-dogs et du bateau"
+  },
+  {
+   "u": "https://powerupgaming.co.uk/2026/12/28/gta-6-stash-bag-money-glitch-exploits-hot-dogs/",
+   "l": "Power Up Gaming — glitch des hot-dogs d'Emerald Springs"
+  },
+  {
+   "u": "https://www.magicgameworld.com/gta-6-fake-tunnel-painted-road-vice-decor-district/",
+   "l": "Magic Game World — faux tunnel peint du Vice Decor District"
+  },
+  {
+   "u": "https://cut.pro/en/blog/gta-6-painted-tunnel-fake-wall-looney-tunes-2026",
+   "l": "Cut.pro — faux tunnel façon Looney Tunes"
+  },
+  {
+   "u": "https://www.keengamer.com/articles/guides/gta-6-how-to-find-the-pennywise-easter-egg/",
+   "l": "KeenGamer — clown du Haymarket et Scared Sh*t"
+  },
+  {
+   "u": "https://gtaplaybook.com/gta6/answers/secret-clothes/",
+   "l": "GTA Playbook — vêtements secrets"
+  },
+  {
+   "u": "https://mapmaster.io/games/grand-theft-auto-6/guides/Unique%20Clothing",
+   "l": "MapMaster — vêtements uniques gratuits"
+  },
+  {
+   "u": "https://rankedboost.com/gta/clothes/secret/",
+   "l": "RankedBoost — vêtements secrets"
+  },
   {
    "u": "https://www.gamespot.com/articles/gta-6-atlantis-underwater-ruins/",
    "l": "GameSpot — ruines englouties de Leonida Bay"
