@@ -1,11 +1,11 @@
 {
  "format": 1,
- "version": 20,
- "date": "2027-01-01",
- "label": "1 janv.",
+ "version": 21,
+ "date": "2027-01-02",
+ "label": "2 janv.",
  "news": {
-  "title": "Nouveautés du 1er janvier",
-  "text": "la fête d'Eddie Acosta et comment fuir son toit sans payer son NFT, la fin alternative du chapitre 2 qui décide du sort de Chester et de Zach, la Granforma Tsunami Zorrusso aux pneus pare-balles de Peacock Estates, plus le nid d'œufs de la tour de Hamlet complété."
+  "title": "Nouveautés du 2 janvier",
+  "text": "deux glitchs pour gonfler un sac de butin au DJB Shipyard (le bateau sur remorque et les toilettes de chantier), l'appareil photo reflex à voler aux touristes, le chien de Vice Beach qui mène à une montre cachée et le studio photo de Venus Fitness, plus la vidange du Kalaga Reservoir complétée."
  },
  "sections": [
   {
@@ -159,7 +159,7 @@
      "id": "prio-x-chester-starlet",
      "t": "Sauver Chester au Starlet Motel : ne traîne pas avant Checking Out",
      "w": "Starlet Motel, la planque de Jason et Lucia au chapitre 2",
-     "g": "new,rat,com,Chap. 2",
+     "g": "rat,com,Chap. 2",
      "d": "La fin du chapitre 2 change selon ton rythme, d'après un test de Game Rant sur deux sauvegardes · dès que le jeu te propose la mission Checking Out, lance-la : les hommes de Mattia attaquent le motel, repèrent Jason dans sa chambre et ne visent que lui ; les voisins s'en sortent · si tu attends trop avant Checking Out, la scène change : les tueurs s'en prennent aux habitants, enlèvent Vicki en la prenant pour Lucia et abattent Chester d'une balle dans la tête · Vicki survit dans les deux cas (elle t'écrit ensuite au sujet du Delights) ; Dunk survit et reste receleur · si Chester vit, il apparaîtrait plus tard dans la discussion de groupe « Keep It PG », ouverte quand tu commences l'activité Gellhorn Raceway Introduction (pas sûr que ce soit le même Chester) · fais une sauvegarde manuelle avant Checking Out pour voir les deux versions · Zach, le voisin louche, peut aussi mourir : attrape le tueur en série de la quête Missing Person avant la fin du chapitre 2, sinon un appel de la Kelly County Tip Line au chapitre 4 te mène à son corps, à la Gellhorn Fun Fair abandonnée · après le chapitre 2, reviens au motel barricadé : évite la police, entre par effraction dans l'accueil et reprends le loyer versé à Linda, une caisse avec du cash et quelques bijoux ; ton ancienne chambre est condamnée."
     }
    ]
@@ -380,8 +380,7 @@
      "id": "secrets-4",
      "t": "Le nid d'œufs de Pâques",
      "w": "Très haute tour radio près d'un cimetière, à la sortie de Hamlet (South Vice-Dale County)",
-     "d": "Environ 7 min d'escalade (passe d'abord la clôture). Prends l'œuf peint dans le nid et lance-le avec la jauge de puissance au maximum : cinématique secrète, l'œuf s'écrase sur un pare-brise. Le sommet sert aussi de départ de saut BASE. Précision d'un compte fan, fin décembre : prends l'œuf rayé et lance-le par-dessus la rambarde du côté où la piste de l'aéroport est sur ta gauche.",
-     "g": "maj"
+     "d": "Environ 7 min d'escalade (passe d'abord la clôture). Prends l'œuf peint dans le nid et lance-le avec la jauge de puissance au maximum : cinématique secrète, l'œuf s'écrase sur un pare-brise. Le sommet sert aussi de départ de saut BASE. Précision d'un compte fan, fin décembre : prends l'œuf rayé et lance-le par-dessus la rambarde du côté où la piste de l'aéroport est sur ta gauche."
     },
     {
      "id": "secrets-5",
@@ -873,6 +872,14 @@
      "p": "permit,grassrivers,waxman,vicecity",
      "g": "com",
      "d": "Ramasse-les et ils restent dans ta garde-robe · US Flag Aviators (Jason) : sur la table ronde rouge du bar sur pilotis en pleine mer, à l'est de Southwind ; viens en bateau · Snakeskin Bucket Hat : dans la cabane de chasseurs d'une petite île de sable à l'ouest de Grassrivers (au nord de Wetman Bay), posé sur les caisses ou une cage au fond ; viens en bateau ou en hydroglisseur, arme à la main · Cone Castle Cap (Lucia) : accrochée au mât du parasol de la table devant le Cone Castle, au bord de l'US-82, Grassrivers ; à côté, le Cone Castle T-Shirt est à l'arrière du camion jaune · Hawaiian Shirt, Red Tiger Print : dans le coffre de la décapotable rouge du chantier naval sous le pont de Waxman Island ; un guide dit qu'il faut d'abord voir la fusillade de rue au motel d'Ocean Beach, vers midi · un seul guide cite aussi : Big Bucks Cap, accrochée à un arbre près d'un mort et d'un quad, dans les bois à l'est de Dawson Dam ; Dino Golf Cap (Lucia), sur le nez du tricératops couché du Dino Golf de Frogswater ; 3 Hole Ski Mask Mint, sur le comptoir vitré à gauche de la porte du prêteur sur gages Fast Cash de Little Cuba, la nuit, pendant le braquage."
+    },
+    {
+     "id": "secrets-x-chien-montre-plage",
+     "t": "Le chien voleur de la plage et sa montre cachée",
+     "w": "Vice Beach, sur la plage à côté du Crystal Beach Club Outdoor Bar (un autre guide le place à environ 80 m à l'ouest d'un poste de maître-nageur, près de l'hôtel Crystal)",
+     "p": "vicebeach",
+     "g": "new,com",
+     "d": "Vas-y le matin, seul (sans partenaire) et à pied · longe la plage et la promenade jusqu'à entendre un chien aboyer · suis-le sans l'effrayer ni monter dans un véhicule : il t'emmène dans les buissons du bord de mer · fouille la planque : un portefeuille avec du cash et la montre B&G Ark Royal Ashore Chrono · si le chien n'apparaît pas, reviens le lendemain matin · à ne pas confondre avec Cool Dog, le chien en jet-ski."
     }
    ]
   },
@@ -1113,8 +1120,8 @@
      "id": "armes-x-dawson-dam",
      "t": "Dawson Dam : pistolet Patriarch DRX et sniper Twin's Laird 350",
      "w": "Dawson Dam et Kalaga Reservoir",
-     "g": "com",
-     "d": "Patriarch DRX : il repose au fond du Kalaga Reservoir, à côté d'un break épave · monte sur le toit du bâtiment des générateurs et prends l'échelle jusqu'à la salle de contrôle · règle le niveau d'eau sur Low · dors 5 à 7 jours de jeu pour que le réservoir se vide · descends ramasser le pistolet près de la voiture · Twin's Laird 350 : dans les arbres à l'est du barrage, au pied d'une plateforme de chasse, au sol · à ne pas confondre avec le Hunter's Laird 350 de l'événement aléatoire."
+     "g": "maj,com",
+     "d": "Patriarch DRX : il repose au fond du Kalaga Reservoir, à côté d'un break épave · monte sur le toit du bâtiment des générateurs et prends l'échelle jusqu'à la salle de contrôle · si la porte de la salle de contrôle est fermée, grimpe sur le toit grâce à l'engin jaune garé dehors et entre par la trappe · vas-y avec un seul perso : la trappe ne s'ouvrirait pas quand Jason et Lucia sont ensemble · règle le niveau d'eau sur Low (puis tire le levier) · dors 5 à 7 jours de jeu pour que le réservoir se vide · descends ramasser le pistolet près de la voiture · fouille aussi les bagages du break englouti : un bob (bucket hat) en bonus · Twin's Laird 350 : dans les arbres à l'est du barrage, au pied d'une plateforme de chasse, au sol · à ne pas confondre avec le Hunter's Laird 350 de l'événement aléatoire."
     },
     {
      "id": "armes-x-bobcat-key",
@@ -1323,7 +1330,7 @@
      "id": "voitures-x-tsunami-zorrusso",
      "t": "La Granforma Tsunami Zorrusso aux pneus pare-balles (Peacock Estates)",
      "w": "Peacock Estates, l'île au sud de Peacock Bay : manoir côté docks, au nord-est de l'île, garage de gauche (le même que la batte Candy Suxxx ; un guide y voit la maison de Gil, sur Palladia Lane)",
-     "g": "new,Chap. 3",
+     "g": "Chap. 3",
      "d": "Dès le chapitre 3, avec l'appli Key Cloner (mission de Randy Clonin' Keys, Makin' Gs) · escalade le portail noir du manoir : aucun garde · à gauche de l'allée, deux portes de garage marron : force celle de gauche (Break In) · dedans, la supercar bleue et argent, à côté d'un bar violet · scanne-la avec WAiNK, clone la clé à la portière conducteur et sors · elle a un traceur avancé : roule calmement, il peut te donner une étoile d'un coup · pour la garder, il faut pouvoir enregistrer les voitures à traceur avancé : Randy t'appelle pour ça après la livraison de la '64 Declasse Mamba GT de sa liste (chapitre 4) · enregistrement au Pay 'n' Spray : 87 400 $, avec une place de garage libre · ne la revends pas et ne la livre pas à Randy : elle ne réapparaît pas, et elle ne vaut qu'environ 10 000 $ à la revente · pneus pare-balles sûrs ; les vitres aussi selon un guide, pas selon un autre · les deux autres voitures pare-balles connues : la Buckingham Bourbon Windsor (opération illégale Sound4Sound Studio, Stockyard) et la Devil's Rope Gauntlet (fiche à part)."
     }
    ]
@@ -1532,7 +1539,8 @@
      "t": "Doubler un sac de butin avec deux hot-dogs (glitch d'Emerald Springs)",
      "w": "Emerald Springs (Kelly County) : stand Chihuahua Hotdogs au bord de l'eau, près du Sky Ride, puis le petit enclos triangulaire de la terrasse en bois derrière",
      "p": "emerald",
-     "d": "Signalé fin décembre sur la mise à jour 1.003.001 (la dernière sortie) ; Rockstar peut le corriger : sauvegarde à la main avant et teste avec un petit sac · il te faut un sac de butin revendable plein (drogue, bijoux, billets marqués) et un peu de cash · entre dans Emerald Springs par l'entrée principale et suis l'allée à gauche jusqu'au stand Chihuahua Hotdogs, au bord de l'eau · achète deux hot-dogs (environ 8 $) et garde-en un dans chaque main : ça marcherait sans, mais moins souvent · fais demi-tour vers la cabine du Sky Ride, dépasse-la et monte la rampe en bois · enjambe la rambarde pour entrer dans le petit enclos en triangle, dos à la rambarde que tu viens de passer · pose le sac pour qu'il tombe derrière toi · sans bouger le perso, tourne seulement la caméra et ramasse le sac · réussi si le sac revient direct sur ton dos sans que le perso se baisse : sa valeur grimpe ; s'il se baisse, c'est raté, recommence · plus le sac est gros, moins ça marche, et la valeur peut retomber : vends-le (Tyrone pour la drogue, Yasmani pour bijoux et billets) puis recommence avec un petit sac · plutôt avec Jason · variante signalée par un seul site : le bateau sur remorque près de la boutique de Yasmani, à Little Cuba ; monte dedans, pose le sac dans le bateau et ramasse-le, puis vends à Yasmani juste à côté · voir aussi les glitchs de l'échelle et du sac passé entre Jason et Lucia."
+     "d": "Signalé fin décembre sur la mise à jour 1.003.001 (la dernière sortie) ; Rockstar peut le corriger : sauvegarde à la main avant et teste avec un petit sac · il te faut un sac de butin revendable plein (drogue, bijoux, billets marqués) et un peu de cash · entre dans Emerald Springs par l'entrée principale et suis l'allée à gauche jusqu'au stand Chihuahua Hotdogs, au bord de l'eau · achète deux hot-dogs (environ 8 $) et garde-en un dans chaque main : ça marcherait sans, mais moins souvent · fais demi-tour vers la cabine du Sky Ride, dépasse-la et monte la rampe en bois · enjambe la rambarde pour entrer dans le petit enclos en triangle, dos à la rambarde que tu viens de passer · pose le sac pour qu'il tombe derrière toi · sans bouger le perso, tourne seulement la caméra et ramasse le sac · réussi si le sac revient direct sur ton dos sans que le perso se baisse : sa valeur grimpe ; s'il se baisse, c'est raté, recommence · plus le sac est gros, moins ça marche, et la valeur peut retomber : vends-le (Tyrone pour la drogue, Yasmani pour bijoux et billets) puis recommence avec un petit sac · plutôt avec Jason · variante du bateau sur remorque : voir la fiche du DJB Shipyard, avec ses étapes précises · voir aussi les glitchs de l'échelle et du sac passé entre Jason et Lucia.",
+     "g": "maj"
     },
     {
      "id": "argent-x-glitch-coffre-fleeca",
@@ -1541,6 +1549,14 @@
      "p": "oceanbeach",
      "g": "com,Chap. 3",
      "d": "Normalement, les salles des coffres ne s'ouvrent qu'au chapitre 4, en suivant le fourgon blindé jusqu'à ce que le garde ouvre la porte · d'après des joueurs, seule l'agence Fleeca d'Ocean Beach réagit : arme-toi d'une mitraillette (SMG) · vise la poignée de la porte du coffre sous le bon angle et tire : chaque tir la pousse un peu plus · quand l'ouverture est assez large, entre et ramasse l'argent · l'alarme n'est pas coupée : la police arrive dès que tu commences à prendre le cash, prévois ta fuite (voiture garée près de la sortie) · gains annoncés par des joueurs : environ 80 000 $ au chapitre 3, parfois un peu plus de 100 000 $ · garde le brouilleur des packs d'encre (chapitre 3) pour que les billets ne t'explosent pas dessus · fais une sauvegarde manuelle avant."
+    },
+    {
+     "id": "argent-x-glitch-djb-shipyard",
+     "t": "Doubler un sac de butin au DJB Shipyard (bateau et toilettes de chantier)",
+     "w": "DJB Shipyard, Westbrook Dr, en face du Saber Shipping Yard (Little Cuba selon GTA Playbook, Salton selon Power Up Gaming)",
+     "p": "vicecity,salton",
+     "g": "new,com,Chap. 3",
+     "d": "Signalés fin décembre et le 1er janvier sur la mise à jour 1.003.001 ; Rockstar peut les corriger : sauvegarde à la main avant et teste avec un petit sac · d'après GTA Playbook, il faut être au chapitre 3 · passe le portail grillagé du chantier avec un sac de butin revendable plein · méthode du bateau : trouve le bateau sur remorque (près de la grosse citerne rouillée ou contre le mur blanc), monte dedans et place-toi devant le poste de pilotage · un guide conseille d'avoir un fusil à pompe sur le dos et de passer en vue caméra 3 (flèche bas) · pose le sac (L1 maintenu, onglet objets, Rond) pour qu'il tombe sous toi, puis ramasse-le (Triangle) sans toucher le stick gauche · réussi si le sac revient sur ton dos sans que le perso se baisse : recommence jusqu'à ce que la valeur ne monte plus · méthode des toilettes de chantier (1er janvier, plus régulière d'après le joueur qui l'a trouvée) : côté droit du chantier, grimpe sur la cabine de droite des deux toilettes portables · tourné vers le mur, mets-toi au bord pour que le sac posé tombe dans l'espace entre les deux cabines · si le sac se retourne ou qu'une animation se joue, ramasse-le sans bouger ni le regarder · vends la drogue à Tyrone, les bijoux et billets marqués à Yasmani · tu peux aussi remorquer le bateau jusqu'à Yasmani avec une attache Ball Tow Hitch (625 à 675 $ au garage) · la valeur peut retomber quand le sac devient très gros : vends avant de trop pousser · voir aussi les glitchs de l'échelle et des hot-dogs."
     }
    ]
   },
@@ -2358,8 +2374,24 @@
      "t": "La fête d'Eddie Acosta : ne paie pas son NFT, saute du toit",
      "w": "Heathcliff Heights, centre de Vice City (invitation reçue à la piscine du Y Hotel, Ocean Beach)",
      "p": "vicecity,oceanbeach",
-     "g": "new,rat,Chap. 4",
+     "g": "rat,Chap. 4",
      "d": "Au chapitre 4, quand Lucia te propose la journée à la piscine du Y Hotel (Pool Day), accepte · au bar, en allant chercher son cocktail, Eddie Acosta te vante son projet crypto et t'invite à une fête sur un toit : accepte, sinon la quête est perdue · quelques jours de jeu plus tard, il t'envoie l'adresse : Heathcliff Heights, au centre de Vice City · vas-y seul, avec Jason ou Lucia (pas les deux) ; dans le hall, ton perso l'appelle tout seul ; monte avec lui dans l'ascenseur · sur le toit, pas de fête : il verrouille la porte derrière toi et exige de l'argent, 50 000 $ selon la plupart des guides (20 000 $ selon d'autres) · si tu paies, tu n'as qu'une image de NFT inutile sur ton téléphone, impossible à revendre · ne paie pas : la porte est blindée et lui tirer dessus ne sert à rien · longe le côté gauche du toit jusqu'au fond : derrière l'arche de ballons, prends le vélo · fonce à pleine vitesse sur la rangée de panneaux solaires inclinés : ils servent de tremplin vers le toit voisin · redescends par l'ascenseur de ce toit · autre sortie citée par un seul guide : l'escalier près des ballons mène à un toit plus haut, où une caisse contient des parachutes ; saute d'un rebord dégagé et ouvre-le · si tu ne lui as pas tiré dessus, Eddie revient te parler puis t'attend dans le hall : intimide-le et il s'enfuit ; rien à gagner de plus · quête courte, elle ne compte pas pour le trophée Strangers & Freaks · sauvegarde avant de prendre l'ascenseur."
+    },
+    {
+     "id": "astuces-x-appareil-reflex",
+     "t": "Voler l'appareil photo reflex d'un touriste (équipement permanent)",
+     "w": "Touristes avec un reflex : bord de l'eau du Grassrivers Visitor Center (Shoeless Caves, au nord-est de Key Lento) et pontons du sud-ouest d'Ocean Beach ; ailleurs, n'importe quel passant qui tient un reflex",
+     "p": "grassrivers,oceanbeach",
+     "g": "new",
+     "d": "Repère un passant qui tient un gros appareil photo reflex · les coups de poing ne le lui font pas lâcher : fonce sur lui en sprintant pour le renverser, idéalement dans l'eau peu profonde (plusieurs essais peuvent être nécessaires) · s'il s'énerve trop, il range l'appareil et s'en va pour de bon : passe à un autre touriste · ramasse l'appareil tombé au sol : il reste pour toujours dans la roue d'armes, avec les jumelles, la canne à pêche et la lampe · il sert de jumelles avec zoom et peut scanner véhicules et lieux pour WAiNK · il ne prend pas de photos : pour ça, garde le téléphone."
+    },
+    {
+     "id": "astuces-x-studio-photo",
+     "t": "Le studio photo de Venus Fitness (mode photo)",
+     "w": "Venus Fitness, Vice Beach : salle « Photo Studio », juste en face du vestiaire",
+     "p": "vicebeach",
+     "g": "new",
+     "d": "Entre dans la salle de sport Venus Fitness et trouve la porte marquée Photo Studio, face au vestiaire · dedans : reflex sur trépied, projecteurs, réflecteurs et fond uni, parfaits pour le mode photo · le tabouret peut buguer : maintiens Rond à côté pour que ton partenaire s'y asseye · pas d'arme dans la salle de sport, mais la fumée et les haltères font de bons accessoires · astuce : lance une action (fumer, par exemple) juste avant de mettre pause pour ouvrir le mode photo · autres beaux décors : les graffitis des rues de Stockyard (Vice City) et la grotte sous-marine de Selkie Hole."
     }
    ]
   },
@@ -2736,6 +2768,42 @@
   }
  ],
  "sources": [
+  {
+   "u": "https://powerupgaming.co.uk/2027/01/01/gta-6-porta-potty-stash-bag-money-glitch/",
+   "l": "Power Up Gaming — glitch des toilettes de chantier (DJB Shipyard)"
+  },
+  {
+   "u": "https://powerupgaming.co.uk/2026/12/29/gta-6-boat-stash-bag-money-glitch/",
+   "l": "Power Up Gaming — glitch du bateau (DJB Shipyard)"
+  },
+  {
+   "u": "https://gtaplaybook.com/gta6/answers/money-glitch/",
+   "l": "GTA Playbook — glitchs d'argent qui marchent encore"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-photo-studio-best-spot-picture-location",
+   "l": "Game Rant — studio photo de Venus Fitness"
+  },
+  {
+   "u": "https://gamerant.com/gta-6-dslr-camera-equipment/",
+   "l": "Game Rant — l'appareil photo reflex caché"
+  },
+  {
+   "u": "https://www.world-today-news.com/gta-6-players-can-get-a-permanent-dslr-camera-by-shoving-tourists-into-water/",
+   "l": "World Today News — voler le reflex des touristes"
+  },
+  {
+   "u": "https://exploregta6.com/locations/luxury-watch/luxury-watch-follow-the-dog",
+   "l": "ExploreGTA6 — montre du chien de Vice Beach"
+  },
+  {
+   "u": "https://www.gta-hq.com/guides/beach-dog-luxury-watch-location-gta-6",
+   "l": "GTA HQ — le chien de la plage et sa montre"
+  },
+  {
+   "u": "https://wolfsgamingblog.com/2027/01/01/10-weird-hidden-and-easily-missed-things-in-gta-6/",
+   "l": "Wolf's Gaming Blog — drain du Kalaga Reservoir et autres secrets"
+  },
   {
    "u": "https://gamerant.com/gta-6-chapter-2-different-endings-chester-explained/",
    "l": "Game Rant — fin alternative du chapitre 2 (Chester)"
